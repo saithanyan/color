@@ -4,7 +4,14 @@ from sqlalchemy.ext.declarative import declarative_base
 import os
 
 # Database Configuration
-DATABASE_URL = "postgresql+asyncpg://admin:password123@127.0.0.1:5433/hueme_db"
+# Database Configuration
+DB_USER = os.getenv("POSTGRES_USER", "admin")
+DB_PASSWORD = os.getenv("POSTGRES_PASSWORD", "password123")
+DB_HOST = os.getenv("POSTGRES_HOST", "127.0.0.1")
+DB_PORT = os.getenv("POSTGRES_PORT", "5432") # Default to 5432 (Standard Local Postgres)
+DB_NAME = os.getenv("POSTGRES_DB", "hueme_db")
+
+DATABASE_URL = f"postgresql+asyncpg://{DB_USER}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
 
 # Create Async Engine
 engine = create_async_engine(DATABASE_URL, echo=True)

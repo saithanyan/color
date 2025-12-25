@@ -1,6 +1,7 @@
 version: '3.8'
 
 services:
+  # Database Service
   db:
     image: postgres:15
     container_name: hueme_postgres
@@ -10,10 +11,52 @@ services:
       POSTGRES_PASSWORD: password123
       POSTGRES_DB: hueme_db
     ports:
-      - "5433:5432"
+      - "5433:5432" # Exposed on 5433 to avoid local conflicts
     volumes:
       - postgres_data:/var/lib/postgresql/data
+    networks:
+      - hueme_network
 
+  # Backend Service
+  backend:
+    build: 
+      context: ./backend
+    container_name: hueme_backend
+    restart: always
+    depends_on:
+      - db
+      - keycloak
+    ports:
+      - "8000:8000"
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password123
+      POSTGRES_HOST: db # Connects to 'db' service internally
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: hueme_db
+      KEYCLOAK_URL: http://keycloak:8080/realms/Hueme
+    networks:
+      - hueme_network
+
+  # Frontend Service
+  frontend:
+    build: 
+      context: ./frontend
+    container_name: hueme_frontend
+    restart: always
+    depends_on:
+      - backend
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://localhost:8000
+    volumes:
+      - ./frontend:/app # Enable hot-reloading for development
+      - /app/node_modules
+    networks:
+      - hueme_network
+
+  # Database Admin Interface
   pgadmin:
     image: dpage/pgadmin4
     container_name: hueme_pgadmin
@@ -25,7 +68,10 @@ services:
       - "5050:80"
     depends_on:
       - db
+    networks:
+      - hueme_network
 
+  # Authentication Service
   keycloak:
     image: quay.io/keycloak/keycloak:24.0
     container_name: hueme_keycloak
@@ -38,6 +84,12 @@ services:
     volumes:
        - ./keycloak_data:/opt/keycloak/data/h2
        - ./themes:/opt/keycloak/themes
+    networks:
+      - hueme_network
 
 volumes:
   postgres_data:
+
+networks:
+  hueme_network:
+    driver: bridge

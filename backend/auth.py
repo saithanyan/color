@@ -7,7 +7,8 @@ from pydantic import BaseModel
 from typing import List, Optional
 
 # Configuration
-KEYCLOAK_URL = "http://localhost:8080/realms/Hueme"
+# Configuration
+KEYCLOAK_URL = os.getenv("KEYCLOAK_URL", "http://localhost:8080/realms/Hueme")
 ALGORITHMS = ["RS256"]
 AUDIENCE = "hueme-web" # or "account" if audience verification fails, can set verify_aud=False initially
 
