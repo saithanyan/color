@@ -3,6 +3,7 @@ from fastapi.security import OAuth2PasswordBearer
 from jose import jwt, JWTError
 import requests
 import json
+import os
 from pydantic import BaseModel
 from typing import List, Optional
 
