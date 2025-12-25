@@ -74,7 +74,7 @@ jobs:
 
             # 3. Deploy
             echo "🚀 Deploying services..."
-            sudo docker-compose down --remove-orphans
-            sudo docker-compose up -d --build
+            sudo docker compose down --remove-orphans
+            sudo docker compose up -d --build
 
             echo "✅ Deployment Complete!"
