@@ -1,0 +1,49 @@
+name: Deploy to Azure VM
+
+on:
+  push:
+    branches:
+      - Hueme_3.0
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Execute Remote SSH Commands
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.AZURE_VM_HOST }}
+          username: ${{ secrets.AZURE_VM_USERNAME }}
+          key: ${{ secrets.AZURE_VM_SSH_KEY }}
+          script: |
+            # Helper to handle errors
+            set -e
+
+            # Define project path
+            PROJECT_DIR="Hueme_3.0"
+
+            # Check if repo exists, clone if not; otherwise pull
+            if [ -d "$PROJECT_DIR" ]; then
+              echo "Repository exists. Pulling latest changes..."
+              cd $PROJECT_DIR
+              git reset --hard
+              git fetch origin
+              git checkout Hueme_3.0
+              git pull origin Hueme_3.0
+            else
+              echo "Repository not found. Cloning..."
+              git clone -b Hueme_3.0 https://github.com/kalimuthu3/Hueme_3.0.git $PROJECT_DIR
+              cd $PROJECT_DIR
+            fi
+
+            # Run Docker Compose
+            echo "Deploying with Docker Compose..."
+            
+            # Shut down existing services to ensure clean state (optional but safer for dev)
+            sudo docker-compose down
+
+            # Start services (Builds based on new code)
+            sudo docker-compose up -d --build
+            
+            # Prune unused images to save disk space
+            sudo docker system prune -f

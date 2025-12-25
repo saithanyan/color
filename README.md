@@ -34,3 +34,41 @@ docker-compose up --build
 docker-compose down
 ```
 values
+
+## ☁️ Deployment to Azure VM
+
+We use **GitHub Actions** to automatically deploy the app whenever you push to the `Hueme_3.0` branch.
+
+### 1. Prepare your Azure VM
+1.  **Create an Ubuntu VM** on Azure.
+2.  **Install Docker & Docker Compose** on the VM:
+    ```bash
+    sudo apt-get update
+    sudo apt-get install -y docker.io docker-compose
+    ```
+3.  **Allow Ports** in Azure Networking settings (Inbound Rules):
+    *   `80` / `443` (HTTP/HTTPS)
+    *   `5173` (Frontend)
+    *   `8000` (Backend)
+    *   `8080` (Keycloak)
+    *   `5050` (pgAdmin)
+
+### 2. Configure GitHub Secrets
+Go to your GitHub Repository -> **Settings** -> **Secrets and variables** -> **Actions** -> **New Repository Secret**.
+
+Add the following secrets:
+| Secret Name | Value |
+|:---|:---|
+| `AZURE_VM_HOST` | The Public IP address of your Azure VM. |
+| `AZURE_VM_USERNAME` | The username you use to log in (e.g., `azureuser`). |
+| `AZURE_VM_SSH_KEY` | The private SSH key (`.pem` content) used to access the VM. |
+
+### 3. Deploy
+Just push your changes to GitHub!
+```bash
+git add .
+git commit -m "New features"
+git push origin Hueme_3.0
+```
+The **Actions** tab in GitHub will show the deployment progress.
+
