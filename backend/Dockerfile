@@ -2,7 +2,7 @@ FROM python:3.9-slim
 
 WORKDIR /app
 
-# Install system dependencies (needed for pg_config calls in some libs)
+# Install system dependencies (Updated for Debian Trixie)
 RUN apt-get update && apt-get install -y \
     gcc \
     libpq-dev \
