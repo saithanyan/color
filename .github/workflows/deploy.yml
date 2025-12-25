@@ -1,4 +1,4 @@
-name: Deploy to Azure VM
+name: Restyle & Deploy (CI/CD)
 
 on:
   push:
@@ -6,8 +6,31 @@ on:
       - Hueme_3.0
 
 jobs:
-  deploy:
+  # 1. CI: Test Buildability
+  build-check:
     runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Verify Backend Build
+        run: |
+          cd backend
+          docker build . -t hueme-backend-test
+
+      - name: Verify Frontend Build
+        run: |
+          cd frontend
+          docker build . -t hueme-frontend-test
+
+  # 2. CD: Deploy to Azure VM
+  deploy:
+    needs: build-check
+    runs-on: ubuntu-latest
+    if: success() # Only deploy if build passed
     steps:
       - name: Execute Remote SSH Commands
         uses: appleboy/ssh-action@master
@@ -16,34 +39,38 @@ jobs:
           username: ${{ secrets.AZURE_VM_USERNAME }}
           key: ${{ secrets.AZURE_VM_SSH_KEY }}
           script: |
-            # Helper to handle errors
             set -e
-
-            # Define project path
+            
+            # --- Configuration ---
             PROJECT_DIR="Hueme_3.0"
+            REPO_URL="https://github.com/kalimuthu3/Hueme_3.0.git"
+            BRANCH="Hueme_3.0"
+            # ---------------------
 
-            # Check if repo exists, clone if not; otherwise pull
+            # 1. Ensure Directory Exists
             if [ -d "$PROJECT_DIR" ]; then
-              echo "Repository exists. Pulling latest changes..."
+              echo "📂 Project found. Updating..."
               cd $PROJECT_DIR
               git reset --hard
               git fetch origin
-              git checkout Hueme_3.0
-              git pull origin Hueme_3.0
+              git checkout $BRANCH
+              git pull origin $BRANCH
             else
-              echo "Repository not found. Cloning..."
-              git clone -b Hueme_3.0 https://github.com/kalimuthu3/Hueme_3.0.git $PROJECT_DIR
+              echo "📂 Project not found. Cloning..."
+              git clone -b $BRANCH $REPO_URL $PROJECT_DIR
               cd $PROJECT_DIR
             fi
 
-            # Run Docker Compose
-            echo "Deploying with Docker Compose..."
-            
-            # Shut down existing services to ensure clean state (optional but safer for dev)
-            sudo docker-compose down
-
-            # Start services (Builds based on new code)
-            sudo docker-compose up -d --build
-            
-            # Prune unused images to save disk space
+            # 2. Maintenance: Prune old images
+            echo "🧹 Cleaning up old Docker images..."
             sudo docker system prune -f
+
+            # 3. Deploy
+            echo "🚀 Deploying services..."
+            # Stop currently running containers (if any changes to config)
+            sudo docker-compose down --remove-orphans
+            
+            # Build and Start
+            sudo docker-compose up -d --build
+
+            echo "✅ Deployment Complete!"
