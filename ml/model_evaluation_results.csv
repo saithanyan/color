@@ -1,0 +1,2401 @@
+Dataset,Image Name,Original Class,Predicted Class,Confidence (%),Correct
+Train,Bright-!-0.jpg,Bright,Bright,99.7,Yes
+Train,Bright-!-1.jpg,Bright,Bright,99.64,Yes
+Train,Bright-!-10.jpg,Bright,Bright,97.15,Yes
+Train,Bright-!-11.jpg,Bright,Bright,99.1,Yes
+Train,Bright-!-12.jpg,Bright,Bright,99.63,Yes
+Train,Bright-!-13.jpg,Bright,Bright,99.54,Yes
+Train,Bright-!-14.jpg,Bright,Bright,99.51,Yes
+Train,Bright-!-15.jpg,Bright,Bright,99.74,Yes
+Train,Bright-!-16.jpg,Bright,Bright,99.97,Yes
+Train,Bright-!-17.jpg,Bright,Bright,98.5,Yes
+Train,Bright-!-18.jpg,Bright,Bright,99.96,Yes
+Train,Bright-!-19.jpg,Bright,Bright,99.81,Yes
+Train,Bright-!-2.jpg,Bright,Bright,98.51,Yes
+Train,Bright-!-20.jpg,Bright,Bright,99.97,Yes
+Train,Bright-!-21.jpg,Bright,Bright,99.22,Yes
+Train,Bright-!-22.jpg,Bright,Bright,95.3,Yes
+Train,Bright-!-23.jpg,Bright,Bright,99.63,Yes
+Train,Bright-!-24.jpg,Bright,Bright,99.29,Yes
+Train,Bright-!-25.jpg,Bright,Bright,99.39,Yes
+Train,Bright-!-26.jpg,Bright,Bright,98.17,Yes
+Train,Bright-!-27.jpg,Bright,Bright,99.17,Yes
+Train,Bright-!-28.jpg,Bright,Bright,99.19,Yes
+Train,Bright-!-29.jpg,Bright,Bright,99.74,Yes
+Train,Bright-!-3.jpg,Bright,Bright,99.67,Yes
+Train,Bright-!-30.jpg,Bright,Bright,99.79,Yes
+Train,Bright-!-31.jpg,Bright,Bright,99.65,Yes
+Train,Bright-!-32.jpg,Bright,Bright,96.81,Yes
+Train,Bright-!-33.jpg,Bright,Bright,99.07,Yes
+Train,Bright-!-34.jpg,Bright,Bright,99.53,Yes
+Train,Bright-!-35.jpg,Bright,Bright,97.25,Yes
+Train,Bright-!-36.jpg,Bright,Bright,99.89,Yes
+Train,Bright-!-37.jpg,Bright,Bright,98.59,Yes
+Train,Bright-!-38.jpg,Bright,Bright,98.76,Yes
+Train,Bright-!-39.jpg,Bright,Bright,99.49,Yes
+Train,Bright-!-4.jpg,Bright,Bright,99.66,Yes
+Train,Bright-!-40.jpg,Bright,Bright,99.77,Yes
+Train,Bright-!-41.jpg,Bright,Bright,99.65,Yes
+Train,Bright-!-42.jpg,Bright,Bright,90.76,Yes
+Train,Bright-!-43.jpg,Bright,Bright,99.87,Yes
+Train,Bright-!-44.jpg,Bright,Bright,99.95,Yes
+Train,Bright-!-45.jpg,Bright,Bright,99.42,Yes
+Train,Bright-!-5.jpg,Bright,Bright,96.9,Yes
+Train,Bright-!-6.jpg,Bright,Bright,99.94,Yes
+Train,Bright-!-7.jpg,Bright,Bright,99.8,Yes
+Train,Bright-!-8.jpg,Bright,Bright,99.82,Yes
+Train,Bright-!-9.jpg,Bright,Bright,99.85,Yes
+Train,Cool-!-0.jpg,Cool,Cool,99.7,Yes
+Train,Cool-!-1.jpg,Cool,Cool,93.3,Yes
+Train,Cool-!-10.jpg,Cool,Cool,99.06,Yes
+Train,Cool-!-100.jpg,Cool,Cool,93.08,Yes
+Train,Cool-!-101.jpg,Cool,Cool,97.31,Yes
+Train,Cool-!-102.jpg,Cool,Cool,97.22,Yes
+Train,Cool-!-103.jpg,Cool,Cool,99.25,Yes
+Train,Cool-!-104.jpg,Cool,Cool,99.84,Yes
+Train,Cool-!-105.jpg,Cool,Cool,99.44,Yes
+Train,Cool-!-106.jpg,Cool,Cool,97.61,Yes
+Train,Cool-!-107.jpg,Cool,Cool,99.47,Yes
+Train,Cool-!-108.jpg,Cool,Cool,98.95,Yes
+Train,Cool-!-109.jpg,Cool,Cool,97.64,Yes
+Train,Cool-!-11.jpg,Cool,Cool,58.78,Yes
+Train,Cool-!-110.jpg,Cool,Cool,99.41,Yes
+Train,Cool-!-111.jpg,Cool,Cool,99.65,Yes
+Train,Cool-!-112.jpg,Cool,Cool,99.46,Yes
+Train,Cool-!-113.jpg,Cool,Cool,99.93,Yes
+Train,Cool-!-114.jpg,Cool,Cool,99.95,Yes
+Train,Cool-!-115.jpg,Cool,Cool,99.79,Yes
+Train,Cool-!-116.jpg,Cool,Cool,99.9,Yes
+Train,Cool-!-117.jpg,Cool,Cool,95.08,Yes
+Train,Cool-!-118.jpg,Cool,Cool,98.01,Yes
+Train,Cool-!-119.jpg,Cool,Cool,98.89,Yes
+Train,Cool-!-12.jpg,Cool,Cool,99.25,Yes
+Train,Cool-!-120.jpg,Cool,Cool,99.99,Yes
+Train,Cool-!-121.jpg,Cool,Cool,99.81,Yes
+Train,Cool-!-122.jpg,Cool,Cool,99.89,Yes
+Train,Cool-!-123.jpg,Cool,Cool,99.27,Yes
+Train,Cool-!-124.jpg,Cool,Cool,99.38,Yes
+Train,Cool-!-125.jpg,Cool,Cool,99.86,Yes
+Train,Cool-!-126.jpg,Cool,Cool,93.78,Yes
+Train,Cool-!-127.jpg,Cool,Cool,99.14,Yes
+Train,Cool-!-128.jpg,Cool,Cool,87.58,Yes
+Train,Cool-!-13.jpg,Cool,Cool,99.79,Yes
+Train,Cool-!-14.jpg,Cool,Cool,98.5,Yes
+Train,Cool-!-15.jpg,Cool,Cool,99.39,Yes
+Train,Cool-!-16.jpg,Cool,Cool,93.89,Yes
+Train,Cool-!-17.jpg,Cool,Cool,99.98,Yes
+Train,Cool-!-18.jpg,Cool,Cool,98.53,Yes
+Train,Cool-!-19.jpg,Cool,Cool,93.83,Yes
+Train,Cool-!-2.jpg,Cool,Cool,95.27,Yes
+Train,Cool-!-20.jpg,Cool,Cool,76.8,Yes
+Train,Cool-!-21.jpg,Cool,Cool,97.39,Yes
+Train,Cool-!-22.jpg,Cool,Cool,97.98,Yes
+Train,Cool-!-23.jpg,Cool,Cool,98.66,Yes
+Train,Cool-!-24.jpg,Cool,Cool,99.71,Yes
+Train,Cool-!-25.jpg,Cool,Cool,98.38,Yes
+Train,Cool-!-26.jpg,Cool,Cool,99.88,Yes
+Train,Cool-!-27.jpg,Cool,Cool,99.81,Yes
+Train,Cool-!-28.jpg,Cool,Cool,99.98,Yes
+Train,Cool-!-29.jpg,Cool,Cool,86,Yes
+Train,Cool-!-3.jpg,Cool,Cool,98.11,Yes
+Train,Cool-!-30.jpg,Cool,Cool,99.92,Yes
+Train,Cool-!-31.jpg,Cool,Cool,81.73,Yes
+Train,Cool-!-32.jpg,Cool,Cool,59.03,Yes
+Train,Cool-!-33.jpg,Cool,Cool,97.29,Yes
+Train,Cool-!-34.jpg,Cool,Cool,87.46,Yes
+Train,Cool-!-35.jpg,Cool,Cool,78.74,Yes
+Train,Cool-!-36.jpg,Cool,True_Winter,54.29,No
+Train,Cool-!-37.jpg,Cool,Cool,99.66,Yes
+Train,Cool-!-38.jpg,Cool,Cool,98.37,Yes
+Train,Cool-!-39.jpg,Cool,Cool,99.92,Yes
+Train,Cool-!-4.jpg,Cool,Cool,99.97,Yes
+Train,Cool-!-40.jpg,Cool,Cool,99.75,Yes
+Train,Cool-!-41.jpg,Cool,Cool,99.95,Yes
+Train,Cool-!-42.jpg,Cool,Cool,94.74,Yes
+Train,Cool-!-43.jpg,Cool,Cool,98.32,Yes
+Train,Cool-!-44.jpg,Cool,Cool,99.49,Yes
+Train,Cool-!-45.jpg,Cool,Cool,99.91,Yes
+Train,Cool-!-46.jpg,Cool,Cool,99.81,Yes
+Train,Cool-!-47.jpg,Cool,Cool,99.99,Yes
+Train,Cool-!-48.jpg,Cool,Cool,97.09,Yes
+Train,Cool-!-49.jpg,Cool,Cool,76.36,Yes
+Train,Cool-!-5.jpg,Cool,Cool,99.84,Yes
+Train,Cool-!-50.jpg,Cool,Cool,99.2,Yes
+Train,Cool-!-51.jpg,Cool,Cool,99.9,Yes
+Train,Cool-!-52.jpg,Cool,Cool,98.28,Yes
+Train,Cool-!-53.jpg,Cool,Cool,99.66,Yes
+Train,Cool-!-54.jpg,Cool,Cool,99.85,Yes
+Train,Cool-!-55.jpg,Cool,Cool,98.51,Yes
+Train,Cool-!-56.jpg,Cool,Cool,99.99,Yes
+Train,Cool-!-57.jpg,Cool,Cool,98.8,Yes
+Train,Cool-!-58.jpg,Cool,Cool,98,Yes
+Train,Cool-!-59.jpg,Cool,Cool,97.16,Yes
+Train,Cool-!-6.jpg,Cool,Cool,99.93,Yes
+Train,Cool-!-60.jpg,Cool,Cool,99.79,Yes
+Train,Cool-!-61.jpg,Cool,Cool,99.99,Yes
+Train,Cool-!-62.jpg,Cool,Cool,99.99,Yes
+Train,Cool-!-63.jpg,Cool,Cool,99.98,Yes
+Train,Cool-!-64.jpg,Cool,Cool,99.94,Yes
+Train,Cool-!-65.jpg,Cool,Cool,77.7,Yes
+Train,Cool-!-66.jpg,Cool,Cool,91.02,Yes
+Train,Cool-!-67.jpg,Cool,Cool,84.36,Yes
+Train,Cool-!-68.jpg,Cool,Cool,99.76,Yes
+Train,Cool-!-69.jpg,Cool,Cool,98.59,Yes
+Train,Cool-!-7.jpg,Cool,Cool,98.91,Yes
+Train,Cool-!-70.jpg,Cool,Cool,53.9,Yes
+Train,Cool-!-71.jpg,Cool,Cool,99.51,Yes
+Train,Cool-!-72.jpg,Cool,Cool,99.9,Yes
+Train,Cool-!-73.jpg,Cool,Cool,98.97,Yes
+Train,Cool-!-74.jpg,Cool,Cool,98.61,Yes
+Train,Cool-!-75.jpg,Cool,Cool,97.61,Yes
+Train,Cool-!-76.jpg,Cool,Cool,100,Yes
+Train,Cool-!-77.jpg,Cool,Cool,91.54,Yes
+Train,Cool-!-78.jpg,Cool,Cool,98.98,Yes
+Train,Cool-!-79.jpg,Cool,Cool,98.11,Yes
+Train,Cool-!-8.jpg,Cool,Cool,98.34,Yes
+Train,Cool-!-80.jpg,Cool,Cool,99.97,Yes
+Train,Cool-!-81.jpg,Cool,Cool,99.6,Yes
+Train,Cool-!-82.jpg,Cool,Cool,95.93,Yes
+Train,Cool-!-83.jpg,Cool,Cool,99.81,Yes
+Train,Cool-!-84.jpg,Cool,Cool,98.95,Yes
+Train,Cool-!-85.jpg,Cool,Cool,99.54,Yes
+Train,Cool-!-86.jpg,Cool,Cool,99.5,Yes
+Train,Cool-!-87.jpg,Cool,Cool,75.67,Yes
+Train,Cool-!-88.jpg,Cool,Cool,99.06,Yes
+Train,Cool-!-89.jpg,Cool,Cool,99.81,Yes
+Train,Cool-!-9.jpg,Cool,Cool,99.95,Yes
+Train,Cool-!-90.jpg,Cool,Cool,98.12,Yes
+Train,Cool-!-91.jpg,Cool,Cool,99.38,Yes
+Train,Cool-!-92.jpg,Cool,Cool,99.93,Yes
+Train,Cool-!-93.jpg,Cool,Cool,95.89,Yes
+Train,Cool-!-94.jpg,Cool,Cool,99.76,Yes
+Train,Cool-!-95.jpg,Cool,Cool,99.48,Yes
+Train,Cool-!-96.jpg,Cool,Cool,100,Yes
+Train,Cool-!-97.jpg,Cool,Cool,99.52,Yes
+Train,Cool-!-98.jpg,Cool,Cool,99.57,Yes
+Train,Cool-!-99.jpg,Cool,Cool,100,Yes
+Train,Deep-!-0.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-1.jpg,Deep,Deep,100,Yes
+Train,Deep-!-10.jpg,Deep,Deep,100,Yes
+Train,Deep-!-100.jpg,Deep,Deep,99.46,Yes
+Train,Deep-!-101.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-102.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-103.jpg,Deep,Deep,99.86,Yes
+Train,Deep-!-104.jpg,Deep,Deep,96.96,Yes
+Train,Deep-!-105.jpg,Deep,Deep,99.83,Yes
+Train,Deep-!-106.jpg,Deep,Deep,99.96,Yes
+Train,Deep-!-107.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-108.jpg,Deep,Deep,99.86,Yes
+Train,Deep-!-109.jpg,Deep,Deep,99.88,Yes
+Train,Deep-!-11.jpg,Deep,Deep,99.97,Yes
+Train,Deep-!-110.jpg,Deep,Deep,98.9,Yes
+Train,Deep-!-111.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-112.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-113.jpg,Deep,Deep,99.92,Yes
+Train,Deep-!-114.jpg,Deep,Deep,98.95,Yes
+Train,Deep-!-115.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-116.jpg,Deep,Deep,96.32,Yes
+Train,Deep-!-117.jpg,Deep,Deep,99.11,Yes
+Train,Deep-!-12.jpg,Deep,Deep,99.96,Yes
+Train,Deep-!-13.jpg,Deep,Deep,99.92,Yes
+Train,Deep-!-14.jpg,Deep,Deep,99.94,Yes
+Train,Deep-!-15.jpg,Deep,Deep,99.95,Yes
+Train,Deep-!-16.jpg,Deep,Deep,99.89,Yes
+Train,Deep-!-17.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-18.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-19.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-2.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-20.jpg,Deep,Deep,99.83,Yes
+Train,Deep-!-21.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-22.jpg,Deep,Deep,99.9,Yes
+Train,Deep-!-23.jpg,Deep,Deep,100,Yes
+Train,Deep-!-24.jpg,Deep,Deep,94.82,Yes
+Train,Deep-!-25.jpg,Deep,Deep,99.55,Yes
+Train,Deep-!-26.jpg,Deep,Deep,99.91,Yes
+Train,Deep-!-27.jpg,Deep,Deep,98.75,Yes
+Train,Deep-!-28.jpg,Deep,Deep,99.91,Yes
+Train,Deep-!-29.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-3.jpg,Deep,Deep,99.87,Yes
+Train,Deep-!-30.jpg,Deep,Deep,99.79,Yes
+Train,Deep-!-31.jpg,Deep,Deep,99.88,Yes
+Train,Deep-!-32.jpg,Deep,Deep,99.81,Yes
+Train,Deep-!-33.jpg,Deep,Deep,99.96,Yes
+Train,Deep-!-34.jpg,Deep,Deep,99.91,Yes
+Train,Deep-!-35.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-36.jpg,Deep,Deep,100,Yes
+Train,Deep-!-37.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-38.jpg,Deep,Deep,99.96,Yes
+Train,Deep-!-39.jpg,Deep,Deep,98.98,Yes
+Train,Deep-!-4.jpg,Deep,Deep,99.95,Yes
+Train,Deep-!-40.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-41.jpg,Deep,Deep,99.97,Yes
+Train,Deep-!-42.jpg,Deep,Deep,99.95,Yes
+Train,Deep-!-43.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-44.jpg,Deep,Deep,100,Yes
+Train,Deep-!-45.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-46.jpg,Deep,Deep,99.71,Yes
+Train,Deep-!-47.jpg,Deep,Deep,99.96,Yes
+Train,Deep-!-48.jpg,Deep,Deep,99.95,Yes
+Train,Deep-!-49.jpg,Deep,Deep,99.86,Yes
+Train,Deep-!-5.jpg,Deep,Deep,99.97,Yes
+Train,Deep-!-50.jpg,Deep,Deep,100,Yes
+Train,Deep-!-51.jpg,Deep,Deep,99.92,Yes
+Train,Deep-!-52.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-53.jpg,Deep,Deep,99.94,Yes
+Train,Deep-!-54.jpg,Deep,Deep,100,Yes
+Train,Deep-!-55.jpg,Deep,Deep,99.66,Yes
+Train,Deep-!-56.jpg,Deep,Deep,99.02,Yes
+Train,Deep-!-57.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-58.jpg,Deep,Deep,99.91,Yes
+Train,Deep-!-59.jpg,Deep,Deep,99.69,Yes
+Train,Deep-!-6.jpg,Deep,Deep,99.9,Yes
+Train,Deep-!-60.jpg,Deep,Deep,99.63,Yes
+Train,Deep-!-61.jpg,Deep,Deep,99.92,Yes
+Train,Deep-!-62.jpg,Deep,Deep,97.85,Yes
+Train,Deep-!-63.jpg,Deep,Deep,99.53,Yes
+Train,Deep-!-64.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-65.jpg,Deep,Deep,99.91,Yes
+Train,Deep-!-66.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-67.jpg,Deep,Deep,99.09,Yes
+Train,Deep-!-68.jpg,Deep,Deep,99.79,Yes
+Train,Deep-!-69.jpg,Deep,Deep,99.77,Yes
+Train,Deep-!-7.jpg,Deep,Deep,99.97,Yes
+Train,Deep-!-70.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-71.jpg,Deep,Deep,99.79,Yes
+Train,Deep-!-72.jpg,Deep,Deep,100,Yes
+Train,Deep-!-73.jpg,Deep,Deep,98.55,Yes
+Train,Deep-!-74.jpg,Deep,Deep,99.78,Yes
+Train,Deep-!-75.jpg,Deep,Deep,99.54,Yes
+Train,Deep-!-76.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-77.jpg,Deep,Deep,99.51,Yes
+Train,Deep-!-78.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-79.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-8.jpg,Deep,Deep,99.12,Yes
+Train,Deep-!-80.jpg,Deep,Deep,99.98,Yes
+Train,Deep-!-81.jpg,Deep,Deep,76.86,Yes
+Train,Deep-!-82.jpg,Deep,Deep,99.97,Yes
+Train,Deep-!-83.jpg,Deep,Deep,99.96,Yes
+Train,Deep-!-84.jpg,Deep,Deep,99.92,Yes
+Train,Deep-!-85.jpg,Deep,Deep,99.96,Yes
+Train,Deep-!-86.jpg,Deep,Deep,99.9,Yes
+Train,Deep-!-87.jpg,Deep,Deep,99.97,Yes
+Train,Deep-!-88.jpg,Deep,Deep,99.33,Yes
+Train,Deep-!-89.jpg,Deep,Deep,99.95,Yes
+Train,Deep-!-9.jpg,Deep,Deep,99.94,Yes
+Train,Deep-!-90.jpg,Deep,Deep,99.99,Yes
+Train,Deep-!-91.jpg,Deep,Deep,99.64,Yes
+Train,Deep-!-92.jpg,Deep,Deep,98.82,Yes
+Train,Deep-!-93.jpg,Deep,Deep,99.59,Yes
+Train,Deep-!-94.jpg,Deep,Deep,99.86,Yes
+Train,Deep-!-95.jpg,Deep,Deep,98.33,Yes
+Train,Deep-!-96.jpg,Deep,Deep,99.28,Yes
+Train,Deep-!-97.jpg,Deep,Deep,99.74,Yes
+Train,Deep-!-98.jpg,Deep,Deep,99.03,Yes
+Train,Deep-!-99.jpg,Deep,Deep,99.79,Yes
+Train,Light-!-0.jpg,Light,Light,98.17,Yes
+Train,Light-!-1.jpg,Light,Light,99.02,Yes
+Train,Light-!-10.jpg,Light,Light,99.04,Yes
+Train,Light-!-11.jpg,Light,Light,99.42,Yes
+Train,Light-!-12.jpg,Light,Light,99.63,Yes
+Train,Light-!-13.jpg,Light,Light,99.16,Yes
+Train,Light-!-14.jpg,Light,Light,98.6,Yes
+Train,Light-!-15.jpg,Light,Light,99.76,Yes
+Train,Light-!-16.jpg,Light,Light,98.82,Yes
+Train,Light-!-17.jpg,Light,Light,99.99,Yes
+Train,Light-!-18.jpg,Light,Light,99.98,Yes
+Train,Light-!-19.jpg,Light,Light,94.74,Yes
+Train,Light-!-2.jpg,Light,Light,99.79,Yes
+Train,Light-!-20.jpg,Light,Light,99.59,Yes
+Train,Light-!-21.jpg,Light,Light,99.84,Yes
+Train,Light-!-22.jpg,Light,Light,99.23,Yes
+Train,Light-!-23.jpg,Light,Light,99.89,Yes
+Train,Light-!-3.jpg,Light,Light,99.32,Yes
+Train,Light-!-4.jpg,Light,Light,98.71,Yes
+Train,Light-!-5.jpg,Light,Light,98.92,Yes
+Train,Light-!-6.jpg,Light,Light,99.48,Yes
+Train,Light-!-7.jpg,Light,Light,99.55,Yes
+Train,Light-!-8.jpg,Light,Light,99.56,Yes
+Train,Light-!-9.jpg,Light,Light,99.74,Yes
+Train,Muted-!-0.jpg,Muted,Muted,98.84,Yes
+Train,Muted-!-1.jpg,Muted,Muted,92.57,Yes
+Train,Muted-!-10.jpg,Muted,Muted,99.43,Yes
+Train,Muted-!-100.jpg,Muted,Muted,97.78,Yes
+Train,Muted-!-101.jpg,Muted,Muted,99.69,Yes
+Train,Muted-!-102.jpg,Muted,Muted,99.79,Yes
+Train,Muted-!-103.jpg,Muted,Muted,96.13,Yes
+Train,Muted-!-104.jpg,Muted,Muted,99.93,Yes
+Train,Muted-!-105.jpg,Muted,Muted,99.2,Yes
+Train,Muted-!-106.jpg,Muted,Muted,99.65,Yes
+Train,Muted-!-107.jpg,Muted,Muted,99.68,Yes
+Train,Muted-!-108.jpg,Muted,Muted,99.78,Yes
+Train,Muted-!-109.jpg,Muted,Muted,99.92,Yes
+Train,Muted-!-11.jpg,Muted,Muted,99.95,Yes
+Train,Muted-!-110.jpg,Muted,Muted,99.58,Yes
+Train,Muted-!-111.jpg,Muted,Muted,96.82,Yes
+Train,Muted-!-112.jpg,Muted,Muted,99.9,Yes
+Train,Muted-!-113.jpg,Muted,Muted,99.86,Yes
+Train,Muted-!-114.jpg,Muted,Muted,99.98,Yes
+Train,Muted-!-115.jpg,Muted,Muted,99.86,Yes
+Train,Muted-!-116.jpg,Muted,Muted,99.4,Yes
+Train,Muted-!-117.jpg,Muted,Muted,94.37,Yes
+Train,Muted-!-118.jpg,Muted,Muted,94.84,Yes
+Train,Muted-!-119.jpg,Muted,Muted,99.35,Yes
+Train,Muted-!-12.jpg,Muted,Muted,100,Yes
+Train,Muted-!-120.jpg,Muted,Muted,99.85,Yes
+Train,Muted-!-121.jpg,Muted,Muted,99.95,Yes
+Train,Muted-!-122.jpg,Muted,Muted,99.75,Yes
+Train,Muted-!-13.jpg,Muted,Muted,99.97,Yes
+Train,Muted-!-14.jpg,Muted,Muted,99.98,Yes
+Train,Muted-!-15.jpg,Muted,Muted,99.83,Yes
+Train,Muted-!-16.jpg,Muted,Muted,100,Yes
+Train,Muted-!-17.jpg,Muted,Muted,98.9,Yes
+Train,Muted-!-18.jpg,Muted,Muted,99.77,Yes
+Train,Muted-!-19.jpg,Muted,Muted,99.9,Yes
+Train,Muted-!-2.jpg,Muted,Muted,99.83,Yes
+Train,Muted-!-20.jpg,Muted,Muted,98.4,Yes
+Train,Muted-!-21.jpg,Muted,Muted,98.96,Yes
+Train,Muted-!-22.jpg,Muted,Muted,99.39,Yes
+Train,Muted-!-23.jpg,Muted,Muted,99.93,Yes
+Train,Muted-!-24.jpg,Muted,Muted,99.92,Yes
+Train,Muted-!-25.jpg,Muted,Muted,99.79,Yes
+Train,Muted-!-26.jpg,Muted,Muted,99.55,Yes
+Train,Muted-!-27.jpg,Muted,Muted,99.74,Yes
+Train,Muted-!-28.jpg,Muted,Muted,100,Yes
+Train,Muted-!-29.jpg,Muted,Muted,99.96,Yes
+Train,Muted-!-3.jpg,Muted,Muted,99.33,Yes
+Train,Muted-!-30.jpg,Muted,Muted,82.65,Yes
+Train,Muted-!-31.jpg,Muted,Muted,95.4,Yes
+Train,Muted-!-32.jpg,Muted,Muted,100,Yes
+Train,Muted-!-33.jpg,Muted,Muted,100,Yes
+Train,Muted-!-34.jpg,Muted,Muted,98.48,Yes
+Train,Muted-!-35.jpg,Muted,Muted,100,Yes
+Train,Muted-!-36.jpg,Muted,Muted,99.83,Yes
+Train,Muted-!-37.jpg,Muted,Muted,99.78,Yes
+Train,Muted-!-38.jpg,Muted,Muted,90.77,Yes
+Train,Muted-!-39.jpg,Muted,Muted,99.97,Yes
+Train,Muted-!-4.jpg,Muted,Muted,98.97,Yes
+Train,Muted-!-40.jpg,Muted,Muted,99.42,Yes
+Train,Muted-!-41.jpg,Muted,Muted,100,Yes
+Train,Muted-!-42.jpg,Muted,Muted,100,Yes
+Train,Muted-!-43.jpg,Muted,Muted,99.98,Yes
+Train,Muted-!-44.jpg,Muted,Muted,99.96,Yes
+Train,Muted-!-45.jpg,Muted,Muted,99.89,Yes
+Train,Muted-!-46.jpg,Muted,Muted,99.47,Yes
+Train,Muted-!-47.jpg,Muted,Muted,99.88,Yes
+Train,Muted-!-48.jpg,Muted,Muted,99.98,Yes
+Train,Muted-!-49.jpg,Muted,Muted,99.88,Yes
+Train,Muted-!-5.jpg,Muted,Muted,99.85,Yes
+Train,Muted-!-50.jpg,Muted,Muted,98.16,Yes
+Train,Muted-!-51.jpg,Muted,Muted,99.4,Yes
+Train,Muted-!-52.jpg,Muted,Muted,99.97,Yes
+Train,Muted-!-53.jpg,Muted,Muted,99.96,Yes
+Train,Muted-!-54.jpg,Muted,Muted,99.13,Yes
+Train,Muted-!-55.jpg,Muted,Muted,99.96,Yes
+Train,Muted-!-56.jpg,Muted,Muted,99.16,Yes
+Train,Muted-!-57.jpg,Muted,Muted,99.77,Yes
+Train,Muted-!-58.jpg,Muted,Muted,99.98,Yes
+Train,Muted-!-59.jpg,Muted,Muted,99.81,Yes
+Train,Muted-!-6.jpg,Muted,Muted,99.36,Yes
+Train,Muted-!-60.jpg,Muted,Muted,99.86,Yes
+Train,Muted-!-61.jpg,Muted,Muted,99.44,Yes
+Train,Muted-!-62.jpg,Muted,Muted,99.95,Yes
+Train,Muted-!-63.jpg,Muted,Muted,99,Yes
+Train,Muted-!-64.jpg,Muted,Muted,100,Yes
+Train,Muted-!-65.jpg,Muted,Muted,98.44,Yes
+Train,Muted-!-66.jpg,Muted,Muted,98.8,Yes
+Train,Muted-!-67.jpg,Muted,Muted,99.55,Yes
+Train,Muted-!-68.jpg,Muted,Muted,99.59,Yes
+Train,Muted-!-69.jpg,Muted,Muted,86.99,Yes
+Train,Muted-!-7.jpg,Muted,Muted,100,Yes
+Train,Muted-!-70.jpg,Muted,Muted,99.81,Yes
+Train,Muted-!-71.jpg,Muted,Muted,99.96,Yes
+Train,Muted-!-72.jpg,Muted,Muted,99.94,Yes
+Train,Muted-!-73.jpg,Muted,Muted,99.79,Yes
+Train,Muted-!-74.jpg,Muted,Muted,99.97,Yes
+Train,Muted-!-75.jpg,Muted,Muted,99.96,Yes
+Train,Muted-!-76.jpg,Muted,Muted,99.75,Yes
+Train,Muted-!-77.jpg,Muted,Muted,99.88,Yes
+Train,Muted-!-78.jpg,Muted,Muted,97.56,Yes
+Train,Muted-!-79.jpg,Muted,Muted,98.93,Yes
+Train,Muted-!-8.jpg,Muted,Muted,99.96,Yes
+Train,Muted-!-80.jpg,Muted,Muted,99.87,Yes
+Train,Muted-!-81.jpg,Muted,Muted,99.99,Yes
+Train,Muted-!-82.jpg,Muted,Muted,99.96,Yes
+Train,Muted-!-83.jpg,Muted,Muted,98.87,Yes
+Train,Muted-!-84.jpg,Muted,Muted,98.84,Yes
+Train,Muted-!-85.jpg,Muted,Muted,99.32,Yes
+Train,Muted-!-86.jpg,Muted,Muted,99.86,Yes
+Train,Muted-!-87.jpg,Muted,Muted,99.88,Yes
+Train,Muted-!-88.jpg,Muted,Muted,96.79,Yes
+Train,Muted-!-89.jpg,Muted,Muted,99.86,Yes
+Train,Muted-!-9.jpg,Muted,Muted,99.48,Yes
+Train,Muted-!-90.jpg,Muted,Muted,99.8,Yes
+Train,Muted-!-91.jpg,Muted,Muted,99.98,Yes
+Train,Muted-!-92.jpg,Muted,Muted,99.66,Yes
+Train,Muted-!-93.jpg,Muted,Muted,99.89,Yes
+Train,Muted-!-94.jpg,Muted,Muted,99.97,Yes
+Train,Muted-!-95.jpg,Muted,Muted,97.62,Yes
+Train,Muted-!-96.jpg,Muted,Muted,99.38,Yes
+Train,Muted-!-97.jpg,Muted,Muted,99.97,Yes
+Train,Muted-!-98.jpg,Muted,Muted,99.96,Yes
+Train,Muted-!-99.jpg,Muted,Muted,99.58,Yes
+Train,True Autumn-!-0.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-1.jpg,True_Autumn,True_Autumn,99.78,Yes
+Train,True Autumn-!-10.jpg,True_Autumn,True_Autumn,88.41,Yes
+Train,True Autumn-!-100.jpg,True_Autumn,True_Autumn,99.95,Yes
+Train,True Autumn-!-101.jpg,True_Autumn,True_Autumn,99.74,Yes
+Train,True Autumn-!-102.jpg,True_Autumn,True_Autumn,96.9,Yes
+Train,True Autumn-!-103.jpg,True_Autumn,True_Autumn,96.4,Yes
+Train,True Autumn-!-104.jpg,True_Autumn,True_Autumn,99.25,Yes
+Train,True Autumn-!-105.jpg,True_Autumn,True_Autumn,85.56,Yes
+Train,True Autumn-!-106.jpg,True_Autumn,True_Autumn,98.74,Yes
+Train,True Autumn-!-107.jpg,True_Autumn,True_Autumn,99.77,Yes
+Train,True Autumn-!-108.jpg,True_Autumn,True_Autumn,98.55,Yes
+Train,True Autumn-!-109.jpg,True_Autumn,True_Autumn,97.76,Yes
+Train,True Autumn-!-11.jpg,True_Autumn,True_Autumn,98.74,Yes
+Train,True Autumn-!-110.jpg,True_Autumn,True_Autumn,99.58,Yes
+Train,True Autumn-!-111.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-112.jpg,True_Autumn,True_Autumn,100,Yes
+Train,True Autumn-!-113.jpg,True_Autumn,True_Autumn,99.31,Yes
+Train,True Autumn-!-114.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-115.jpg,True_Autumn,True_Autumn,99.52,Yes
+Train,True Autumn-!-116.jpg,True_Autumn,True_Autumn,99.95,Yes
+Train,True Autumn-!-117.jpg,True_Autumn,True_Autumn,99.44,Yes
+Train,True Autumn-!-118.jpg,True_Autumn,True_Autumn,99.73,Yes
+Train,True Autumn-!-119.jpg,True_Autumn,True_Autumn,99.49,Yes
+Train,True Autumn-!-12.jpg,True_Autumn,True_Autumn,99.82,Yes
+Train,True Autumn-!-120.jpg,True_Autumn,True_Autumn,99.8,Yes
+Train,True Autumn-!-121.jpg,True_Autumn,True_Autumn,99.05,Yes
+Train,True Autumn-!-122.jpg,True_Autumn,True_Autumn,98.9,Yes
+Train,True Autumn-!-123.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-124.jpg,True_Autumn,True_Autumn,96.74,Yes
+Train,True Autumn-!-125.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-126.jpg,True_Autumn,True_Autumn,99.93,Yes
+Train,True Autumn-!-127.jpg,True_Autumn,True_Autumn,99.21,Yes
+Train,True Autumn-!-128.jpg,True_Autumn,True_Autumn,96.79,Yes
+Train,True Autumn-!-129.jpg,True_Autumn,True_Autumn,99.74,Yes
+Train,True Autumn-!-13.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-130.jpg,True_Autumn,True_Autumn,99.86,Yes
+Train,True Autumn-!-131.jpg,True_Autumn,True_Autumn,97.79,Yes
+Train,True Autumn-!-132.jpg,True_Autumn,True_Autumn,99.85,Yes
+Train,True Autumn-!-133.jpg,True_Autumn,True_Autumn,97.4,Yes
+Train,True Autumn-!-134.jpg,True_Autumn,True_Autumn,99.9,Yes
+Train,True Autumn-!-135.jpg,True_Autumn,True_Autumn,96.96,Yes
+Train,True Autumn-!-136.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-137.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-138.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-139.jpg,True_Autumn,True_Autumn,93.99,Yes
+Train,True Autumn-!-14.jpg,True_Autumn,True_Autumn,99.72,Yes
+Train,True Autumn-!-140.jpg,True_Autumn,True_Autumn,70.69,Yes
+Train,True Autumn-!-141.jpg,True_Autumn,True_Autumn,99.69,Yes
+Train,True Autumn-!-142.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-143.jpg,True_Autumn,True_Autumn,99.82,Yes
+Train,True Autumn-!-144.jpg,True_Autumn,True_Autumn,99.52,Yes
+Train,True Autumn-!-145.jpg,True_Autumn,True_Autumn,99.19,Yes
+Train,True Autumn-!-146.jpg,True_Autumn,True_Autumn,99.79,Yes
+Train,True Autumn-!-147.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-148.jpg,True_Autumn,True_Autumn,98.9,Yes
+Train,True Autumn-!-149.jpg,True_Autumn,True_Autumn,99.87,Yes
+Train,True Autumn-!-15.jpg,True_Autumn,True_Autumn,96.94,Yes
+Train,True Autumn-!-150.jpg,True_Autumn,True_Autumn,99.83,Yes
+Train,True Autumn-!-151.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-152.jpg,True_Autumn,True_Autumn,98.99,Yes
+Train,True Autumn-!-153.jpg,True_Autumn,True_Autumn,93.27,Yes
+Train,True Autumn-!-154.jpg,True_Autumn,True_Autumn,99.82,Yes
+Train,True Autumn-!-155.jpg,True_Autumn,True_Autumn,93.41,Yes
+Train,True Autumn-!-156.jpg,True_Autumn,True_Autumn,98.72,Yes
+Train,True Autumn-!-157.jpg,True_Autumn,True_Autumn,97.29,Yes
+Train,True Autumn-!-158.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-159.jpg,True_Autumn,True_Autumn,99.31,Yes
+Train,True Autumn-!-16.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-160.jpg,True_Autumn,True_Autumn,98.25,Yes
+Train,True Autumn-!-161.jpg,True_Autumn,True_Autumn,99.55,Yes
+Train,True Autumn-!-162.jpg,True_Autumn,True_Autumn,96.07,Yes
+Train,True Autumn-!-163.jpg,True_Autumn,True_Autumn,98.9,Yes
+Train,True Autumn-!-164.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-165.jpg,True_Autumn,True_Autumn,99.53,Yes
+Train,True Autumn-!-166.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-167.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-168.jpg,True_Autumn,True_Autumn,93.53,Yes
+Train,True Autumn-!-169.jpg,True_Autumn,True_Autumn,99.78,Yes
+Train,True Autumn-!-17.jpg,True_Autumn,True_Autumn,98.28,Yes
+Train,True Autumn-!-170.jpg,True_Autumn,True_Autumn,99.21,Yes
+Train,True Autumn-!-171.jpg,True_Autumn,True_Autumn,99.63,Yes
+Train,True Autumn-!-172.jpg,True_Autumn,True_Autumn,98.93,Yes
+Train,True Autumn-!-173.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-174.jpg,True_Autumn,True_Autumn,99.66,Yes
+Train,True Autumn-!-175.jpg,True_Autumn,True_Autumn,99.12,Yes
+Train,True Autumn-!-176.jpg,True_Autumn,True_Autumn,99.69,Yes
+Train,True Autumn-!-177.jpg,True_Autumn,True_Autumn,99.48,Yes
+Train,True Autumn-!-178.jpg,True_Autumn,True_Autumn,95.16,Yes
+Train,True Autumn-!-179.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-18.jpg,True_Autumn,True_Autumn,99.88,Yes
+Train,True Autumn-!-180.jpg,True_Autumn,True_Winter,48.25,No
+Train,True Autumn-!-181.jpg,True_Autumn,True_Autumn,97.99,Yes
+Train,True Autumn-!-182.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-183.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-184.jpg,True_Autumn,True_Autumn,99.53,Yes
+Train,True Autumn-!-185.jpg,True_Autumn,True_Autumn,99.74,Yes
+Train,True Autumn-!-186.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-187.jpg,True_Autumn,True_Autumn,97.73,Yes
+Train,True Autumn-!-188.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-189.jpg,True_Autumn,True_Autumn,99.77,Yes
+Train,True Autumn-!-19.jpg,True_Autumn,True_Autumn,90.06,Yes
+Train,True Autumn-!-190.jpg,True_Autumn,True_Autumn,99.9,Yes
+Train,True Autumn-!-191.jpg,True_Autumn,True_Autumn,99.18,Yes
+Train,True Autumn-!-192.jpg,True_Autumn,True_Autumn,91.44,Yes
+Train,True Autumn-!-193.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-194.jpg,True_Autumn,True_Autumn,97.25,Yes
+Train,True Autumn-!-195.jpg,True_Autumn,True_Autumn,99.78,Yes
+Train,True Autumn-!-196.jpg,True_Autumn,True_Autumn,94.59,Yes
+Train,True Autumn-!-197.jpg,True_Autumn,True_Autumn,99.2,Yes
+Train,True Autumn-!-198.jpg,True_Autumn,True_Autumn,81.8,Yes
+Train,True Autumn-!-199.jpg,True_Autumn,True_Autumn,99.94,Yes
+Train,True Autumn-!-2.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-20.jpg,True_Autumn,True_Autumn,98.53,Yes
+Train,True Autumn-!-200.jpg,True_Autumn,True_Autumn,99.84,Yes
+Train,True Autumn-!-201.jpg,True_Autumn,True_Autumn,99.91,Yes
+Train,True Autumn-!-202.jpg,True_Autumn,True_Autumn,99.46,Yes
+Train,True Autumn-!-203.jpg,True_Autumn,True_Autumn,99.62,Yes
+Train,True Autumn-!-204.jpg,True_Autumn,True_Autumn,98.72,Yes
+Train,True Autumn-!-205.jpg,True_Autumn,True_Autumn,99.85,Yes
+Train,True Autumn-!-206.jpg,True_Autumn,True_Autumn,95.7,Yes
+Train,True Autumn-!-207.jpg,True_Autumn,True_Autumn,99.91,Yes
+Train,True Autumn-!-208.jpg,True_Autumn,True_Autumn,99.33,Yes
+Train,True Autumn-!-209.jpg,True_Autumn,True_Autumn,99.95,Yes
+Train,True Autumn-!-21.jpg,True_Autumn,True_Autumn,99.17,Yes
+Train,True Autumn-!-210.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-211.jpg,True_Autumn,True_Autumn,99.48,Yes
+Train,True Autumn-!-212.jpg,True_Autumn,True_Autumn,96.82,Yes
+Train,True Autumn-!-213.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-214.jpg,True_Autumn,True_Autumn,98.96,Yes
+Train,True Autumn-!-215.jpg,True_Autumn,True_Autumn,99.85,Yes
+Train,True Autumn-!-216.jpg,True_Autumn,True_Autumn,99.84,Yes
+Train,True Autumn-!-217.jpg,True_Autumn,True_Autumn,98.82,Yes
+Train,True Autumn-!-218.jpg,True_Autumn,True_Autumn,94.19,Yes
+Train,True Autumn-!-219.jpg,True_Autumn,True_Autumn,99.95,Yes
+Train,True Autumn-!-22.jpg,True_Autumn,True_Autumn,99.7,Yes
+Train,True Autumn-!-220.jpg,True_Autumn,True_Autumn,99.86,Yes
+Train,True Autumn-!-221.jpg,True_Autumn,True_Autumn,99.88,Yes
+Train,True Autumn-!-222.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-223.jpg,True_Autumn,True_Autumn,99.04,Yes
+Train,True Autumn-!-224.jpg,True_Autumn,True_Autumn,99.9,Yes
+Train,True Autumn-!-225.jpg,True_Autumn,True_Autumn,79.99,Yes
+Train,True Autumn-!-226.jpg,True_Autumn,True_Autumn,100,Yes
+Train,True Autumn-!-227.jpg,True_Autumn,True_Autumn,99.94,Yes
+Train,True Autumn-!-228.jpg,True_Autumn,True_Autumn,99.7,Yes
+Train,True Autumn-!-229.jpg,True_Autumn,True_Autumn,98.58,Yes
+Train,True Autumn-!-23.jpg,True_Autumn,True_Autumn,99.76,Yes
+Train,True Autumn-!-230.jpg,True_Autumn,True_Autumn,99.59,Yes
+Train,True Autumn-!-231.jpg,True_Autumn,True_Autumn,93.81,Yes
+Train,True Autumn-!-232.jpg,True_Autumn,True_Autumn,99.81,Yes
+Train,True Autumn-!-233.jpg,True_Autumn,True_Autumn,87.86,Yes
+Train,True Autumn-!-234.jpg,True_Autumn,True_Autumn,98.91,Yes
+Train,True Autumn-!-235.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-236.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-237.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-238.jpg,True_Autumn,True_Autumn,99.76,Yes
+Train,True Autumn-!-239.jpg,True_Autumn,True_Autumn,99.86,Yes
+Train,True Autumn-!-24.jpg,True_Autumn,True_Autumn,95.99,Yes
+Train,True Autumn-!-240.jpg,True_Autumn,True_Autumn,99.83,Yes
+Train,True Autumn-!-241.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-242.jpg,True_Autumn,True_Autumn,99.75,Yes
+Train,True Autumn-!-243.jpg,True_Autumn,True_Autumn,99.81,Yes
+Train,True Autumn-!-244.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-245.jpg,True_Autumn,True_Autumn,97.91,Yes
+Train,True Autumn-!-246.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-247.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-248.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-249.jpg,True_Autumn,True_Autumn,99.75,Yes
+Train,True Autumn-!-25.jpg,True_Autumn,True_Autumn,99.73,Yes
+Train,True Autumn-!-250.jpg,True_Autumn,True_Autumn,99.94,Yes
+Train,True Autumn-!-251.jpg,True_Autumn,True_Autumn,98.4,Yes
+Train,True Autumn-!-252.jpg,True_Autumn,True_Autumn,98.86,Yes
+Train,True Autumn-!-253.jpg,True_Autumn,True_Autumn,98.46,Yes
+Train,True Autumn-!-254.jpg,True_Autumn,True_Autumn,100,Yes
+Train,True Autumn-!-255.jpg,True_Autumn,True_Autumn,99.32,Yes
+Train,True Autumn-!-256.jpg,True_Autumn,True_Autumn,93.92,Yes
+Train,True Autumn-!-257.jpg,True_Autumn,True_Autumn,100,Yes
+Train,True Autumn-!-258.jpg,True_Autumn,True_Autumn,97.27,Yes
+Train,True Autumn-!-259.jpg,True_Autumn,True_Autumn,99.77,Yes
+Train,True Autumn-!-26.jpg,True_Autumn,True_Autumn,99.78,Yes
+Train,True Autumn-!-260.jpg,True_Autumn,True_Autumn,99.72,Yes
+Train,True Autumn-!-261.jpg,True_Autumn,True_Autumn,99.64,Yes
+Train,True Autumn-!-262.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-263.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-264.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-265.jpg,True_Autumn,True_Autumn,98.51,Yes
+Train,True Autumn-!-266.jpg,True_Autumn,True_Autumn,99.84,Yes
+Train,True Autumn-!-267.jpg,True_Autumn,True_Autumn,98.33,Yes
+Train,True Autumn-!-268.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-269.jpg,True_Autumn,True_Autumn,99.64,Yes
+Train,True Autumn-!-27.jpg,True_Autumn,True_Autumn,99.93,Yes
+Train,True Autumn-!-270.jpg,True_Autumn,True_Autumn,98.92,Yes
+Train,True Autumn-!-271.jpg,True_Autumn,True_Autumn,90.41,Yes
+Train,True Autumn-!-272.jpg,True_Autumn,True_Autumn,87.39,Yes
+Train,True Autumn-!-273.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-274.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-275.jpg,True_Autumn,True_Autumn,99.87,Yes
+Train,True Autumn-!-276.jpg,True_Autumn,True_Autumn,97.63,Yes
+Train,True Autumn-!-277.jpg,True_Autumn,True_Autumn,98.75,Yes
+Train,True Autumn-!-278.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-279.jpg,True_Autumn,True_Autumn,97.83,Yes
+Train,True Autumn-!-28.jpg,True_Autumn,True_Autumn,98.27,Yes
+Train,True Autumn-!-280.jpg,True_Autumn,True_Autumn,95.35,Yes
+Train,True Autumn-!-281.jpg,True_Autumn,True_Autumn,99.85,Yes
+Train,True Autumn-!-282.jpg,True_Autumn,True_Autumn,93.59,Yes
+Train,True Autumn-!-283.jpg,True_Autumn,True_Autumn,99.84,Yes
+Train,True Autumn-!-284.jpg,True_Autumn,True_Autumn,99.4,Yes
+Train,True Autumn-!-285.jpg,True_Autumn,True_Autumn,99.74,Yes
+Train,True Autumn-!-286.jpg,True_Autumn,True_Autumn,99.22,Yes
+Train,True Autumn-!-287.jpg,True_Autumn,True_Autumn,99.17,Yes
+Train,True Autumn-!-288.jpg,True_Autumn,True_Autumn,99.08,Yes
+Train,True Autumn-!-289.jpg,True_Autumn,True_Autumn,97.91,Yes
+Train,True Autumn-!-29.jpg,True_Autumn,True_Autumn,97.34,Yes
+Train,True Autumn-!-290.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-291.jpg,True_Autumn,True_Autumn,99.83,Yes
+Train,True Autumn-!-292.jpg,True_Autumn,True_Autumn,100,Yes
+Train,True Autumn-!-293.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-294.jpg,True_Autumn,True_Autumn,99.61,Yes
+Train,True Autumn-!-295.jpg,True_Autumn,True_Autumn,85.52,Yes
+Train,True Autumn-!-296.jpg,True_Autumn,True_Autumn,99.63,Yes
+Train,True Autumn-!-297.jpg,True_Autumn,True_Autumn,99.9,Yes
+Train,True Autumn-!-298.jpg,True_Autumn,True_Autumn,92.16,Yes
+Train,True Autumn-!-299.jpg,True_Autumn,True_Autumn,99.93,Yes
+Train,True Autumn-!-3.jpg,True_Autumn,True_Autumn,90.31,Yes
+Train,True Autumn-!-30.jpg,True_Autumn,True_Autumn,97.92,Yes
+Train,True Autumn-!-300.jpg,True_Autumn,True_Autumn,92.98,Yes
+Train,True Autumn-!-301.jpg,True_Autumn,True_Autumn,97.71,Yes
+Train,True Autumn-!-302.jpg,True_Autumn,True_Autumn,98.87,Yes
+Train,True Autumn-!-303.jpg,True_Autumn,True_Autumn,99.1,Yes
+Train,True Autumn-!-304.jpg,True_Autumn,True_Autumn,99.61,Yes
+Train,True Autumn-!-305.jpg,True_Autumn,True_Autumn,97.26,Yes
+Train,True Autumn-!-306.jpg,True_Autumn,True_Autumn,98.92,Yes
+Train,True Autumn-!-307.jpg,True_Autumn,True_Autumn,99.71,Yes
+Train,True Autumn-!-308.jpg,True_Autumn,True_Autumn,99.33,Yes
+Train,True Autumn-!-309.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-31.jpg,True_Autumn,True_Autumn,99.62,Yes
+Train,True Autumn-!-310.jpg,True_Autumn,True_Autumn,99.3,Yes
+Train,True Autumn-!-311.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-312.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-313.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-314.jpg,True_Autumn,True_Autumn,99.95,Yes
+Train,True Autumn-!-315.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-316.jpg,True_Autumn,True_Autumn,99.05,Yes
+Train,True Autumn-!-317.jpg,True_Autumn,True_Autumn,100,Yes
+Train,True Autumn-!-318.jpg,True_Autumn,True_Autumn,99.35,Yes
+Train,True Autumn-!-319.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-32.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-320.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-321.jpg,True_Autumn,True_Autumn,100,Yes
+Train,True Autumn-!-322.jpg,True_Autumn,True_Autumn,99.79,Yes
+Train,True Autumn-!-323.jpg,True_Autumn,True_Autumn,93.59,Yes
+Train,True Autumn-!-324.jpg,True_Autumn,True_Autumn,100,Yes
+Train,True Autumn-!-325.jpg,True_Autumn,True_Autumn,96.68,Yes
+Train,True Autumn-!-326.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-327.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-328.jpg,True_Autumn,True_Autumn,95.06,Yes
+Train,True Autumn-!-329.jpg,True_Autumn,True_Autumn,99.85,Yes
+Train,True Autumn-!-33.jpg,True_Autumn,True_Autumn,96.06,Yes
+Train,True Autumn-!-330.jpg,True_Autumn,True_Autumn,80.95,Yes
+Train,True Autumn-!-331.jpg,True_Autumn,True_Autumn,99.84,Yes
+Train,True Autumn-!-332.jpg,True_Autumn,True_Autumn,98.82,Yes
+Train,True Autumn-!-333.jpg,True_Autumn,True_Autumn,99.8,Yes
+Train,True Autumn-!-334.jpg,True_Autumn,True_Autumn,98.49,Yes
+Train,True Autumn-!-335.jpg,True_Autumn,True_Autumn,99.83,Yes
+Train,True Autumn-!-336.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-337.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-338.jpg,True_Autumn,True_Autumn,98.51,Yes
+Train,True Autumn-!-339.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-34.jpg,True_Autumn,True_Autumn,99.84,Yes
+Train,True Autumn-!-340.jpg,True_Autumn,True_Autumn,99.61,Yes
+Train,True Autumn-!-341.jpg,True_Autumn,True_Autumn,99.27,Yes
+Train,True Autumn-!-342.jpg,True_Autumn,True_Autumn,99.34,Yes
+Train,True Autumn-!-343.jpg,True_Autumn,True_Autumn,98.85,Yes
+Train,True Autumn-!-344.jpg,True_Autumn,True_Autumn,99.84,Yes
+Train,True Autumn-!-345.jpg,True_Autumn,True_Autumn,99.34,Yes
+Train,True Autumn-!-346.jpg,True_Autumn,True_Autumn,99.72,Yes
+Train,True Autumn-!-347.jpg,True_Autumn,True_Autumn,99.74,Yes
+Train,True Autumn-!-348.jpg,True_Autumn,True_Autumn,99.11,Yes
+Train,True Autumn-!-349.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-35.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-350.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-351.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-352.jpg,True_Autumn,True_Autumn,99.88,Yes
+Train,True Autumn-!-353.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-354.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-355.jpg,True_Autumn,True_Autumn,99.8,Yes
+Train,True Autumn-!-356.jpg,True_Autumn,True_Autumn,99.48,Yes
+Train,True Autumn-!-357.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-358.jpg,True_Autumn,True_Autumn,99.93,Yes
+Train,True Autumn-!-359.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-36.jpg,True_Autumn,True_Autumn,94.07,Yes
+Train,True Autumn-!-360.jpg,True_Autumn,True_Autumn,99.25,Yes
+Train,True Autumn-!-361.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-362.jpg,True_Autumn,True_Autumn,99.13,Yes
+Train,True Autumn-!-363.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-364.jpg,True_Autumn,True_Autumn,99.67,Yes
+Train,True Autumn-!-365.jpg,True_Autumn,True_Autumn,99.83,Yes
+Train,True Autumn-!-366.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-367.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-368.jpg,True_Autumn,True_Autumn,99.1,Yes
+Train,True Autumn-!-369.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-37.jpg,True_Autumn,True_Autumn,99.94,Yes
+Train,True Autumn-!-370.jpg,True_Autumn,True_Autumn,99.91,Yes
+Train,True Autumn-!-371.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-372.jpg,True_Autumn,True_Autumn,99.88,Yes
+Train,True Autumn-!-373.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-374.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-375.jpg,True_Autumn,True_Autumn,99.25,Yes
+Train,True Autumn-!-376.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-377.jpg,True_Autumn,True_Autumn,99.13,Yes
+Train,True Autumn-!-378.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-379.jpg,True_Autumn,True_Autumn,99.67,Yes
+Train,True Autumn-!-38.jpg,True_Autumn,True_Autumn,98.54,Yes
+Train,True Autumn-!-380.jpg,True_Autumn,True_Autumn,99.83,Yes
+Train,True Autumn-!-381.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-382.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-383.jpg,True_Autumn,True_Autumn,99.1,Yes
+Train,True Autumn-!-384.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-385.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-386.jpg,True_Autumn,True_Autumn,99.91,Yes
+Train,True Autumn-!-387.jpg,True_Autumn,True_Autumn,99.88,Yes
+Train,True Autumn-!-388.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-389.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-39.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-390.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-391.jpg,True_Autumn,True_Autumn,99.7,Yes
+Train,True Autumn-!-392.jpg,True_Autumn,True_Autumn,99.22,Yes
+Train,True Autumn-!-393.jpg,True_Autumn,True_Autumn,99.21,Yes
+Train,True Autumn-!-394.jpg,True_Autumn,True_Autumn,96.31,Yes
+Train,True Autumn-!-395.jpg,True_Autumn,True_Autumn,97.84,Yes
+Train,True Autumn-!-396.jpg,True_Autumn,True_Autumn,96.91,Yes
+Train,True Autumn-!-397.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-398.jpg,True_Autumn,True_Autumn,99.76,Yes
+Train,True Autumn-!-399.jpg,True_Autumn,True_Autumn,99.62,Yes
+Train,True Autumn-!-4.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-40.jpg,True_Autumn,True_Autumn,98.28,Yes
+Train,True Autumn-!-400.jpg,True_Autumn,True_Autumn,93.66,Yes
+Train,True Autumn-!-401.jpg,True_Autumn,True_Autumn,99.95,Yes
+Train,True Autumn-!-402.jpg,True_Autumn,True_Autumn,99.25,Yes
+Train,True Autumn-!-403.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-404.jpg,True_Autumn,True_Autumn,99.75,Yes
+Train,True Autumn-!-405.jpg,True_Autumn,True_Autumn,99.41,Yes
+Train,True Autumn-!-406.jpg,True_Autumn,True_Autumn,99.53,Yes
+Train,True Autumn-!-407.jpg,True_Autumn,True_Autumn,99.76,Yes
+Train,True Autumn-!-408.jpg,True_Autumn,True_Autumn,99.94,Yes
+Train,True Autumn-!-409.jpg,True_Autumn,True_Autumn,96.65,Yes
+Train,True Autumn-!-41.jpg,True_Autumn,True_Autumn,99.93,Yes
+Train,True Autumn-!-410.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-411.jpg,True_Autumn,True_Autumn,99.64,Yes
+Train,True Autumn-!-412.jpg,True_Autumn,True_Autumn,98.47,Yes
+Train,True Autumn-!-413.jpg,True_Autumn,True_Autumn,95.96,Yes
+Train,True Autumn-!-414.jpg,True_Autumn,True_Autumn,99.89,Yes
+Train,True Autumn-!-415.jpg,True_Autumn,True_Autumn,99.82,Yes
+Train,True Autumn-!-416.jpg,True_Autumn,True_Autumn,99.83,Yes
+Train,True Autumn-!-417.jpg,True_Autumn,True_Autumn,96.96,Yes
+Train,True Autumn-!-418.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-419.jpg,True_Autumn,True_Autumn,99.31,Yes
+Train,True Autumn-!-42.jpg,True_Autumn,True_Autumn,99.8,Yes
+Train,True Autumn-!-420.jpg,True_Autumn,True_Autumn,96.56,Yes
+Train,True Autumn-!-421.jpg,True_Autumn,True_Autumn,97.48,Yes
+Train,True Autumn-!-422.jpg,True_Autumn,True_Autumn,99.05,Yes
+Train,True Autumn-!-423.jpg,True_Autumn,True_Autumn,98.21,Yes
+Train,True Autumn-!-424.jpg,True_Autumn,True_Autumn,99.76,Yes
+Train,True Autumn-!-43.jpg,True_Autumn,True_Autumn,98.83,Yes
+Train,True Autumn-!-44.jpg,True_Autumn,True_Autumn,99.81,Yes
+Train,True Autumn-!-45.jpg,True_Autumn,True_Autumn,99.79,Yes
+Train,True Autumn-!-46.jpg,True_Autumn,True_Autumn,99.54,Yes
+Train,True Autumn-!-47.jpg,True_Autumn,True_Autumn,99.92,Yes
+Train,True Autumn-!-48.jpg,True_Autumn,True_Autumn,99.84,Yes
+Train,True Autumn-!-49.jpg,True_Autumn,True_Autumn,99.43,Yes
+Train,True Autumn-!-5.jpg,True_Autumn,True_Autumn,96.27,Yes
+Train,True Autumn-!-50.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-51.jpg,True_Autumn,True_Autumn,99.83,Yes
+Train,True Autumn-!-52.jpg,True_Autumn,True_Autumn,88.28,Yes
+Train,True Autumn-!-53.jpg,True_Autumn,True_Autumn,99.63,Yes
+Train,True Autumn-!-54.jpg,True_Autumn,True_Autumn,99.06,Yes
+Train,True Autumn-!-55.jpg,True_Autumn,True_Autumn,99.88,Yes
+Train,True Autumn-!-56.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-57.jpg,True_Autumn,True_Autumn,99.84,Yes
+Train,True Autumn-!-58.jpg,True_Autumn,True_Autumn,99.53,Yes
+Train,True Autumn-!-59.jpg,True_Autumn,True_Autumn,97.79,Yes
+Train,True Autumn-!-6.jpg,True_Autumn,True_Autumn,99.7,Yes
+Train,True Autumn-!-60.jpg,True_Autumn,True_Autumn,98.13,Yes
+Train,True Autumn-!-61.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-62.jpg,True_Autumn,True_Autumn,99.8,Yes
+Train,True Autumn-!-63.jpg,True_Autumn,True_Autumn,99.96,Yes
+Train,True Autumn-!-64.jpg,True_Autumn,True_Autumn,99.65,Yes
+Train,True Autumn-!-65.jpg,True_Autumn,True_Autumn,99.85,Yes
+Train,True Autumn-!-66.jpg,True_Autumn,True_Autumn,98.71,Yes
+Train,True Autumn-!-67.jpg,True_Autumn,True_Autumn,99.78,Yes
+Train,True Autumn-!-68.jpg,True_Autumn,True_Autumn,99.72,Yes
+Train,True Autumn-!-69.jpg,True_Autumn,True_Autumn,99.99,Yes
+Train,True Autumn-!-7.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-70.jpg,True_Autumn,True_Autumn,99.98,Yes
+Train,True Autumn-!-71.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-72.jpg,True_Autumn,True_Autumn,99.08,Yes
+Train,True Autumn-!-73.jpg,True_Autumn,True_Autumn,96.68,Yes
+Train,True Autumn-!-74.jpg,True_Autumn,True_Autumn,91.41,Yes
+Train,True Autumn-!-75.jpg,True_Autumn,True_Autumn,48.91,Yes
+Train,True Autumn-!-76.jpg,True_Autumn,True_Autumn,99.82,Yes
+Train,True Autumn-!-77.jpg,True_Autumn,True_Autumn,98.95,Yes
+Train,True Autumn-!-78.jpg,True_Autumn,True_Autumn,96.32,Yes
+Train,True Autumn-!-79.jpg,True_Autumn,True_Autumn,99.97,Yes
+Train,True Autumn-!-8.jpg,True_Autumn,True_Autumn,99.28,Yes
+Train,True Autumn-!-80.jpg,True_Autumn,True_Autumn,99.94,Yes
+Train,True Autumn-!-81.jpg,True_Autumn,True_Autumn,97.77,Yes
+Train,True Autumn-!-82.jpg,True_Autumn,True_Autumn,99.39,Yes
+Train,True Autumn-!-83.jpg,True_Autumn,True_Autumn,99.73,Yes
+Train,True Autumn-!-84.jpg,True_Autumn,True_Autumn,94.53,Yes
+Train,True Autumn-!-85.jpg,True_Autumn,True_Autumn,99.62,Yes
+Train,True Autumn-!-86.jpg,True_Autumn,True_Autumn,99.38,Yes
+Train,True Autumn-!-87.jpg,True_Autumn,True_Autumn,99.15,Yes
+Train,True Autumn-!-88.jpg,True_Autumn,True_Autumn,98.3,Yes
+Train,True Autumn-!-89.jpg,True_Autumn,True_Autumn,44.26,Yes
+Train,True Autumn-!-9.jpg,True_Autumn,True_Autumn,97.4,Yes
+Train,True Autumn-!-90.jpg,True_Autumn,True_Autumn,98.17,Yes
+Train,True Autumn-!-91.jpg,True_Autumn,True_Autumn,99.22,Yes
+Train,True Autumn-!-92.jpg,True_Autumn,True_Autumn,99.81,Yes
+Train,True Autumn-!-93.jpg,True_Autumn,True_Autumn,99.63,Yes
+Train,True Autumn-!-94.jpg,True_Autumn,True_Autumn,99.95,Yes
+Train,True Autumn-!-95.jpg,True_Autumn,True_Autumn,100,Yes
+Train,True Autumn-!-96.jpg,True_Autumn,True_Autumn,99,Yes
+Train,True Autumn-!-97.jpg,True_Autumn,True_Autumn,99.91,Yes
+Train,True Autumn-!-98.jpg,True_Autumn,True_Autumn,99.8,Yes
+Train,True Autumn-!-99.jpg,True_Autumn,True_Autumn,99.73,Yes
+Train,True Spring-!-0.jpg,True_Spring,True_Spring,99.1,Yes
+Train,True Spring-!-1.jpg,True_Spring,True_Spring,99.76,Yes
+Train,True Spring-!-10.jpg,True_Spring,True_Spring,92.99,Yes
+Train,True Spring-!-100.jpg,True_Spring,True_Spring,99.89,Yes
+Train,True Spring-!-101.jpg,True_Spring,True_Spring,99.85,Yes
+Train,True Spring-!-102.jpg,True_Spring,True_Spring,98.4,Yes
+Train,True Spring-!-103.jpg,True_Spring,True_Spring,99.72,Yes
+Train,True Spring-!-104.jpg,True_Spring,True_Spring,99.99,Yes
+Train,True Spring-!-105.jpg,True_Spring,True_Spring,99.42,Yes
+Train,True Spring-!-106.jpg,True_Spring,True_Spring,90.6,Yes
+Train,True Spring-!-107.jpg,True_Spring,True_Spring,98.04,Yes
+Train,True Spring-!-108.jpg,True_Spring,True_Spring,100,Yes
+Train,True Spring-!-109.jpg,True_Spring,True_Spring,97.85,Yes
+Train,True Spring-!-11.jpg,True_Spring,True_Spring,95.79,Yes
+Train,True Spring-!-110.jpg,True_Spring,True_Spring,99.1,Yes
+Train,True Spring-!-111.jpg,True_Spring,True_Spring,99.78,Yes
+Train,True Spring-!-112.jpg,True_Spring,True_Spring,96.88,Yes
+Train,True Spring-!-113.jpg,True_Spring,True_Spring,99.59,Yes
+Train,True Spring-!-114.jpg,True_Spring,True_Spring,93.62,Yes
+Train,True Spring-!-115.jpg,True_Spring,True_Spring,98.24,Yes
+Train,True Spring-!-116.jpg,True_Spring,True_Spring,87.51,Yes
+Train,True Spring-!-117.jpg,True_Spring,True_Spring,99.82,Yes
+Train,True Spring-!-118.jpg,True_Spring,True_Spring,99.96,Yes
+Train,True Spring-!-119.jpg,True_Spring,True_Spring,96,Yes
+Train,True Spring-!-12.jpg,True_Spring,True_Spring,99.72,Yes
+Train,True Spring-!-120.jpg,True_Spring,True_Spring,97.18,Yes
+Train,True Spring-!-121.jpg,True_Spring,True_Spring,96.16,Yes
+Train,True Spring-!-122.jpg,True_Spring,True_Spring,97.93,Yes
+Train,True Spring-!-123.jpg,True_Spring,True_Spring,99.91,Yes
+Train,True Spring-!-124.jpg,True_Spring,True_Spring,99.46,Yes
+Train,True Spring-!-125.jpg,True_Spring,True_Spring,80.62,Yes
+Train,True Spring-!-126.jpg,True_Spring,True_Spring,97.98,Yes
+Train,True Spring-!-127.jpg,True_Spring,True_Spring,88.59,Yes
+Train,True Spring-!-128.jpg,True_Spring,True_Spring,98.87,Yes
+Train,True Spring-!-129.jpg,True_Spring,True_Spring,96.8,Yes
+Train,True Spring-!-13.jpg,True_Spring,True_Spring,99.71,Yes
+Train,True Spring-!-130.jpg,True_Spring,True_Spring,99.77,Yes
+Train,True Spring-!-131.jpg,True_Spring,True_Spring,98.75,Yes
+Train,True Spring-!-132.jpg,True_Spring,True_Spring,98.12,Yes
+Train,True Spring-!-133.jpg,True_Spring,True_Spring,99.01,Yes
+Train,True Spring-!-134.jpg,True_Spring,True_Spring,99.87,Yes
+Train,True Spring-!-135.jpg,True_Spring,True_Spring,99.78,Yes
+Train,True Spring-!-136.jpg,True_Spring,True_Spring,99.71,Yes
+Train,True Spring-!-137.jpg,True_Spring,True_Spring,99.65,Yes
+Train,True Spring-!-138.jpg,True_Spring,True_Spring,99.96,Yes
+Train,True Spring-!-139.jpg,True_Spring,True_Spring,94.72,Yes
+Train,True Spring-!-14.jpg,True_Spring,True_Spring,99.98,Yes
+Train,True Spring-!-140.jpg,True_Spring,True_Spring,95.66,Yes
+Train,True Spring-!-141.jpg,True_Spring,True_Spring,99.97,Yes
+Train,True Spring-!-142.jpg,True_Spring,True_Spring,99.43,Yes
+Train,True Spring-!-143.jpg,True_Spring,True_Spring,99.18,Yes
+Train,True Spring-!-144.jpg,True_Spring,True_Spring,99.96,Yes
+Train,True Spring-!-145.jpg,True_Spring,True_Spring,87.25,Yes
+Train,True Spring-!-146.jpg,True_Spring,True_Spring,96.4,Yes
+Train,True Spring-!-147.jpg,True_Spring,True_Spring,94.74,Yes
+Train,True Spring-!-148.jpg,True_Spring,True_Spring,85.58,Yes
+Train,True Spring-!-149.jpg,True_Spring,True_Spring,99.25,Yes
+Train,True Spring-!-15.jpg,True_Spring,True_Spring,99.56,Yes
+Train,True Spring-!-150.jpg,True_Spring,True_Spring,99.49,Yes
+Train,True Spring-!-151.jpg,True_Spring,True_Spring,59.94,Yes
+Train,True Spring-!-152.jpg,True_Spring,True_Spring,97.17,Yes
+Train,True Spring-!-153.jpg,True_Spring,True_Spring,95.52,Yes
+Train,True Spring-!-154.jpg,True_Spring,True_Spring,99.43,Yes
+Train,True Spring-!-155.jpg,True_Spring,True_Spring,96.58,Yes
+Train,True Spring-!-156.jpg,True_Spring,True_Spring,99.11,Yes
+Train,True Spring-!-157.jpg,True_Spring,True_Spring,99.95,Yes
+Train,True Spring-!-158.jpg,True_Spring,True_Spring,98.85,Yes
+Train,True Spring-!-159.jpg,True_Spring,True_Spring,99.7,Yes
+Train,True Spring-!-16.jpg,True_Spring,True_Spring,99.99,Yes
+Train,True Spring-!-160.jpg,True_Spring,True_Spring,99.73,Yes
+Train,True Spring-!-161.jpg,True_Spring,True_Spring,99.47,Yes
+Train,True Spring-!-162.jpg,True_Spring,True_Spring,87.88,Yes
+Train,True Spring-!-163.jpg,True_Spring,True_Spring,98.34,Yes
+Train,True Spring-!-164.jpg,True_Spring,True_Spring,97.1,Yes
+Train,True Spring-!-165.jpg,True_Spring,True_Spring,99.82,Yes
+Train,True Spring-!-166.jpg,True_Spring,True_Spring,95.11,Yes
+Train,True Spring-!-167.jpg,True_Spring,True_Spring,96.13,Yes
+Train,True Spring-!-168.jpg,True_Spring,True_Spring,98.09,Yes
+Train,True Spring-!-169.jpg,True_Spring,True_Spring,99.31,Yes
+Train,True Spring-!-17.jpg,True_Spring,True_Spring,98.53,Yes
+Train,True Spring-!-170.jpg,True_Spring,True_Spring,98.66,Yes
+Train,True Spring-!-171.jpg,True_Spring,True_Spring,88.1,Yes
+Train,True Spring-!-172.jpg,True_Spring,True_Spring,99.72,Yes
+Train,True Spring-!-173.jpg,True_Spring,True_Spring,99.85,Yes
+Train,True Spring-!-174.jpg,True_Spring,True_Spring,98.77,Yes
+Train,True Spring-!-175.jpg,True_Spring,True_Spring,89.41,Yes
+Train,True Spring-!-176.jpg,True_Spring,True_Spring,96.01,Yes
+Train,True Spring-!-177.jpg,True_Spring,True_Spring,93.42,Yes
+Train,True Spring-!-178.jpg,True_Spring,True_Spring,99.41,Yes
+Train,True Spring-!-179.jpg,True_Spring,True_Spring,96.42,Yes
+Train,True Spring-!-18.jpg,True_Spring,True_Spring,99.26,Yes
+Train,True Spring-!-180.jpg,True_Spring,True_Spring,99.6,Yes
+Train,True Spring-!-181.jpg,True_Spring,Warm,45.26,No
+Train,True Spring-!-182.jpg,True_Spring,True_Spring,99.5,Yes
+Train,True Spring-!-183.jpg,True_Spring,True_Spring,98.72,Yes
+Train,True Spring-!-184.jpg,True_Spring,True_Spring,99.82,Yes
+Train,True Spring-!-185.jpg,True_Spring,True_Spring,95.52,Yes
+Train,True Spring-!-186.jpg,True_Spring,True_Spring,87.58,Yes
+Train,True Spring-!-187.jpg,True_Spring,True_Spring,98.93,Yes
+Train,True Spring-!-188.jpg,True_Spring,True_Spring,99.35,Yes
+Train,True Spring-!-189.jpg,True_Spring,True_Spring,91.05,Yes
+Train,True Spring-!-19.jpg,True_Spring,True_Spring,99.51,Yes
+Train,True Spring-!-190.jpg,True_Spring,True_Spring,99.18,Yes
+Train,True Spring-!-191.jpg,True_Spring,True_Spring,81.71,Yes
+Train,True Spring-!-192.jpg,True_Spring,True_Spring,99.67,Yes
+Train,True Spring-!-193.jpg,True_Spring,True_Spring,98.4,Yes
+Train,True Spring-!-194.jpg,True_Spring,True_Spring,99.73,Yes
+Train,True Spring-!-195.jpg,True_Spring,True_Spring,99.39,Yes
+Train,True Spring-!-196.jpg,True_Spring,True_Spring,99.32,Yes
+Train,True Spring-!-197.jpg,True_Spring,True_Spring,99.94,Yes
+Train,True Spring-!-198.jpg,True_Spring,True_Spring,99.68,Yes
+Train,True Spring-!-199.jpg,True_Spring,True_Spring,98.01,Yes
+Train,True Spring-!-2.jpg,True_Spring,True_Spring,68.58,Yes
+Train,True Spring-!-20.jpg,True_Spring,True_Spring,99.47,Yes
+Train,True Spring-!-200.jpg,True_Spring,True_Spring,97.8,Yes
+Train,True Spring-!-201.jpg,True_Spring,True_Spring,99.73,Yes
+Train,True Spring-!-202.jpg,True_Spring,True_Spring,99.85,Yes
+Train,True Spring-!-203.jpg,True_Spring,True_Spring,93.78,Yes
+Train,True Spring-!-204.jpg,True_Spring,True_Spring,99.65,Yes
+Train,True Spring-!-205.jpg,True_Spring,True_Spring,97.82,Yes
+Train,True Spring-!-206.jpg,True_Spring,True_Spring,97.2,Yes
+Train,True Spring-!-207.jpg,True_Spring,True_Spring,92.05,Yes
+Train,True Spring-!-208.jpg,True_Spring,True_Spring,99.88,Yes
+Train,True Spring-!-209.jpg,True_Spring,True_Spring,98.68,Yes
+Train,True Spring-!-21.jpg,True_Spring,True_Spring,98.73,Yes
+Train,True Spring-!-210.jpg,True_Spring,True_Spring,99.27,Yes
+Train,True Spring-!-211.jpg,True_Spring,True_Spring,97.62,Yes
+Train,True Spring-!-212.jpg,True_Spring,True_Spring,99.01,Yes
+Train,True Spring-!-213.jpg,True_Spring,True_Spring,99.88,Yes
+Train,True Spring-!-214.jpg,True_Spring,True_Spring,99.25,Yes
+Train,True Spring-!-215.jpg,True_Spring,True_Spring,98.16,Yes
+Train,True Spring-!-216.jpg,True_Spring,True_Spring,99.83,Yes
+Train,True Spring-!-217.jpg,True_Spring,True_Spring,99.85,Yes
+Train,True Spring-!-218.jpg,True_Spring,True_Spring,93.69,Yes
+Train,True Spring-!-219.jpg,True_Spring,True_Spring,98.67,Yes
+Train,True Spring-!-22.jpg,True_Spring,True_Spring,97.07,Yes
+Train,True Spring-!-220.jpg,True_Spring,True_Spring,88.82,Yes
+Train,True Spring-!-221.jpg,True_Spring,True_Spring,98.87,Yes
+Train,True Spring-!-222.jpg,True_Spring,True_Spring,96,Yes
+Train,True Spring-!-223.jpg,True_Spring,True_Spring,99.01,Yes
+Train,True Spring-!-224.jpg,True_Spring,True_Spring,95.4,Yes
+Train,True Spring-!-225.jpg,True_Spring,True_Spring,99.24,Yes
+Train,True Spring-!-226.jpg,True_Spring,True_Spring,98.49,Yes
+Train,True Spring-!-227.jpg,True_Spring,True_Spring,95.17,Yes
+Train,True Spring-!-228.jpg,True_Spring,True_Spring,99.92,Yes
+Train,True Spring-!-229.jpg,True_Spring,True_Spring,98.43,Yes
+Train,True Spring-!-23.jpg,True_Spring,True_Spring,98.52,Yes
+Train,True Spring-!-230.jpg,True_Spring,True_Spring,95.91,Yes
+Train,True Spring-!-231.jpg,True_Spring,True_Spring,99.54,Yes
+Train,True Spring-!-232.jpg,True_Spring,True_Spring,98.37,Yes
+Train,True Spring-!-233.jpg,True_Spring,True_Spring,99.84,Yes
+Train,True Spring-!-234.jpg,True_Spring,True_Spring,99.71,Yes
+Train,True Spring-!-235.jpg,True_Spring,True_Spring,97.47,Yes
+Train,True Spring-!-236.jpg,True_Spring,True_Spring,99.15,Yes
+Train,True Spring-!-237.jpg,True_Spring,True_Spring,99.73,Yes
+Train,True Spring-!-238.jpg,True_Spring,True_Spring,99.38,Yes
+Train,True Spring-!-239.jpg,True_Spring,True_Spring,99.85,Yes
+Train,True Spring-!-24.jpg,True_Spring,True_Spring,99.69,Yes
+Train,True Spring-!-240.jpg,True_Spring,True_Spring,98.52,Yes
+Train,True Spring-!-241.jpg,True_Spring,True_Spring,99.3,Yes
+Train,True Spring-!-242.jpg,True_Spring,True_Spring,99.05,Yes
+Train,True Spring-!-243.jpg,True_Spring,True_Spring,91.05,Yes
+Train,True Spring-!-244.jpg,True_Spring,True_Spring,99.79,Yes
+Train,True Spring-!-245.jpg,True_Spring,True_Spring,96.5,Yes
+Train,True Spring-!-246.jpg,True_Spring,True_Spring,98.97,Yes
+Train,True Spring-!-247.jpg,True_Spring,True_Spring,97.62,Yes
+Train,True Spring-!-248.jpg,True_Spring,True_Spring,44.54,Yes
+Train,True Spring-!-249.jpg,True_Spring,True_Spring,92.23,Yes
+Train,True Spring-!-25.jpg,True_Spring,True_Spring,99.56,Yes
+Train,True Spring-!-250.jpg,True_Spring,True_Spring,92.17,Yes
+Train,True Spring-!-251.jpg,True_Spring,True_Spring,99.97,Yes
+Train,True Spring-!-252.jpg,True_Spring,True_Spring,99.57,Yes
+Train,True Spring-!-253.jpg,True_Spring,True_Spring,93.02,Yes
+Train,True Spring-!-254.jpg,True_Spring,True_Spring,99.4,Yes
+Train,True Spring-!-255.jpg,True_Spring,True_Spring,99.93,Yes
+Train,True Spring-!-256.jpg,True_Spring,True_Spring,99.59,Yes
+Train,True Spring-!-257.jpg,True_Spring,True_Spring,99.93,Yes
+Train,True Spring-!-258.jpg,True_Spring,True_Spring,98.39,Yes
+Train,True Spring-!-259.jpg,True_Spring,True_Spring,89.05,Yes
+Train,True Spring-!-26.jpg,True_Spring,True_Spring,86.93,Yes
+Train,True Spring-!-260.jpg,True_Spring,True_Spring,88.99,Yes
+Train,True Spring-!-261.jpg,True_Spring,Warm,75.29,No
+Train,True Spring-!-262.jpg,True_Spring,True_Spring,98.7,Yes
+Train,True Spring-!-263.jpg,True_Spring,True_Spring,99.69,Yes
+Train,True Spring-!-264.jpg,True_Spring,True_Spring,97.88,Yes
+Train,True Spring-!-265.jpg,True_Spring,True_Spring,99.99,Yes
+Train,True Spring-!-266.jpg,True_Spring,True_Spring,96.46,Yes
+Train,True Spring-!-267.jpg,True_Spring,True_Spring,96.82,Yes
+Train,True Spring-!-268.jpg,True_Spring,True_Spring,99.29,Yes
+Train,True Spring-!-269.jpg,True_Spring,True_Spring,99.42,Yes
+Train,True Spring-!-27.jpg,True_Spring,True_Spring,98.96,Yes
+Train,True Spring-!-270.jpg,True_Spring,True_Spring,99.08,Yes
+Train,True Spring-!-271.jpg,True_Spring,True_Spring,95.66,Yes
+Train,True Spring-!-272.jpg,True_Spring,True_Spring,99.97,Yes
+Train,True Spring-!-273.jpg,True_Spring,True_Spring,99.83,Yes
+Train,True Spring-!-274.jpg,True_Spring,True_Spring,99.89,Yes
+Train,True Spring-!-275.jpg,True_Spring,True_Spring,99.65,Yes
+Train,True Spring-!-276.jpg,True_Spring,True_Spring,91.09,Yes
+Train,True Spring-!-277.jpg,True_Spring,True_Spring,97.95,Yes
+Train,True Spring-!-278.jpg,True_Spring,True_Spring,87.9,Yes
+Train,True Spring-!-279.jpg,True_Spring,True_Spring,98.45,Yes
+Train,True Spring-!-28.jpg,True_Spring,True_Spring,99.78,Yes
+Train,True Spring-!-280.jpg,True_Spring,True_Spring,99.91,Yes
+Train,True Spring-!-281.jpg,True_Spring,True_Spring,99.94,Yes
+Train,True Spring-!-282.jpg,True_Spring,True_Spring,98.78,Yes
+Train,True Spring-!-283.jpg,True_Spring,True_Spring,97.3,Yes
+Train,True Spring-!-284.jpg,True_Spring,True_Spring,99.22,Yes
+Train,True Spring-!-285.jpg,True_Spring,True_Spring,77.14,Yes
+Train,True Spring-!-286.jpg,True_Spring,True_Spring,99.13,Yes
+Train,True Spring-!-287.jpg,True_Spring,True_Spring,99.91,Yes
+Train,True Spring-!-288.jpg,True_Spring,True_Spring,96.18,Yes
+Train,True Spring-!-289.jpg,True_Spring,True_Spring,95.49,Yes
+Train,True Spring-!-29.jpg,True_Spring,True_Spring,99.05,Yes
+Train,True Spring-!-290.jpg,True_Spring,True_Spring,98.89,Yes
+Train,True Spring-!-291.jpg,True_Spring,True_Spring,99.84,Yes
+Train,True Spring-!-292.jpg,True_Spring,True_Spring,99.3,Yes
+Train,True Spring-!-293.jpg,True_Spring,True_Spring,98.76,Yes
+Train,True Spring-!-294.jpg,True_Spring,True_Spring,99.93,Yes
+Train,True Spring-!-295.jpg,True_Spring,True_Spring,87.02,Yes
+Train,True Spring-!-296.jpg,True_Spring,True_Spring,99,Yes
+Train,True Spring-!-297.jpg,True_Spring,True_Spring,99.79,Yes
+Train,True Spring-!-298.jpg,True_Spring,True_Spring,97.35,Yes
+Train,True Spring-!-299.jpg,True_Spring,True_Spring,99.87,Yes
+Train,True Spring-!-3.jpg,True_Spring,True_Spring,98.18,Yes
+Train,True Spring-!-30.jpg,True_Spring,True_Spring,96.05,Yes
+Train,True Spring-!-300.jpg,True_Spring,True_Spring,85.28,Yes
+Train,True Spring-!-301.jpg,True_Spring,True_Spring,99.86,Yes
+Train,True Spring-!-302.jpg,True_Spring,True_Spring,99.85,Yes
+Train,True Spring-!-303.jpg,True_Spring,True_Spring,99.61,Yes
+Train,True Spring-!-304.jpg,True_Spring,True_Spring,99.99,Yes
+Train,True Spring-!-305.jpg,True_Spring,True_Spring,97.19,Yes
+Train,True Spring-!-306.jpg,True_Spring,True_Spring,99.26,Yes
+Train,True Spring-!-307.jpg,True_Spring,True_Spring,99.88,Yes
+Train,True Spring-!-308.jpg,True_Spring,True_Spring,93.53,Yes
+Train,True Spring-!-309.jpg,True_Spring,True_Spring,99.73,Yes
+Train,True Spring-!-31.jpg,True_Spring,True_Spring,99.95,Yes
+Train,True Spring-!-310.jpg,True_Spring,True_Spring,99.79,Yes
+Train,True Spring-!-311.jpg,True_Spring,True_Spring,98.53,Yes
+Train,True Spring-!-312.jpg,True_Spring,True_Spring,99.78,Yes
+Train,True Spring-!-313.jpg,True_Spring,True_Spring,97.49,Yes
+Train,True Spring-!-314.jpg,True_Spring,True_Spring,98.88,Yes
+Train,True Spring-!-315.jpg,True_Spring,True_Spring,99.98,Yes
+Train,True Spring-!-316.jpg,True_Spring,True_Spring,99.23,Yes
+Train,True Spring-!-317.jpg,True_Spring,True_Spring,99.93,Yes
+Train,True Spring-!-318.jpg,True_Spring,True_Spring,99.8,Yes
+Train,True Spring-!-319.jpg,True_Spring,True_Spring,99.77,Yes
+Train,True Spring-!-32.jpg,True_Spring,True_Spring,99.67,Yes
+Train,True Spring-!-320.jpg,True_Spring,True_Spring,99.87,Yes
+Train,True Spring-!-321.jpg,True_Spring,True_Spring,99.14,Yes
+Train,True Spring-!-322.jpg,True_Spring,True_Spring,99.81,Yes
+Train,True Spring-!-323.jpg,True_Spring,True_Spring,94.94,Yes
+Train,True Spring-!-324.jpg,True_Spring,True_Spring,98.47,Yes
+Train,True Spring-!-325.jpg,True_Spring,True_Spring,99.61,Yes
+Train,True Spring-!-326.jpg,True_Spring,True_Spring,99.7,Yes
+Train,True Spring-!-327.jpg,True_Spring,True_Spring,99.89,Yes
+Train,True Spring-!-328.jpg,True_Spring,True_Spring,98.31,Yes
+Train,True Spring-!-329.jpg,True_Spring,True_Spring,98.45,Yes
+Train,True Spring-!-33.jpg,True_Spring,True_Spring,98.71,Yes
+Train,True Spring-!-330.jpg,True_Spring,True_Spring,98.91,Yes
+Train,True Spring-!-331.jpg,True_Spring,True_Spring,99.85,Yes
+Train,True Spring-!-332.jpg,True_Spring,True_Spring,96.9,Yes
+Train,True Spring-!-333.jpg,True_Spring,True_Spring,95.46,Yes
+Train,True Spring-!-334.jpg,True_Spring,True_Spring,98.19,Yes
+Train,True Spring-!-335.jpg,True_Spring,True_Spring,98.42,Yes
+Train,True Spring-!-336.jpg,True_Spring,True_Spring,99.93,Yes
+Train,True Spring-!-337.jpg,True_Spring,True_Spring,99.75,Yes
+Train,True Spring-!-338.jpg,True_Spring,True_Spring,99.89,Yes
+Train,True Spring-!-339.jpg,True_Spring,True_Spring,99.01,Yes
+Train,True Spring-!-34.jpg,True_Spring,True_Spring,99.58,Yes
+Train,True Spring-!-340.jpg,True_Spring,True_Spring,97.75,Yes
+Train,True Spring-!-341.jpg,True_Spring,True_Spring,92.23,Yes
+Train,True Spring-!-342.jpg,True_Spring,True_Spring,94,Yes
+Train,True Spring-!-343.jpg,True_Spring,True_Spring,98.27,Yes
+Train,True Spring-!-344.jpg,True_Spring,True_Spring,99.67,Yes
+Train,True Spring-!-345.jpg,True_Spring,True_Spring,99.07,Yes
+Train,True Spring-!-346.jpg,True_Spring,True_Spring,98.7,Yes
+Train,True Spring-!-347.jpg,True_Spring,True_Spring,99.97,Yes
+Train,True Spring-!-348.jpg,True_Spring,True_Spring,99.11,Yes
+Train,True Spring-!-349.jpg,True_Spring,True_Spring,99.33,Yes
+Train,True Spring-!-35.jpg,True_Spring,True_Spring,99.98,Yes
+Train,True Spring-!-350.jpg,True_Spring,True_Spring,99.5,Yes
+Train,True Spring-!-351.jpg,True_Spring,True_Spring,94.34,Yes
+Train,True Spring-!-352.jpg,True_Spring,True_Spring,99.91,Yes
+Train,True Spring-!-353.jpg,True_Spring,True_Spring,98.64,Yes
+Train,True Spring-!-354.jpg,True_Spring,True_Spring,99.85,Yes
+Train,True Spring-!-355.jpg,True_Spring,True_Spring,99.9,Yes
+Train,True Spring-!-356.jpg,True_Spring,True_Spring,82.79,Yes
+Train,True Spring-!-357.jpg,True_Spring,True_Spring,99.8,Yes
+Train,True Spring-!-358.jpg,True_Spring,True_Spring,98.68,Yes
+Train,True Spring-!-359.jpg,True_Spring,True_Spring,99.65,Yes
+Train,True Spring-!-36.jpg,True_Spring,True_Spring,99.99,Yes
+Train,True Spring-!-360.jpg,True_Spring,True_Spring,98.99,Yes
+Train,True Spring-!-361.jpg,True_Spring,True_Spring,99.91,Yes
+Train,True Spring-!-362.jpg,True_Spring,True_Spring,99.59,Yes
+Train,True Spring-!-363.jpg,True_Spring,True_Spring,99.99,Yes
+Train,True Spring-!-364.jpg,True_Spring,True_Spring,98.85,Yes
+Train,True Spring-!-365.jpg,True_Spring,True_Spring,82.48,Yes
+Train,True Spring-!-366.jpg,True_Spring,True_Spring,99.62,Yes
+Train,True Spring-!-367.jpg,True_Spring,True_Spring,76.79,Yes
+Train,True Spring-!-368.jpg,True_Spring,True_Spring,88.85,Yes
+Train,True Spring-!-369.jpg,True_Spring,True_Spring,99.7,Yes
+Train,True Spring-!-37.jpg,True_Spring,True_Spring,99.66,Yes
+Train,True Spring-!-370.jpg,True_Spring,True_Spring,99.65,Yes
+Train,True Spring-!-371.jpg,True_Spring,True_Spring,99.31,Yes
+Train,True Spring-!-372.jpg,True_Spring,True_Spring,99.9,Yes
+Train,True Spring-!-373.jpg,True_Spring,True_Spring,97.12,Yes
+Train,True Spring-!-374.jpg,True_Spring,True_Spring,88.88,Yes
+Train,True Spring-!-375.jpg,True_Spring,True_Spring,99.88,Yes
+Train,True Spring-!-376.jpg,True_Spring,True_Spring,93.03,Yes
+Train,True Spring-!-377.jpg,True_Spring,True_Spring,99.36,Yes
+Train,True Spring-!-378.jpg,True_Spring,True_Spring,99.29,Yes
+Train,True Spring-!-379.jpg,True_Spring,True_Spring,99.92,Yes
+Train,True Spring-!-38.jpg,True_Spring,True_Spring,99.08,Yes
+Train,True Spring-!-380.jpg,True_Spring,True_Spring,99.63,Yes
+Train,True Spring-!-381.jpg,True_Spring,True_Spring,99.85,Yes
+Train,True Spring-!-382.jpg,True_Spring,True_Spring,99.58,Yes
+Train,True Spring-!-383.jpg,True_Spring,True_Spring,98.43,Yes
+Train,True Spring-!-384.jpg,True_Spring,True_Spring,95.35,Yes
+Train,True Spring-!-385.jpg,True_Spring,True_Spring,99.57,Yes
+Train,True Spring-!-386.jpg,True_Spring,True_Spring,99.52,Yes
+Train,True Spring-!-387.jpg,True_Spring,True_Spring,100,Yes
+Train,True Spring-!-388.jpg,True_Spring,True_Spring,99.8,Yes
+Train,True Spring-!-389.jpg,True_Spring,True_Spring,97.64,Yes
+Train,True Spring-!-39.jpg,True_Spring,True_Spring,98.72,Yes
+Train,True Spring-!-390.jpg,True_Spring,True_Spring,99.53,Yes
+Train,True Spring-!-391.jpg,True_Spring,True_Spring,95.51,Yes
+Train,True Spring-!-392.jpg,True_Spring,True_Spring,99.28,Yes
+Train,True Spring-!-393.jpg,True_Spring,True_Spring,97.93,Yes
+Train,True Spring-!-394.jpg,True_Spring,True_Spring,98.56,Yes
+Train,True Spring-!-395.jpg,True_Spring,True_Spring,99.9,Yes
+Train,True Spring-!-396.jpg,True_Spring,True_Spring,99.39,Yes
+Train,True Spring-!-397.jpg,True_Spring,True_Spring,99.79,Yes
+Train,True Spring-!-398.jpg,True_Spring,True_Spring,99.65,Yes
+Train,True Spring-!-399.jpg,True_Spring,True_Spring,99.85,Yes
+Train,True Spring-!-4.jpg,True_Spring,True_Spring,99.75,Yes
+Train,True Spring-!-40.jpg,True_Spring,True_Spring,99.55,Yes
+Train,True Spring-!-400.jpg,True_Spring,True_Spring,99.78,Yes
+Train,True Spring-!-401.jpg,True_Spring,True_Spring,79.83,Yes
+Train,True Spring-!-402.jpg,True_Spring,True_Spring,95.35,Yes
+Train,True Spring-!-403.jpg,True_Spring,True_Spring,99.11,Yes
+Train,True Spring-!-404.jpg,True_Spring,True_Spring,99.9,Yes
+Train,True Spring-!-405.jpg,True_Spring,True_Spring,99.68,Yes
+Train,True Spring-!-406.jpg,True_Spring,True_Spring,99.49,Yes
+Train,True Spring-!-407.jpg,True_Spring,True_Spring,99.13,Yes
+Train,True Spring-!-408.jpg,True_Spring,True_Spring,99.3,Yes
+Train,True Spring-!-409.jpg,True_Spring,True_Spring,98.58,Yes
+Train,True Spring-!-41.jpg,True_Spring,True_Spring,98.37,Yes
+Train,True Spring-!-410.jpg,True_Spring,True_Spring,99.77,Yes
+Train,True Spring-!-411.jpg,True_Spring,True_Spring,99.9,Yes
+Train,True Spring-!-412.jpg,True_Spring,True_Spring,98.71,Yes
+Train,True Spring-!-413.jpg,True_Spring,True_Spring,99.98,Yes
+Train,True Spring-!-414.jpg,True_Spring,True_Spring,99.89,Yes
+Train,True Spring-!-415.jpg,True_Spring,True_Spring,97.69,Yes
+Train,True Spring-!-416.jpg,True_Spring,True_Spring,99.73,Yes
+Train,True Spring-!-417.jpg,True_Spring,True_Spring,99.97,Yes
+Train,True Spring-!-418.jpg,True_Spring,True_Spring,99.75,Yes
+Train,True Spring-!-419.jpg,True_Spring,True_Spring,99.41,Yes
+Train,True Spring-!-42.jpg,True_Spring,True_Spring,99.42,Yes
+Train,True Spring-!-420.jpg,True_Spring,True_Spring,99.28,Yes
+Train,True Spring-!-421.jpg,True_Spring,True_Spring,95.71,Yes
+Train,True Spring-!-422.jpg,True_Spring,True_Spring,98.58,Yes
+Train,True Spring-!-423.jpg,True_Spring,True_Spring,99.97,Yes
+Train,True Spring-!-424.jpg,True_Spring,True_Spring,99.86,Yes
+Train,True Spring-!-425.jpg,True_Spring,True_Spring,92.42,Yes
+Train,True Spring-!-426.jpg,True_Spring,True_Spring,98.9,Yes
+Train,True Spring-!-427.jpg,True_Spring,True_Spring,99.92,Yes
+Train,True Spring-!-428.jpg,True_Spring,True_Spring,99.33,Yes
+Train,True Spring-!-429.jpg,True_Spring,True_Spring,99.98,Yes
+Train,True Spring-!-43.jpg,True_Spring,True_Spring,98.88,Yes
+Train,True Spring-!-430.jpg,True_Spring,True_Spring,98.07,Yes
+Train,True Spring-!-431.jpg,True_Spring,True_Spring,97.8,Yes
+Train,True Spring-!-432.jpg,True_Spring,True_Spring,99.78,Yes
+Train,True Spring-!-433.jpg,True_Spring,True_Spring,100,Yes
+Train,True Spring-!-434.jpg,True_Spring,True_Spring,99.81,Yes
+Train,True Spring-!-435.jpg,True_Spring,True_Spring,99.52,Yes
+Train,True Spring-!-436.jpg,True_Spring,True_Spring,99.93,Yes
+Train,True Spring-!-437.jpg,True_Spring,True_Spring,99.8,Yes
+Train,True Spring-!-438.jpg,True_Spring,True_Spring,97.69,Yes
+Train,True Spring-!-439.jpg,True_Spring,True_Spring,99.97,Yes
+Train,True Spring-!-44.jpg,True_Spring,True_Spring,99.79,Yes
+Train,True Spring-!-440.jpg,True_Spring,True_Spring,93.8,Yes
+Train,True Spring-!-441.jpg,True_Spring,True_Spring,99.62,Yes
+Train,True Spring-!-442.jpg,True_Spring,True_Spring,99.57,Yes
+Train,True Spring-!-443.jpg,True_Spring,True_Spring,99.84,Yes
+Train,True Spring-!-444.jpg,True_Spring,True_Spring,99.56,Yes
+Train,True Spring-!-445.jpg,True_Spring,True_Spring,90.59,Yes
+Train,True Spring-!-446.jpg,True_Spring,True_Spring,96.66,Yes
+Train,True Spring-!-447.jpg,True_Spring,True_Spring,99.99,Yes
+Train,True Spring-!-448.jpg,True_Spring,True_Spring,99.97,Yes
+Train,True Spring-!-449.jpg,True_Spring,True_Spring,98.73,Yes
+Train,True Spring-!-45.jpg,True_Spring,True_Spring,99.87,Yes
+Train,True Spring-!-450.jpg,True_Spring,True_Spring,96.81,Yes
+Train,True Spring-!-451.jpg,True_Spring,True_Spring,96.34,Yes
+Train,True Spring-!-452.jpg,True_Spring,True_Spring,99.82,Yes
+Train,True Spring-!-453.jpg,True_Spring,True_Spring,94.53,Yes
+Train,True Spring-!-454.jpg,True_Spring,True_Spring,99.62,Yes
+Train,True Spring-!-455.jpg,True_Spring,True_Spring,99.17,Yes
+Train,True Spring-!-456.jpg,True_Spring,True_Spring,95.28,Yes
+Train,True Spring-!-457.jpg,True_Spring,True_Spring,99.91,Yes
+Train,True Spring-!-458.jpg,True_Spring,True_Spring,94.48,Yes
+Train,True Spring-!-459.jpg,True_Spring,True_Spring,99.98,Yes
+Train,True Spring-!-46.jpg,True_Spring,True_Spring,83.87,Yes
+Train,True Spring-!-460.jpg,True_Spring,True_Spring,98.84,Yes
+Train,True Spring-!-461.jpg,True_Spring,True_Spring,99.25,Yes
+Train,True Spring-!-462.jpg,True_Spring,True_Spring,96.96,Yes
+Train,True Spring-!-463.jpg,True_Spring,True_Summer,33.88,No
+Train,True Spring-!-464.jpg,True_Spring,True_Spring,99.09,Yes
+Train,True Spring-!-465.jpg,True_Spring,True_Spring,99.96,Yes
+Train,True Spring-!-466.jpg,True_Spring,True_Spring,91.35,Yes
+Train,True Spring-!-467.jpg,True_Spring,True_Spring,99.18,Yes
+Train,True Spring-!-468.jpg,True_Spring,True_Spring,98.79,Yes
+Train,True Spring-!-469.jpg,True_Spring,True_Spring,96.83,Yes
+Train,True Spring-!-47.jpg,True_Spring,True_Spring,99.88,Yes
+Train,True Spring-!-470.jpg,True_Spring,True_Spring,99.83,Yes
+Train,True Spring-!-471.jpg,True_Spring,True_Spring,98.71,Yes
+Train,True Spring-!-472.jpg,True_Spring,True_Spring,93.88,Yes
+Train,True Spring-!-473.jpg,True_Spring,True_Spring,99.66,Yes
+Train,True Spring-!-474.jpg,True_Spring,True_Spring,98.72,Yes
+Train,True Spring-!-475.jpg,True_Spring,True_Spring,99.88,Yes
+Train,True Spring-!-476.jpg,True_Spring,True_Spring,98.99,Yes
+Train,True Spring-!-477.jpg,True_Spring,True_Spring,99.64,Yes
+Train,True Spring-!-478.jpg,True_Spring,True_Spring,99.1,Yes
+Train,True Spring-!-479.jpg,True_Spring,True_Spring,92.31,Yes
+Train,True Spring-!-48.jpg,True_Spring,True_Spring,99.97,Yes
+Train,True Spring-!-480.jpg,True_Spring,True_Spring,99.89,Yes
+Train,True Spring-!-481.jpg,True_Spring,True_Spring,97.27,Yes
+Train,True Spring-!-482.jpg,True_Spring,True_Spring,99.61,Yes
+Train,True Spring-!-483.jpg,True_Spring,True_Spring,99.56,Yes
+Train,True Spring-!-484.jpg,True_Spring,True_Spring,98.78,Yes
+Train,True Spring-!-485.jpg,True_Spring,True_Spring,99.53,Yes
+Train,True Spring-!-486.jpg,True_Spring,True_Spring,97.42,Yes
+Train,True Spring-!-487.jpg,True_Spring,True_Spring,98.57,Yes
+Train,True Spring-!-488.jpg,True_Spring,True_Spring,98.57,Yes
+Train,True Spring-!-49.jpg,True_Spring,True_Spring,98.8,Yes
+Train,True Spring-!-5.jpg,True_Spring,True_Spring,98.01,Yes
+Train,True Spring-!-50.jpg,True_Spring,True_Spring,99.16,Yes
+Train,True Spring-!-51.jpg,True_Spring,True_Spring,99.55,Yes
+Train,True Spring-!-52.jpg,True_Spring,True_Spring,97.87,Yes
+Train,True Spring-!-53.jpg,True_Spring,True_Spring,98.09,Yes
+Train,True Spring-!-54.jpg,True_Spring,True_Spring,99.44,Yes
+Train,True Spring-!-55.jpg,True_Spring,True_Spring,99.31,Yes
+Train,True Spring-!-56.jpg,True_Spring,True_Spring,98.93,Yes
+Train,True Spring-!-57.jpg,True_Spring,True_Spring,99.88,Yes
+Train,True Spring-!-58.jpg,True_Spring,True_Spring,99.16,Yes
+Train,True Spring-!-59.jpg,True_Spring,True_Spring,99.97,Yes
+Train,True Spring-!-6.jpg,True_Spring,True_Spring,99.88,Yes
+Train,True Spring-!-60.jpg,True_Spring,True_Spring,99.44,Yes
+Train,True Spring-!-61.jpg,True_Spring,True_Spring,94.16,Yes
+Train,True Spring-!-62.jpg,True_Spring,True_Spring,98.86,Yes
+Train,True Spring-!-63.jpg,True_Spring,True_Spring,97.08,Yes
+Train,True Spring-!-64.jpg,True_Spring,True_Spring,98.65,Yes
+Train,True Spring-!-65.jpg,True_Spring,True_Spring,96.82,Yes
+Train,True Spring-!-66.jpg,True_Spring,True_Spring,98.43,Yes
+Train,True Spring-!-67.jpg,True_Spring,True_Spring,98.42,Yes
+Train,True Spring-!-68.jpg,True_Spring,True_Spring,99.88,Yes
+Train,True Spring-!-69.jpg,True_Spring,True_Spring,99.18,Yes
+Train,True Spring-!-7.jpg,True_Spring,True_Spring,93.62,Yes
+Train,True Spring-!-70.jpg,True_Spring,True_Spring,99.9,Yes
+Train,True Spring-!-71.jpg,True_Spring,True_Spring,99.71,Yes
+Train,True Spring-!-72.jpg,True_Spring,True_Spring,98.82,Yes
+Train,True Spring-!-73.jpg,True_Spring,True_Spring,97.86,Yes
+Train,True Spring-!-74.jpg,True_Spring,True_Spring,61.72,Yes
+Train,True Spring-!-75.jpg,True_Spring,True_Spring,94.68,Yes
+Train,True Spring-!-76.jpg,True_Spring,True_Spring,99.45,Yes
+Train,True Spring-!-77.jpg,True_Spring,True_Spring,98.05,Yes
+Train,True Spring-!-78.jpg,True_Spring,True_Spring,88.86,Yes
+Train,True Spring-!-79.jpg,True_Spring,True_Spring,99.93,Yes
+Train,True Spring-!-8.jpg,True_Spring,True_Spring,99.87,Yes
+Train,True Spring-!-80.jpg,True_Spring,True_Spring,99.88,Yes
+Train,True Spring-!-81.jpg,True_Spring,True_Spring,99.81,Yes
+Train,True Spring-!-82.jpg,True_Spring,True_Spring,99.35,Yes
+Train,True Spring-!-83.jpg,True_Spring,True_Spring,99.74,Yes
+Train,True Spring-!-84.jpg,True_Spring,True_Spring,99.96,Yes
+Train,True Spring-!-85.jpg,True_Spring,True_Spring,99.28,Yes
+Train,True Spring-!-86.jpg,True_Spring,True_Spring,99.99,Yes
+Train,True Spring-!-87.jpg,True_Spring,True_Spring,95.35,Yes
+Train,True Spring-!-88.jpg,True_Spring,True_Spring,98.38,Yes
+Train,True Spring-!-89.jpg,True_Spring,True_Spring,94.98,Yes
+Train,True Spring-!-9.jpg,True_Spring,True_Spring,95.45,Yes
+Train,True Spring-!-90.jpg,True_Spring,True_Spring,99.91,Yes
+Train,True Spring-!-91.jpg,True_Spring,True_Spring,99.9,Yes
+Train,True Spring-!-92.jpg,True_Spring,True_Spring,98.91,Yes
+Train,True Spring-!-93.jpg,True_Spring,True_Spring,99.61,Yes
+Train,True Spring-!-94.jpg,True_Spring,True_Spring,99.98,Yes
+Train,True Spring-!-95.jpg,True_Spring,True_Spring,97.97,Yes
+Train,True Spring-!-96.jpg,True_Spring,True_Spring,99.93,Yes
+Train,True Spring-!-97.jpg,True_Spring,True_Spring,99.69,Yes
+Train,True Spring-!-98.jpg,True_Spring,True_Spring,97.87,Yes
+Train,True Spring-!-99.jpg,True_Spring,True_Spring,99.98,Yes
+Train,True Summer-!-0.jpg,True_Summer,True_Summer,93.18,Yes
+Train,True Summer-!-1.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-10.jpg,True_Summer,True_Summer,99.69,Yes
+Train,True Summer-!-100.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-101.jpg,True_Summer,True_Summer,85.17,Yes
+Train,True Summer-!-102.jpg,True_Summer,True_Summer,99.34,Yes
+Train,True Summer-!-103.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-104.jpg,True_Summer,True_Summer,53.74,Yes
+Train,True Summer-!-105.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-106.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-107.jpg,True_Summer,True_Summer,99.82,Yes
+Train,True Summer-!-108.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-109.jpg,True_Summer,True_Summer,95.09,Yes
+Train,True Summer-!-11.jpg,True_Summer,True_Summer,99.69,Yes
+Train,True Summer-!-110.jpg,True_Summer,True_Summer,92.17,Yes
+Train,True Summer-!-111.jpg,True_Summer,True_Summer,99.21,Yes
+Train,True Summer-!-112.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-113.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-114.jpg,True_Summer,True_Summer,99.95,Yes
+Train,True Summer-!-115.jpg,True_Summer,True_Summer,99.34,Yes
+Train,True Summer-!-116.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-117.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-118.jpg,True_Summer,True_Summer,96.73,Yes
+Train,True Summer-!-119.jpg,True_Summer,True_Summer,99.83,Yes
+Train,True Summer-!-12.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-120.jpg,True_Summer,True_Summer,99.72,Yes
+Train,True Summer-!-121.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-122.jpg,True_Summer,True_Summer,98.74,Yes
+Train,True Summer-!-123.jpg,True_Summer,True_Summer,99.86,Yes
+Train,True Summer-!-124.jpg,True_Summer,True_Summer,99.68,Yes
+Train,True Summer-!-125.jpg,True_Summer,True_Summer,97.29,Yes
+Train,True Summer-!-126.jpg,True_Summer,True_Summer,99.85,Yes
+Train,True Summer-!-127.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-128.jpg,True_Summer,True_Summer,99.79,Yes
+Train,True Summer-!-129.jpg,True_Summer,True_Summer,99.72,Yes
+Train,True Summer-!-13.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-130.jpg,True_Summer,True_Summer,89.45,Yes
+Train,True Summer-!-131.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-132.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-133.jpg,True_Summer,True_Summer,99.8,Yes
+Train,True Summer-!-134.jpg,True_Summer,True_Summer,97.42,Yes
+Train,True Summer-!-135.jpg,True_Summer,True_Summer,99.7,Yes
+Train,True Summer-!-136.jpg,True_Summer,True_Summer,73.36,Yes
+Train,True Summer-!-137.jpg,True_Summer,True_Summer,99.77,Yes
+Train,True Summer-!-138.jpg,True_Summer,True_Summer,99.63,Yes
+Train,True Summer-!-139.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-14.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-140.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-141.jpg,True_Summer,True_Summer,99.89,Yes
+Train,True Summer-!-142.jpg,True_Summer,True_Summer,99.68,Yes
+Train,True Summer-!-143.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-144.jpg,True_Summer,True_Summer,99.9,Yes
+Train,True Summer-!-145.jpg,True_Summer,True_Summer,99.44,Yes
+Train,True Summer-!-146.jpg,True_Summer,True_Summer,99.73,Yes
+Train,True Summer-!-147.jpg,True_Summer,True_Summer,99.44,Yes
+Train,True Summer-!-148.jpg,True_Summer,True_Summer,98.9,Yes
+Train,True Summer-!-149.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-15.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-150.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-151.jpg,True_Summer,True_Summer,99.64,Yes
+Train,True Summer-!-152.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-153.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-154.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-155.jpg,True_Summer,True_Summer,99.8,Yes
+Train,True Summer-!-156.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-157.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-158.jpg,True_Summer,True_Summer,99.76,Yes
+Train,True Summer-!-159.jpg,True_Summer,True_Summer,99.79,Yes
+Train,True Summer-!-16.jpg,True_Summer,True_Summer,99.63,Yes
+Train,True Summer-!-160.jpg,True_Summer,True_Summer,98.84,Yes
+Train,True Summer-!-161.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-162.jpg,True_Summer,True_Summer,98.67,Yes
+Train,True Summer-!-163.jpg,True_Summer,True_Summer,97.89,Yes
+Train,True Summer-!-164.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-165.jpg,True_Summer,True_Summer,99.76,Yes
+Train,True Summer-!-166.jpg,True_Summer,True_Summer,99.84,Yes
+Train,True Summer-!-167.jpg,True_Summer,True_Summer,99.95,Yes
+Train,True Summer-!-168.jpg,True_Summer,True_Summer,99.19,Yes
+Train,True Summer-!-169.jpg,True_Summer,True_Summer,95.86,Yes
+Train,True Summer-!-17.jpg,True_Summer,True_Summer,99.89,Yes
+Train,True Summer-!-170.jpg,True_Summer,True_Summer,99.95,Yes
+Train,True Summer-!-171.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-172.jpg,True_Summer,True_Summer,99.93,Yes
+Train,True Summer-!-173.jpg,True_Summer,True_Summer,99.83,Yes
+Train,True Summer-!-174.jpg,True_Summer,True_Summer,99.76,Yes
+Train,True Summer-!-175.jpg,True_Summer,True_Summer,66.91,Yes
+Train,True Summer-!-176.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-177.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-178.jpg,True_Summer,True_Summer,98.98,Yes
+Train,True Summer-!-179.jpg,True_Summer,True_Summer,99.83,Yes
+Train,True Summer-!-18.jpg,True_Summer,True_Summer,99.86,Yes
+Train,True Summer-!-180.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-181.jpg,True_Summer,True_Summer,99.73,Yes
+Train,True Summer-!-182.jpg,True_Summer,True_Summer,99.73,Yes
+Train,True Summer-!-183.jpg,True_Summer,True_Summer,98.99,Yes
+Train,True Summer-!-184.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-185.jpg,True_Summer,True_Summer,99.43,Yes
+Train,True Summer-!-186.jpg,True_Summer,True_Summer,99.81,Yes
+Train,True Summer-!-187.jpg,True_Summer,True_Summer,96.39,Yes
+Train,True Summer-!-188.jpg,True_Summer,True_Summer,99.69,Yes
+Train,True Summer-!-189.jpg,True_Summer,True_Summer,97.11,Yes
+Train,True Summer-!-19.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-190.jpg,True_Summer,True_Summer,98.75,Yes
+Train,True Summer-!-191.jpg,True_Summer,True_Summer,98.85,Yes
+Train,True Summer-!-192.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-193.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-194.jpg,True_Summer,True_Summer,98.59,Yes
+Train,True Summer-!-195.jpg,True_Summer,True_Summer,99.72,Yes
+Train,True Summer-!-196.jpg,True_Summer,True_Summer,99.75,Yes
+Train,True Summer-!-197.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-198.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-199.jpg,True_Summer,True_Summer,99.87,Yes
+Train,True Summer-!-2.jpg,True_Summer,True_Summer,99.93,Yes
+Train,True Summer-!-20.jpg,True_Summer,True_Summer,98.44,Yes
+Train,True Summer-!-200.jpg,True_Summer,True_Summer,99.84,Yes
+Train,True Summer-!-201.jpg,True_Summer,True_Summer,99.91,Yes
+Train,True Summer-!-202.jpg,True_Summer,True_Summer,97.68,Yes
+Train,True Summer-!-203.jpg,True_Summer,True_Summer,99.7,Yes
+Train,True Summer-!-204.jpg,True_Summer,True_Summer,99.83,Yes
+Train,True Summer-!-205.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-206.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-207.jpg,True_Summer,True_Summer,99.93,Yes
+Train,True Summer-!-208.jpg,True_Summer,True_Summer,99.85,Yes
+Train,True Summer-!-209.jpg,True_Summer,True_Summer,99.78,Yes
+Train,True Summer-!-21.jpg,True_Summer,True_Summer,99.68,Yes
+Train,True Summer-!-210.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-211.jpg,True_Summer,True_Summer,98.8,Yes
+Train,True Summer-!-212.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-213.jpg,True_Summer,True_Summer,99.79,Yes
+Train,True Summer-!-214.jpg,True_Summer,True_Summer,99.67,Yes
+Train,True Summer-!-215.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-216.jpg,True_Summer,True_Summer,99.89,Yes
+Train,True Summer-!-217.jpg,True_Summer,True_Summer,99.8,Yes
+Train,True Summer-!-218.jpg,True_Summer,True_Summer,99.57,Yes
+Train,True Summer-!-219.jpg,True_Summer,True_Summer,97.8,Yes
+Train,True Summer-!-22.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-220.jpg,True_Summer,True_Summer,99.42,Yes
+Train,True Summer-!-221.jpg,True_Summer,True_Summer,99.51,Yes
+Train,True Summer-!-222.jpg,True_Summer,True_Summer,99.77,Yes
+Train,True Summer-!-223.jpg,True_Summer,True_Summer,99.87,Yes
+Train,True Summer-!-224.jpg,True_Summer,True_Summer,98.7,Yes
+Train,True Summer-!-225.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-226.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-227.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-228.jpg,True_Summer,True_Summer,95.97,Yes
+Train,True Summer-!-229.jpg,True_Summer,True_Summer,99.83,Yes
+Train,True Summer-!-23.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-230.jpg,True_Summer,True_Summer,71.87,Yes
+Train,True Summer-!-231.jpg,True_Summer,True_Summer,99.79,Yes
+Train,True Summer-!-232.jpg,True_Summer,True_Summer,99.75,Yes
+Train,True Summer-!-233.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-234.jpg,True_Summer,True_Summer,94.24,Yes
+Train,True Summer-!-235.jpg,True_Summer,True_Summer,99.74,Yes
+Train,True Summer-!-236.jpg,True_Summer,True_Summer,99.9,Yes
+Train,True Summer-!-237.jpg,True_Summer,True_Summer,99.58,Yes
+Train,True Summer-!-238.jpg,True_Summer,True_Summer,96.56,Yes
+Train,True Summer-!-239.jpg,True_Summer,True_Summer,99.83,Yes
+Train,True Summer-!-24.jpg,True_Summer,True_Summer,99.67,Yes
+Train,True Summer-!-240.jpg,True_Summer,True_Summer,99.91,Yes
+Train,True Summer-!-241.jpg,True_Summer,True_Summer,99.86,Yes
+Train,True Summer-!-242.jpg,True_Summer,True_Summer,99.34,Yes
+Train,True Summer-!-243.jpg,True_Summer,True_Summer,98.66,Yes
+Train,True Summer-!-244.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-245.jpg,True_Summer,True_Summer,99.61,Yes
+Train,True Summer-!-246.jpg,True_Summer,True_Summer,99.64,Yes
+Train,True Summer-!-247.jpg,True_Summer,True_Summer,99.16,Yes
+Train,True Summer-!-248.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-249.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-25.jpg,True_Summer,True_Summer,98.76,Yes
+Train,True Summer-!-250.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-251.jpg,True_Summer,True_Summer,99.7,Yes
+Train,True Summer-!-252.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-253.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-254.jpg,True_Summer,True_Summer,99.85,Yes
+Train,True Summer-!-255.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-256.jpg,True_Summer,True_Summer,98.86,Yes
+Train,True Summer-!-257.jpg,True_Summer,True_Summer,99.54,Yes
+Train,True Summer-!-258.jpg,True_Summer,True_Summer,99.57,Yes
+Train,True Summer-!-259.jpg,True_Summer,True_Summer,98.72,Yes
+Train,True Summer-!-26.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-260.jpg,True_Summer,True_Summer,99.75,Yes
+Train,True Summer-!-261.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-262.jpg,True_Summer,True_Summer,92.39,Yes
+Train,True Summer-!-263.jpg,True_Summer,True_Summer,99.78,Yes
+Train,True Summer-!-264.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-265.jpg,True_Summer,True_Summer,99.95,Yes
+Train,True Summer-!-266.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-267.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-268.jpg,True_Summer,True_Summer,99.93,Yes
+Train,True Summer-!-269.jpg,True_Summer,True_Summer,99.69,Yes
+Train,True Summer-!-27.jpg,True_Summer,True_Summer,99.13,Yes
+Train,True Summer-!-270.jpg,True_Summer,True_Summer,99.64,Yes
+Train,True Summer-!-271.jpg,True_Summer,True_Summer,99.77,Yes
+Train,True Summer-!-272.jpg,True_Summer,True_Summer,99.95,Yes
+Train,True Summer-!-273.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-274.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-275.jpg,True_Summer,True_Summer,99.36,Yes
+Train,True Summer-!-276.jpg,True_Summer,True_Summer,99.24,Yes
+Train,True Summer-!-277.jpg,True_Summer,True_Summer,99.64,Yes
+Train,True Summer-!-278.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-279.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-28.jpg,True_Summer,True_Summer,99.4,Yes
+Train,True Summer-!-280.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-281.jpg,True_Summer,True_Summer,98.33,Yes
+Train,True Summer-!-282.jpg,True_Summer,True_Summer,99.89,Yes
+Train,True Summer-!-283.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-284.jpg,True_Summer,True_Summer,99.95,Yes
+Train,True Summer-!-285.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-286.jpg,True_Summer,True_Summer,99.54,Yes
+Train,True Summer-!-287.jpg,True_Summer,True_Summer,99.43,Yes
+Train,True Summer-!-288.jpg,True_Summer,True_Summer,99.03,Yes
+Train,True Summer-!-289.jpg,True_Summer,True_Summer,99.4,Yes
+Train,True Summer-!-29.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-290.jpg,True_Summer,True_Summer,99.35,Yes
+Train,True Summer-!-291.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-292.jpg,True_Summer,True_Summer,98.88,Yes
+Train,True Summer-!-293.jpg,True_Summer,True_Summer,99.62,Yes
+Train,True Summer-!-294.jpg,True_Summer,True_Summer,99.95,Yes
+Train,True Summer-!-295.jpg,True_Summer,True_Summer,99.91,Yes
+Train,True Summer-!-296.jpg,True_Summer,True_Summer,99.06,Yes
+Train,True Summer-!-297.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-298.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-299.jpg,True_Summer,True_Summer,99.46,Yes
+Train,True Summer-!-3.jpg,True_Summer,True_Summer,99.86,Yes
+Train,True Summer-!-30.jpg,True_Summer,True_Summer,99.82,Yes
+Train,True Summer-!-300.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-301.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-302.jpg,True_Summer,True_Summer,99.51,Yes
+Train,True Summer-!-303.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-304.jpg,True_Summer,True_Summer,99.85,Yes
+Train,True Summer-!-305.jpg,True_Summer,True_Summer,97.77,Yes
+Train,True Summer-!-306.jpg,True_Summer,True_Summer,99.61,Yes
+Train,True Summer-!-307.jpg,True_Summer,True_Summer,95.33,Yes
+Train,True Summer-!-308.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-309.jpg,True_Summer,True_Summer,97.98,Yes
+Train,True Summer-!-31.jpg,True_Summer,True_Summer,99.9,Yes
+Train,True Summer-!-310.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-311.jpg,True_Summer,True_Summer,99.8,Yes
+Train,True Summer-!-312.jpg,True_Summer,True_Summer,99.73,Yes
+Train,True Summer-!-313.jpg,True_Summer,True_Summer,99.68,Yes
+Train,True Summer-!-314.jpg,True_Summer,True_Summer,98.55,Yes
+Train,True Summer-!-315.jpg,True_Summer,True_Summer,99.91,Yes
+Train,True Summer-!-316.jpg,True_Summer,True_Summer,72.34,Yes
+Train,True Summer-!-317.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-318.jpg,True_Summer,True_Summer,98.67,Yes
+Train,True Summer-!-319.jpg,True_Summer,True_Summer,99.16,Yes
+Train,True Summer-!-32.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-320.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-321.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-322.jpg,True_Summer,True_Summer,99.92,Yes
+Train,True Summer-!-323.jpg,True_Summer,True_Summer,99.93,Yes
+Train,True Summer-!-324.jpg,True_Summer,True_Summer,99.85,Yes
+Train,True Summer-!-325.jpg,True_Summer,True_Summer,99.89,Yes
+Train,True Summer-!-326.jpg,True_Summer,True_Summer,99.87,Yes
+Train,True Summer-!-327.jpg,True_Summer,True_Summer,99.89,Yes
+Train,True Summer-!-328.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-329.jpg,True_Summer,True_Summer,99.41,Yes
+Train,True Summer-!-33.jpg,True_Summer,True_Summer,99.29,Yes
+Train,True Summer-!-330.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-331.jpg,True_Summer,True_Summer,99.87,Yes
+Train,True Summer-!-332.jpg,True_Summer,True_Summer,97.61,Yes
+Train,True Summer-!-333.jpg,True_Summer,True_Summer,99.82,Yes
+Train,True Summer-!-334.jpg,True_Summer,True_Summer,97.47,Yes
+Train,True Summer-!-335.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-336.jpg,True_Summer,True_Summer,97.71,Yes
+Train,True Summer-!-337.jpg,True_Summer,True_Summer,86.5,Yes
+Train,True Summer-!-338.jpg,True_Summer,True_Summer,99.9,Yes
+Train,True Summer-!-339.jpg,True_Summer,True_Summer,99.36,Yes
+Train,True Summer-!-34.jpg,True_Summer,True_Summer,99.91,Yes
+Train,True Summer-!-340.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-341.jpg,True_Summer,True_Summer,99.44,Yes
+Train,True Summer-!-342.jpg,True_Summer,True_Summer,99.34,Yes
+Train,True Summer-!-343.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-344.jpg,True_Summer,True_Summer,94.93,Yes
+Train,True Summer-!-345.jpg,True_Summer,True_Summer,99.82,Yes
+Train,True Summer-!-346.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-347.jpg,True_Summer,True_Summer,99.86,Yes
+Train,True Summer-!-348.jpg,True_Summer,True_Summer,99.87,Yes
+Train,True Summer-!-349.jpg,True_Summer,True_Summer,99.15,Yes
+Train,True Summer-!-35.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-350.jpg,True_Summer,True_Summer,99.86,Yes
+Train,True Summer-!-351.jpg,True_Summer,True_Summer,95.54,Yes
+Train,True Summer-!-352.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-353.jpg,True_Summer,True_Summer,99.82,Yes
+Train,True Summer-!-354.jpg,True_Summer,True_Summer,96.36,Yes
+Train,True Summer-!-355.jpg,True_Summer,True_Summer,95.23,Yes
+Train,True Summer-!-356.jpg,True_Summer,True_Summer,99.84,Yes
+Train,True Summer-!-357.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-358.jpg,True_Summer,True_Summer,99.74,Yes
+Train,True Summer-!-359.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-36.jpg,True_Summer,True_Summer,99.91,Yes
+Train,True Summer-!-360.jpg,True_Summer,True_Summer,97.99,Yes
+Train,True Summer-!-361.jpg,True_Summer,True_Summer,99.49,Yes
+Train,True Summer-!-362.jpg,True_Summer,True_Summer,99.91,Yes
+Train,True Summer-!-363.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-364.jpg,True_Summer,True_Summer,99.72,Yes
+Train,True Summer-!-365.jpg,True_Summer,True_Summer,92.07,Yes
+Train,True Summer-!-366.jpg,True_Summer,True_Summer,99.93,Yes
+Train,True Summer-!-367.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-368.jpg,True_Summer,True_Summer,98.76,Yes
+Train,True Summer-!-369.jpg,True_Summer,True_Summer,99.59,Yes
+Train,True Summer-!-37.jpg,True_Summer,True_Summer,99.87,Yes
+Train,True Summer-!-370.jpg,True_Summer,True_Summer,99.8,Yes
+Train,True Summer-!-371.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-372.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-373.jpg,True_Summer,True_Summer,99.9,Yes
+Train,True Summer-!-374.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-375.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-376.jpg,True_Summer,True_Summer,90.78,Yes
+Train,True Summer-!-377.jpg,True_Summer,True_Summer,96.34,Yes
+Train,True Summer-!-378.jpg,True_Summer,True_Summer,99.71,Yes
+Train,True Summer-!-379.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-38.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-380.jpg,True_Summer,True_Summer,97.93,Yes
+Train,True Summer-!-381.jpg,True_Summer,True_Summer,99.79,Yes
+Train,True Summer-!-382.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-383.jpg,True_Summer,True_Summer,99.86,Yes
+Train,True Summer-!-384.jpg,True_Summer,True_Summer,95.47,Yes
+Train,True Summer-!-385.jpg,True_Summer,True_Summer,97.59,Yes
+Train,True Summer-!-386.jpg,True_Summer,True_Summer,99.73,Yes
+Train,True Summer-!-387.jpg,True_Summer,True_Summer,98.29,Yes
+Train,True Summer-!-388.jpg,True_Summer,True_Summer,99.95,Yes
+Train,True Summer-!-389.jpg,True_Summer,True_Summer,94.67,Yes
+Train,True Summer-!-39.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-390.jpg,True_Summer,True_Summer,98.85,Yes
+Train,True Summer-!-391.jpg,True_Summer,True_Summer,99.92,Yes
+Train,True Summer-!-392.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-393.jpg,True_Summer,True_Summer,99.86,Yes
+Train,True Summer-!-394.jpg,True_Summer,True_Summer,98.6,Yes
+Train,True Summer-!-395.jpg,True_Summer,True_Summer,91.66,Yes
+Train,True Summer-!-396.jpg,True_Summer,True_Summer,97.93,Yes
+Train,True Summer-!-397.jpg,True_Summer,True_Summer,98.64,Yes
+Train,True Summer-!-398.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-399.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-4.jpg,True_Summer,True_Summer,99.81,Yes
+Train,True Summer-!-40.jpg,True_Summer,True_Summer,99.74,Yes
+Train,True Summer-!-400.jpg,True_Summer,True_Summer,97.86,Yes
+Train,True Summer-!-401.jpg,True_Summer,True_Summer,99.39,Yes
+Train,True Summer-!-402.jpg,True_Summer,True_Summer,99.85,Yes
+Train,True Summer-!-403.jpg,True_Summer,True_Summer,94.23,Yes
+Train,True Summer-!-404.jpg,True_Summer,True_Summer,99.54,Yes
+Train,True Summer-!-405.jpg,True_Summer,True_Summer,99.01,Yes
+Train,True Summer-!-406.jpg,True_Summer,True_Summer,97.74,Yes
+Train,True Summer-!-407.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-408.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-409.jpg,True_Summer,True_Summer,86.23,Yes
+Train,True Summer-!-41.jpg,True_Summer,True_Summer,99.95,Yes
+Train,True Summer-!-410.jpg,True_Summer,True_Summer,99.5,Yes
+Train,True Summer-!-411.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-412.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-413.jpg,True_Summer,True_Summer,99.82,Yes
+Train,True Summer-!-414.jpg,True_Summer,True_Summer,99.58,Yes
+Train,True Summer-!-415.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-416.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-417.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-418.jpg,True_Summer,True_Summer,99.77,Yes
+Train,True Summer-!-419.jpg,True_Summer,True_Summer,99.38,Yes
+Train,True Summer-!-42.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-420.jpg,True_Summer,True_Summer,99.76,Yes
+Train,True Summer-!-421.jpg,True_Summer,True_Summer,99.44,Yes
+Train,True Summer-!-422.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-423.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-424.jpg,True_Summer,True_Summer,99.9,Yes
+Train,True Summer-!-425.jpg,True_Summer,True_Summer,99.93,Yes
+Train,True Summer-!-426.jpg,True_Summer,True_Summer,99.65,Yes
+Train,True Summer-!-427.jpg,True_Summer,True_Summer,99.91,Yes
+Train,True Summer-!-428.jpg,True_Summer,True_Summer,95.84,Yes
+Train,True Summer-!-429.jpg,True_Summer,True_Summer,99.69,Yes
+Train,True Summer-!-43.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-430.jpg,True_Summer,True_Summer,99.87,Yes
+Train,True Summer-!-431.jpg,True_Summer,True_Summer,97.67,Yes
+Train,True Summer-!-432.jpg,True_Summer,True_Summer,97.99,Yes
+Train,True Summer-!-433.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-434.jpg,True_Summer,True_Summer,99.63,Yes
+Train,True Summer-!-435.jpg,True_Summer,True_Summer,99.81,Yes
+Train,True Summer-!-436.jpg,True_Summer,True_Summer,99.77,Yes
+Train,True Summer-!-437.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-438.jpg,True_Summer,True_Summer,97.84,Yes
+Train,True Summer-!-439.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-44.jpg,True_Summer,True_Summer,96.94,Yes
+Train,True Summer-!-440.jpg,True_Summer,True_Summer,98.99,Yes
+Train,True Summer-!-441.jpg,True_Summer,True_Summer,99.52,Yes
+Train,True Summer-!-442.jpg,True_Summer,True_Summer,99.68,Yes
+Train,True Summer-!-443.jpg,True_Summer,True_Summer,98.93,Yes
+Train,True Summer-!-444.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-445.jpg,True_Summer,True_Summer,98.97,Yes
+Train,True Summer-!-446.jpg,True_Summer,True_Summer,98.34,Yes
+Train,True Summer-!-447.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-448.jpg,True_Summer,True_Summer,99.57,Yes
+Train,True Summer-!-449.jpg,True_Summer,True_Summer,88.23,Yes
+Train,True Summer-!-45.jpg,True_Summer,True_Summer,99.39,Yes
+Train,True Summer-!-450.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-451.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-452.jpg,True_Summer,True_Summer,99.74,Yes
+Train,True Summer-!-453.jpg,True_Summer,True_Summer,99.91,Yes
+Train,True Summer-!-454.jpg,True_Summer,True_Summer,99.36,Yes
+Train,True Summer-!-455.jpg,True_Summer,True_Summer,80.67,Yes
+Train,True Summer-!-456.jpg,True_Summer,True_Summer,99.47,Yes
+Train,True Summer-!-457.jpg,True_Summer,True_Summer,99.86,Yes
+Train,True Summer-!-458.jpg,True_Summer,True_Summer,33.88,Yes
+Train,True Summer-!-459.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-46.jpg,True_Summer,True_Summer,99.93,Yes
+Train,True Summer-!-460.jpg,True_Summer,True_Summer,99.86,Yes
+Train,True Summer-!-461.jpg,True_Summer,True_Summer,99.51,Yes
+Train,True Summer-!-462.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-463.jpg,True_Summer,True_Summer,99.79,Yes
+Train,True Summer-!-464.jpg,True_Summer,True_Summer,98.07,Yes
+Train,True Summer-!-465.jpg,True_Summer,True_Summer,99.71,Yes
+Train,True Summer-!-466.jpg,True_Summer,True_Summer,99.61,Yes
+Train,True Summer-!-467.jpg,True_Summer,True_Summer,99.38,Yes
+Train,True Summer-!-468.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-469.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-47.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-470.jpg,True_Summer,True_Summer,98.8,Yes
+Train,True Summer-!-471.jpg,True_Summer,True_Summer,99.82,Yes
+Train,True Summer-!-472.jpg,True_Summer,True_Summer,97.23,Yes
+Train,True Summer-!-473.jpg,True_Summer,True_Summer,99.36,Yes
+Train,True Summer-!-474.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-475.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-476.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-477.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-478.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-479.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-48.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-480.jpg,True_Summer,True_Summer,99.93,Yes
+Train,True Summer-!-481.jpg,True_Summer,True_Summer,99.93,Yes
+Train,True Summer-!-482.jpg,True_Summer,True_Summer,99.17,Yes
+Train,True Summer-!-483.jpg,True_Summer,True_Summer,98.35,Yes
+Train,True Summer-!-484.jpg,True_Summer,True_Summer,99.6,Yes
+Train,True Summer-!-485.jpg,True_Summer,True_Summer,98.31,Yes
+Train,True Summer-!-486.jpg,True_Summer,True_Summer,99.89,Yes
+Train,True Summer-!-487.jpg,True_Summer,True_Summer,99.87,Yes
+Train,True Summer-!-488.jpg,True_Summer,True_Summer,98.38,Yes
+Train,True Summer-!-489.jpg,True_Summer,True_Summer,94.5,Yes
+Train,True Summer-!-49.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-490.jpg,True_Summer,True_Summer,99.73,Yes
+Train,True Summer-!-491.jpg,True_Summer,True_Summer,99.58,Yes
+Train,True Summer-!-492.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-493.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-494.jpg,True_Summer,True_Summer,97.06,Yes
+Train,True Summer-!-495.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-496.jpg,True_Summer,True_Summer,99.36,Yes
+Train,True Summer-!-497.jpg,True_Summer,True_Summer,99.66,Yes
+Train,True Summer-!-498.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-5.jpg,True_Summer,True_Summer,99.82,Yes
+Train,True Summer-!-50.jpg,True_Summer,True_Summer,99.94,Yes
+Train,True Summer-!-51.jpg,True_Summer,True_Summer,98.46,Yes
+Train,True Summer-!-52.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-53.jpg,True_Summer,True_Summer,99.3,Yes
+Train,True Summer-!-54.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-55.jpg,True_Summer,True_Summer,98.7,Yes
+Train,True Summer-!-56.jpg,True_Summer,True_Summer,99.14,Yes
+Train,True Summer-!-57.jpg,True_Summer,True_Summer,99.39,Yes
+Train,True Summer-!-58.jpg,True_Summer,True_Summer,96.65,Yes
+Train,True Summer-!-59.jpg,True_Summer,True_Summer,99.67,Yes
+Train,True Summer-!-6.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-60.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-61.jpg,True_Summer,True_Summer,99.76,Yes
+Train,True Summer-!-62.jpg,True_Summer,True_Summer,84.47,Yes
+Train,True Summer-!-63.jpg,True_Summer,True_Summer,99.29,Yes
+Train,True Summer-!-64.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-65.jpg,True_Summer,True_Summer,99.86,Yes
+Train,True Summer-!-66.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-67.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-68.jpg,True_Summer,True_Summer,99.82,Yes
+Train,True Summer-!-69.jpg,True_Summer,True_Summer,99.16,Yes
+Train,True Summer-!-7.jpg,True_Summer,True_Summer,99.75,Yes
+Train,True Summer-!-70.jpg,True_Summer,True_Summer,99.78,Yes
+Train,True Summer-!-71.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-72.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-73.jpg,True_Summer,True_Summer,99.96,Yes
+Train,True Summer-!-74.jpg,True_Summer,True_Summer,98.53,Yes
+Train,True Summer-!-75.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-76.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-77.jpg,True_Summer,True_Summer,88.25,Yes
+Train,True Summer-!-78.jpg,True_Summer,True_Summer,99.77,Yes
+Train,True Summer-!-79.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-8.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-80.jpg,True_Summer,True_Summer,98.43,Yes
+Train,True Summer-!-81.jpg,True_Summer,True_Summer,100,Yes
+Train,True Summer-!-82.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-83.jpg,True_Summer,True_Summer,99.11,Yes
+Train,True Summer-!-84.jpg,True_Summer,True_Summer,99.87,Yes
+Train,True Summer-!-85.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-86.jpg,True_Summer,True_Summer,99.8,Yes
+Train,True Summer-!-87.jpg,True_Summer,True_Summer,99.97,Yes
+Train,True Summer-!-88.jpg,True_Summer,True_Summer,99.79,Yes
+Train,True Summer-!-89.jpg,True_Summer,True_Summer,99.95,Yes
+Train,True Summer-!-9.jpg,True_Summer,True_Summer,99.99,Yes
+Train,True Summer-!-90.jpg,True_Summer,True_Summer,99.98,Yes
+Train,True Summer-!-91.jpg,True_Summer,True_Summer,99.8,Yes
+Train,True Summer-!-92.jpg,True_Summer,True_Summer,99.06,Yes
+Train,True Summer-!-93.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-94.jpg,True_Summer,True_Summer,99.19,Yes
+Train,True Summer-!-95.jpg,True_Summer,True_Summer,99.88,Yes
+Train,True Summer-!-96.jpg,True_Summer,True_Summer,99.62,Yes
+Train,True Summer-!-97.jpg,True_Summer,True_Summer,96.04,Yes
+Train,True Summer-!-98.jpg,True_Summer,True_Summer,72.67,Yes
+Train,True Summer-!-99.jpg,True_Summer,True_Summer,99.54,Yes
+Train,True Winter-!-0.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-1.jpg,True_Winter,True_Winter,99.74,Yes
+Train,True Winter-!-10.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-100.jpg,True_Winter,True_Winter,99.24,Yes
+Train,True Winter-!-101.jpg,True_Winter,True_Winter,99.86,Yes
+Train,True Winter-!-102.jpg,True_Winter,True_Winter,86.77,Yes
+Train,True Winter-!-103.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-104.jpg,True_Winter,True_Winter,98.98,Yes
+Train,True Winter-!-105.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-106.jpg,True_Winter,True_Winter,65.38,Yes
+Train,True Winter-!-107.jpg,True_Winter,True_Winter,97.67,Yes
+Train,True Winter-!-108.jpg,True_Winter,True_Winter,99.86,Yes
+Train,True Winter-!-109.jpg,True_Winter,True_Winter,98.89,Yes
+Train,True Winter-!-11.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-110.jpg,True_Winter,True_Winter,99.89,Yes
+Train,True Winter-!-111.jpg,True_Winter,True_Winter,99.31,Yes
+Train,True Winter-!-112.jpg,True_Winter,True_Winter,97.97,Yes
+Train,True Winter-!-113.jpg,True_Winter,True_Winter,99.09,Yes
+Train,True Winter-!-114.jpg,True_Winter,True_Winter,99.83,Yes
+Train,True Winter-!-115.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-116.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-117.jpg,True_Winter,True_Winter,99.79,Yes
+Train,True Winter-!-118.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-119.jpg,True_Winter,True_Winter,99.64,Yes
+Train,True Winter-!-12.jpg,True_Winter,True_Winter,99.73,Yes
+Train,True Winter-!-120.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-121.jpg,True_Winter,True_Winter,99.32,Yes
+Train,True Winter-!-122.jpg,True_Winter,True_Winter,99.94,Yes
+Train,True Winter-!-123.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-124.jpg,True_Winter,True_Winter,86.7,Yes
+Train,True Winter-!-125.jpg,True_Winter,True_Winter,99.75,Yes
+Train,True Winter-!-126.jpg,True_Winter,True_Winter,99.83,Yes
+Train,True Winter-!-127.jpg,True_Winter,True_Winter,99.8,Yes
+Train,True Winter-!-128.jpg,True_Winter,True_Winter,99.91,Yes
+Train,True Winter-!-129.jpg,True_Winter,True_Winter,99.61,Yes
+Train,True Winter-!-13.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-130.jpg,True_Winter,True_Winter,99.42,Yes
+Train,True Winter-!-131.jpg,True_Winter,True_Winter,97.84,Yes
+Train,True Winter-!-132.jpg,True_Winter,True_Winter,99.88,Yes
+Train,True Winter-!-133.jpg,True_Winter,True_Winter,99.83,Yes
+Train,True Winter-!-134.jpg,True_Winter,True_Winter,99.88,Yes
+Train,True Winter-!-135.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-136.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-137.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-138.jpg,True_Winter,True_Winter,99.93,Yes
+Train,True Winter-!-139.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-14.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-140.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-141.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-142.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-143.jpg,True_Winter,True_Winter,99.85,Yes
+Train,True Winter-!-144.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-145.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-146.jpg,True_Winter,True_Winter,98.27,Yes
+Train,True Winter-!-147.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-148.jpg,True_Winter,True_Winter,98.82,Yes
+Train,True Winter-!-149.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-15.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-150.jpg,True_Winter,True_Winter,99.92,Yes
+Train,True Winter-!-151.jpg,True_Winter,True_Winter,98.68,Yes
+Train,True Winter-!-152.jpg,True_Winter,True_Winter,99.9,Yes
+Train,True Winter-!-153.jpg,True_Winter,True_Winter,99.72,Yes
+Train,True Winter-!-154.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-155.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-156.jpg,True_Winter,True_Winter,99.56,Yes
+Train,True Winter-!-157.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-158.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-159.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-16.jpg,True_Winter,True_Winter,97.95,Yes
+Train,True Winter-!-160.jpg,True_Winter,True_Winter,99.94,Yes
+Train,True Winter-!-161.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-162.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-163.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-164.jpg,True_Winter,True_Winter,98.87,Yes
+Train,True Winter-!-165.jpg,True_Winter,True_Winter,99.63,Yes
+Train,True Winter-!-166.jpg,True_Winter,True_Winter,99.91,Yes
+Train,True Winter-!-167.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-168.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-169.jpg,True_Winter,True_Winter,99.92,Yes
+Train,True Winter-!-17.jpg,True_Winter,True_Winter,97.31,Yes
+Train,True Winter-!-170.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-171.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-172.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-173.jpg,True_Winter,True_Winter,99.78,Yes
+Train,True Winter-!-174.jpg,True_Winter,True_Winter,99.54,Yes
+Train,True Winter-!-175.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-176.jpg,True_Winter,True_Winter,99.92,Yes
+Train,True Winter-!-177.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-178.jpg,True_Winter,True_Winter,99.71,Yes
+Train,True Winter-!-179.jpg,True_Winter,True_Winter,99.75,Yes
+Train,True Winter-!-18.jpg,True_Winter,True_Winter,97.95,Yes
+Train,True Winter-!-180.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-181.jpg,True_Winter,True_Winter,99.94,Yes
+Train,True Winter-!-182.jpg,True_Winter,True_Winter,99.94,Yes
+Train,True Winter-!-183.jpg,True_Winter,True_Winter,99.89,Yes
+Train,True Winter-!-184.jpg,True_Winter,True_Winter,99.8,Yes
+Train,True Winter-!-185.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-186.jpg,True_Winter,True_Winter,97.17,Yes
+Train,True Winter-!-187.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-188.jpg,True_Winter,True_Winter,99.78,Yes
+Train,True Winter-!-189.jpg,True_Winter,True_Winter,99.83,Yes
+Train,True Winter-!-19.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-190.jpg,True_Winter,True_Winter,99.64,Yes
+Train,True Winter-!-191.jpg,True_Winter,True_Winter,99.94,Yes
+Train,True Winter-!-192.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-193.jpg,True_Winter,True_Winter,99.89,Yes
+Train,True Winter-!-194.jpg,True_Winter,True_Winter,99.45,Yes
+Train,True Winter-!-195.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-196.jpg,True_Winter,True_Winter,99.62,Yes
+Train,True Winter-!-197.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-198.jpg,True_Winter,True_Winter,99.79,Yes
+Train,True Winter-!-199.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-2.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-20.jpg,True_Winter,True_Winter,99.74,Yes
+Train,True Winter-!-200.jpg,True_Winter,True_Winter,99.69,Yes
+Train,True Winter-!-201.jpg,True_Winter,True_Winter,99.91,Yes
+Train,True Winter-!-202.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-203.jpg,True_Winter,True_Winter,99.88,Yes
+Train,True Winter-!-204.jpg,True_Winter,True_Winter,99.89,Yes
+Train,True Winter-!-205.jpg,True_Winter,True_Winter,99.91,Yes
+Train,True Winter-!-206.jpg,True_Winter,True_Winter,99.74,Yes
+Train,True Winter-!-207.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-208.jpg,True_Winter,True_Winter,99.84,Yes
+Train,True Winter-!-209.jpg,True_Winter,True_Winter,99.78,Yes
+Train,True Winter-!-21.jpg,True_Winter,True_Winter,98.03,Yes
+Train,True Winter-!-210.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-211.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-212.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-213.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-214.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-215.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-216.jpg,True_Winter,True_Winter,99.75,Yes
+Train,True Winter-!-217.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-218.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-219.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-22.jpg,True_Winter,True_Winter,99.32,Yes
+Train,True Winter-!-220.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-221.jpg,True_Winter,True_Winter,99.66,Yes
+Train,True Winter-!-222.jpg,True_Winter,True_Winter,99.9,Yes
+Train,True Winter-!-223.jpg,True_Winter,True_Winter,99.87,Yes
+Train,True Winter-!-224.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-225.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-226.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-227.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-228.jpg,True_Winter,True_Winter,99.7,Yes
+Train,True Winter-!-229.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-23.jpg,True_Winter,True_Winter,98.39,Yes
+Train,True Winter-!-230.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-231.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-232.jpg,True_Winter,True_Winter,99.92,Yes
+Train,True Winter-!-233.jpg,True_Winter,True_Winter,99.8,Yes
+Train,True Winter-!-234.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-235.jpg,True_Winter,True_Winter,99.89,Yes
+Train,True Winter-!-236.jpg,True_Winter,True_Winter,99.9,Yes
+Train,True Winter-!-237.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-238.jpg,True_Winter,True_Winter,98.55,Yes
+Train,True Winter-!-239.jpg,True_Winter,True_Winter,99.15,Yes
+Train,True Winter-!-24.jpg,True_Winter,True_Winter,99.91,Yes
+Train,True Winter-!-240.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-241.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-242.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-243.jpg,True_Winter,True_Winter,99.93,Yes
+Train,True Winter-!-244.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-245.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-246.jpg,True_Winter,True_Winter,99.89,Yes
+Train,True Winter-!-247.jpg,True_Winter,True_Winter,99.91,Yes
+Train,True Winter-!-248.jpg,True_Winter,True_Winter,97.79,Yes
+Train,True Winter-!-249.jpg,True_Winter,True_Winter,99.34,Yes
+Train,True Winter-!-25.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-250.jpg,True_Winter,True_Winter,99.56,Yes
+Train,True Winter-!-251.jpg,True_Winter,True_Winter,95.14,Yes
+Train,True Winter-!-252.jpg,True_Winter,True_Winter,99.89,Yes
+Train,True Winter-!-253.jpg,True_Winter,True_Winter,99.79,Yes
+Train,True Winter-!-254.jpg,True_Winter,True_Winter,99.75,Yes
+Train,True Winter-!-255.jpg,True_Winter,True_Winter,99.55,Yes
+Train,True Winter-!-256.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-257.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-258.jpg,True_Winter,True_Winter,99.91,Yes
+Train,True Winter-!-259.jpg,True_Winter,True_Winter,98.53,Yes
+Train,True Winter-!-26.jpg,True_Winter,True_Winter,97.63,Yes
+Train,True Winter-!-260.jpg,True_Winter,True_Winter,99.65,Yes
+Train,True Winter-!-261.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-262.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-263.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-264.jpg,True_Winter,True_Winter,99.94,Yes
+Train,True Winter-!-265.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-266.jpg,True_Winter,True_Winter,99.83,Yes
+Train,True Winter-!-267.jpg,True_Winter,True_Winter,97.13,Yes
+Train,True Winter-!-268.jpg,True_Winter,True_Winter,99.71,Yes
+Train,True Winter-!-269.jpg,True_Winter,True_Winter,99.93,Yes
+Train,True Winter-!-27.jpg,True_Winter,True_Winter,99.66,Yes
+Train,True Winter-!-270.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-271.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-272.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-273.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-28.jpg,True_Winter,True_Winter,99.5,Yes
+Train,True Winter-!-29.jpg,True_Winter,True_Winter,99.61,Yes
+Train,True Winter-!-3.jpg,True_Winter,True_Winter,99.82,Yes
+Train,True Winter-!-30.jpg,True_Winter,True_Winter,99.72,Yes
+Train,True Winter-!-31.jpg,True_Winter,True_Winter,94.4,Yes
+Train,True Winter-!-32.jpg,True_Winter,True_Winter,99.67,Yes
+Train,True Winter-!-33.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-34.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-35.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-36.jpg,True_Winter,True_Winter,96.63,Yes
+Train,True Winter-!-37.jpg,True_Winter,True_Winter,99.1,Yes
+Train,True Winter-!-38.jpg,True_Winter,True_Winter,99.52,Yes
+Train,True Winter-!-39.jpg,True_Winter,True_Winter,99.9,Yes
+Train,True Winter-!-4.jpg,True_Winter,True_Winter,99.84,Yes
+Train,True Winter-!-40.jpg,True_Winter,True_Winter,99.26,Yes
+Train,True Winter-!-41.jpg,True_Winter,True_Winter,99.88,Yes
+Train,True Winter-!-42.jpg,True_Winter,True_Winter,99.82,Yes
+Train,True Winter-!-43.jpg,True_Winter,True_Winter,99.66,Yes
+Train,True Winter-!-44.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-45.jpg,True_Winter,True_Winter,99.98,Yes
+Train,True Winter-!-46.jpg,True_Winter,True_Winter,99.89,Yes
+Train,True Winter-!-47.jpg,True_Winter,True_Winter,99.85,Yes
+Train,True Winter-!-48.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-49.jpg,True_Winter,True_Winter,99.92,Yes
+Train,True Winter-!-5.jpg,True_Winter,True_Winter,97.07,Yes
+Train,True Winter-!-50.jpg,True_Winter,True_Winter,99.5,Yes
+Train,True Winter-!-51.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-52.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-53.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-54.jpg,True_Winter,True_Winter,99.83,Yes
+Train,True Winter-!-55.jpg,True_Winter,True_Winter,99.73,Yes
+Train,True Winter-!-56.jpg,True_Winter,True_Winter,99.88,Yes
+Train,True Winter-!-57.jpg,True_Winter,True_Winter,99.9,Yes
+Train,True Winter-!-58.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-59.jpg,True_Winter,True_Winter,99.93,Yes
+Train,True Winter-!-6.jpg,True_Winter,True_Winter,99.81,Yes
+Train,True Winter-!-60.jpg,True_Winter,True_Winter,99.86,Yes
+Train,True Winter-!-61.jpg,True_Winter,True_Winter,99.89,Yes
+Train,True Winter-!-62.jpg,True_Winter,True_Winter,99.88,Yes
+Train,True Winter-!-63.jpg,True_Winter,True_Winter,99.91,Yes
+Train,True Winter-!-64.jpg,True_Winter,True_Winter,99.62,Yes
+Train,True Winter-!-65.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-66.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-67.jpg,True_Winter,True_Winter,99.31,Yes
+Train,True Winter-!-68.jpg,True_Winter,True_Winter,99.38,Yes
+Train,True Winter-!-69.jpg,True_Winter,True_Winter,99.93,Yes
+Train,True Winter-!-7.jpg,True_Winter,True_Winter,99.94,Yes
+Train,True Winter-!-70.jpg,True_Winter,True_Winter,100,Yes
+Train,True Winter-!-71.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-72.jpg,True_Winter,True_Winter,99.09,Yes
+Train,True Winter-!-73.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-74.jpg,True_Winter,True_Winter,99.91,Yes
+Train,True Winter-!-75.jpg,True_Winter,True_Winter,98.74,Yes
+Train,True Winter-!-76.jpg,True_Winter,True_Winter,99.64,Yes
+Train,True Winter-!-77.jpg,True_Winter,True_Winter,99.81,Yes
+Train,True Winter-!-78.jpg,True_Winter,True_Winter,99.53,Yes
+Train,True Winter-!-79.jpg,True_Winter,True_Winter,99.53,Yes
+Train,True Winter-!-8.jpg,True_Winter,True_Winter,99.87,Yes
+Train,True Winter-!-80.jpg,True_Winter,True_Winter,99.59,Yes
+Train,True Winter-!-81.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-82.jpg,True_Winter,True_Winter,98.73,Yes
+Train,True Winter-!-83.jpg,True_Winter,True_Winter,81.16,Yes
+Train,True Winter-!-84.jpg,True_Winter,True_Winter,99.94,Yes
+Train,True Winter-!-85.jpg,True_Winter,True_Winter,99.42,Yes
+Train,True Winter-!-86.jpg,True_Winter,True_Winter,99.58,Yes
+Train,True Winter-!-87.jpg,True_Winter,True_Winter,99.04,Yes
+Train,True Winter-!-88.jpg,True_Winter,True_Winter,99.87,Yes
+Train,True Winter-!-89.jpg,True_Winter,True_Winter,99.97,Yes
+Train,True Winter-!-9.jpg,True_Winter,True_Winter,99.9,Yes
+Train,True Winter-!-90.jpg,True_Winter,True_Winter,99.94,Yes
+Train,True Winter-!-91.jpg,True_Winter,True_Winter,99.96,Yes
+Train,True Winter-!-92.jpg,True_Winter,True_Winter,99.5,Yes
+Train,True Winter-!-93.jpg,True_Winter,True_Winter,92.93,Yes
+Train,True Winter-!-94.jpg,True_Winter,True_Winter,94.49,Yes
+Train,True Winter-!-95.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-96.jpg,True_Winter,True_Winter,99.95,Yes
+Train,True Winter-!-97.jpg,True_Winter,True_Winter,99.99,Yes
+Train,True Winter-!-98.jpg,True_Winter,True_Winter,99.79,Yes
+Train,True Winter-!-99.jpg,True_Winter,True_Winter,99.42,Yes
+Train,Warm-!-0.jpg,Warm,Warm,91.07,Yes
+Train,Warm-!-1.jpg,Warm,Warm,99.67,Yes
+Train,Warm-!-10.jpg,Warm,Warm,95.28,Yes
+Train,Warm-!-100.jpg,Warm,Warm,100,Yes
+Train,Warm-!-101.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-102.jpg,Warm,Warm,98.22,Yes
+Train,Warm-!-103.jpg,Warm,Warm,99.5,Yes
+Train,Warm-!-104.jpg,Warm,Warm,99.96,Yes
+Train,Warm-!-105.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-106.jpg,Warm,Warm,99.41,Yes
+Train,Warm-!-107.jpg,Warm,Warm,99.98,Yes
+Train,Warm-!-108.jpg,Warm,Warm,100,Yes
+Train,Warm-!-109.jpg,Warm,Warm,99.27,Yes
+Train,Warm-!-11.jpg,Warm,Warm,98.76,Yes
+Train,Warm-!-110.jpg,Warm,Deep,62.44,No
+Train,Warm-!-111.jpg,Warm,Warm,99.74,Yes
+Train,Warm-!-112.jpg,Warm,Warm,99.66,Yes
+Train,Warm-!-113.jpg,Warm,Warm,99.52,Yes
+Train,Warm-!-114.jpg,Warm,Warm,99.1,Yes
+Train,Warm-!-115.jpg,Warm,Warm,99.84,Yes
+Train,Warm-!-116.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-117.jpg,Warm,Warm,99.97,Yes
+Train,Warm-!-118.jpg,Warm,Warm,99.7,Yes
+Train,Warm-!-119.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-12.jpg,Warm,Warm,99.75,Yes
+Train,Warm-!-120.jpg,Warm,Warm,99.94,Yes
+Train,Warm-!-121.jpg,Warm,Warm,98.41,Yes
+Train,Warm-!-122.jpg,Warm,Warm,99.95,Yes
+Train,Warm-!-123.jpg,Warm,Warm,99.7,Yes
+Train,Warm-!-124.jpg,Warm,Warm,99.9,Yes
+Train,Warm-!-125.jpg,Warm,Warm,91.91,Yes
+Train,Warm-!-126.jpg,Warm,Warm,99.43,Yes
+Train,Warm-!-127.jpg,Warm,Warm,100,Yes
+Train,Warm-!-128.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-129.jpg,Warm,Warm,99.94,Yes
+Train,Warm-!-13.jpg,Warm,Warm,99.89,Yes
+Train,Warm-!-130.jpg,Warm,Warm,99.48,Yes
+Train,Warm-!-131.jpg,Warm,Warm,99.93,Yes
+Train,Warm-!-132.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-133.jpg,Warm,Warm,96.05,Yes
+Train,Warm-!-134.jpg,Warm,Warm,99.96,Yes
+Train,Warm-!-135.jpg,Warm,Warm,100,Yes
+Train,Warm-!-136.jpg,Warm,Warm,99.77,Yes
+Train,Warm-!-137.jpg,Warm,Warm,96.21,Yes
+Train,Warm-!-138.jpg,Warm,Warm,99.94,Yes
+Train,Warm-!-139.jpg,Warm,Warm,99.58,Yes
+Train,Warm-!-14.jpg,Warm,Warm,72.29,Yes
+Train,Warm-!-140.jpg,Warm,Warm,99.96,Yes
+Train,Warm-!-141.jpg,Warm,Warm,99.84,Yes
+Train,Warm-!-142.jpg,Warm,Warm,98.47,Yes
+Train,Warm-!-143.jpg,Warm,Warm,99.92,Yes
+Train,Warm-!-144.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-145.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-146.jpg,Warm,Warm,98.59,Yes
+Train,Warm-!-147.jpg,Warm,Warm,99.9,Yes
+Train,Warm-!-148.jpg,Warm,Warm,99.37,Yes
+Train,Warm-!-149.jpg,Warm,Warm,98.9,Yes
+Train,Warm-!-15.jpg,Warm,Warm,98.95,Yes
+Train,Warm-!-150.jpg,Warm,Warm,98.26,Yes
+Train,Warm-!-151.jpg,Warm,Warm,99.65,Yes
+Train,Warm-!-152.jpg,Warm,Warm,98.97,Yes
+Train,Warm-!-153.jpg,Warm,Warm,98.29,Yes
+Train,Warm-!-154.jpg,Warm,Warm,99.62,Yes
+Train,Warm-!-155.jpg,Warm,Warm,99.6,Yes
+Train,Warm-!-156.jpg,Warm,Warm,99.83,Yes
+Train,Warm-!-157.jpg,Warm,Warm,98.82,Yes
+Train,Warm-!-158.jpg,Warm,Warm,99.76,Yes
+Train,Warm-!-159.jpg,Warm,Warm,98.79,Yes
+Train,Warm-!-16.jpg,Warm,Warm,99.97,Yes
+Train,Warm-!-160.jpg,Warm,Warm,99.92,Yes
+Train,Warm-!-161.jpg,Warm,Warm,99.88,Yes
+Train,Warm-!-162.jpg,Warm,Warm,99.9,Yes
+Train,Warm-!-163.jpg,Warm,Warm,99.18,Yes
+Train,Warm-!-164.jpg,Warm,Warm,99.04,Yes
+Train,Warm-!-165.jpg,Warm,Warm,99.56,Yes
+Train,Warm-!-166.jpg,Warm,Warm,98.9,Yes
+Train,Warm-!-167.jpg,Warm,Warm,99.86,Yes
+Train,Warm-!-168.jpg,Warm,Warm,99.76,Yes
+Train,Warm-!-169.jpg,Warm,Warm,99.43,Yes
+Train,Warm-!-17.jpg,Warm,Warm,99.93,Yes
+Train,Warm-!-170.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-171.jpg,Warm,Warm,99.51,Yes
+Train,Warm-!-172.jpg,Warm,Warm,99.92,Yes
+Train,Warm-!-173.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-174.jpg,Warm,Warm,97.6,Yes
+Train,Warm-!-18.jpg,Warm,Warm,99.51,Yes
+Train,Warm-!-19.jpg,Warm,Warm,99.92,Yes
+Train,Warm-!-2.jpg,Warm,Warm,99.75,Yes
+Train,Warm-!-20.jpg,Warm,Warm,97.53,Yes
+Train,Warm-!-21.jpg,Warm,Warm,99.55,Yes
+Train,Warm-!-22.jpg,Warm,Warm,99.95,Yes
+Train,Warm-!-23.jpg,Warm,Warm,91.33,Yes
+Train,Warm-!-24.jpg,Warm,Warm,99.94,Yes
+Train,Warm-!-25.jpg,Warm,Warm,99.87,Yes
+Train,Warm-!-26.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-27.jpg,Warm,Warm,99.87,Yes
+Train,Warm-!-28.jpg,Warm,Warm,97.87,Yes
+Train,Warm-!-29.jpg,Warm,Warm,99.97,Yes
+Train,Warm-!-3.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-30.jpg,Warm,Warm,99.98,Yes
+Train,Warm-!-31.jpg,Warm,Warm,99.95,Yes
+Train,Warm-!-32.jpg,Warm,Warm,97.99,Yes
+Train,Warm-!-33.jpg,Warm,Warm,99.76,Yes
+Train,Warm-!-34.jpg,Warm,Warm,99.93,Yes
+Train,Warm-!-35.jpg,Warm,Warm,99.9,Yes
+Train,Warm-!-36.jpg,Warm,Warm,99.43,Yes
+Train,Warm-!-37.jpg,Warm,Warm,99.92,Yes
+Train,Warm-!-38.jpg,Warm,Warm,99.63,Yes
+Train,Warm-!-39.jpg,Warm,Warm,99.92,Yes
+Train,Warm-!-4.jpg,Warm,Warm,95.88,Yes
+Train,Warm-!-40.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-41.jpg,Warm,Warm,99.71,Yes
+Train,Warm-!-42.jpg,Warm,Warm,98.85,Yes
+Train,Warm-!-43.jpg,Warm,Warm,99.7,Yes
+Train,Warm-!-44.jpg,Warm,Warm,100,Yes
+Train,Warm-!-45.jpg,Warm,Warm,99.93,Yes
+Train,Warm-!-46.jpg,Warm,Warm,99.75,Yes
+Train,Warm-!-47.jpg,Warm,Warm,100,Yes
+Train,Warm-!-48.jpg,Warm,Warm,99.95,Yes
+Train,Warm-!-49.jpg,Warm,Warm,99.51,Yes
+Train,Warm-!-5.jpg,Warm,Warm,99.95,Yes
+Train,Warm-!-50.jpg,Warm,Warm,99.7,Yes
+Train,Warm-!-51.jpg,Warm,Warm,99.98,Yes
+Train,Warm-!-52.jpg,Warm,Warm,99.25,Yes
+Train,Warm-!-53.jpg,Warm,Warm,69.73,Yes
+Train,Warm-!-54.jpg,Warm,Warm,100,Yes
+Train,Warm-!-55.jpg,Warm,Warm,99.4,Yes
+Train,Warm-!-56.jpg,Warm,Warm,99.98,Yes
+Train,Warm-!-57.jpg,Warm,Warm,99.32,Yes
+Train,Warm-!-58.jpg,Warm,Warm,98.92,Yes
+Train,Warm-!-59.jpg,Warm,Warm,99.83,Yes
+Train,Warm-!-6.jpg,Warm,Warm,98.44,Yes
+Train,Warm-!-60.jpg,Warm,Warm,99.82,Yes
+Train,Warm-!-61.jpg,Warm,Warm,99.92,Yes
+Train,Warm-!-62.jpg,Warm,Warm,99.51,Yes
+Train,Warm-!-63.jpg,Warm,Warm,99.84,Yes
+Train,Warm-!-64.jpg,Warm,Warm,99.1,Yes
+Train,Warm-!-65.jpg,Warm,Warm,99.74,Yes
+Train,Warm-!-66.jpg,Warm,Warm,99.51,Yes
+Train,Warm-!-67.jpg,Warm,Warm,99.93,Yes
+Train,Warm-!-68.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-69.jpg,Warm,Warm,99.97,Yes
+Train,Warm-!-7.jpg,Warm,Warm,99.34,Yes
+Train,Warm-!-70.jpg,Warm,Warm,99.46,Yes
+Train,Warm-!-71.jpg,Warm,Warm,98.25,Yes
+Train,Warm-!-72.jpg,Warm,Warm,99.97,Yes
+Train,Warm-!-73.jpg,Warm,Warm,98.96,Yes
+Train,Warm-!-74.jpg,Warm,Warm,99.98,Yes
+Train,Warm-!-75.jpg,Warm,Warm,99.97,Yes
+Train,Warm-!-76.jpg,Warm,Warm,99.4,Yes
+Train,Warm-!-77.jpg,Warm,Warm,99.88,Yes
+Train,Warm-!-78.jpg,Warm,Warm,99.97,Yes
+Train,Warm-!-79.jpg,Warm,Warm,99.54,Yes
+Train,Warm-!-8.jpg,Warm,Warm,99.67,Yes
+Train,Warm-!-80.jpg,Warm,Warm,99.91,Yes
+Train,Warm-!-81.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-82.jpg,Warm,Warm,99.99,Yes
+Train,Warm-!-83.jpg,Warm,Warm,98.93,Yes
+Train,Warm-!-84.jpg,Warm,Warm,99.97,Yes
+Train,Warm-!-85.jpg,Warm,Warm,99.91,Yes
+Train,Warm-!-86.jpg,Warm,Warm,99.36,Yes
+Train,Warm-!-87.jpg,Warm,Warm,99.93,Yes
+Train,Warm-!-88.jpg,Warm,Warm,99.97,Yes
+Train,Warm-!-89.jpg,Warm,Warm,100,Yes
+Train,Warm-!-9.jpg,Warm,Warm,99.91,Yes
+Train,Warm-!-90.jpg,Warm,Warm,100,Yes
+Train,Warm-!-91.jpg,Warm,Warm,99.83,Yes
+Train,Warm-!-92.jpg,Warm,Warm,100,Yes
+Train,Warm-!-93.jpg,Warm,Warm,97.3,Yes
+Train,Warm-!-94.jpg,Warm,Warm,98.1,Yes
+Train,Warm-!-95.jpg,Warm,Warm,94.14,Yes
+Train,Warm-!-96.jpg,Warm,Warm,95.57,Yes
+Train,Warm-!-97.jpg,Warm,Warm,99.78,Yes
+Train,Warm-!-98.jpg,Warm,Warm,99.94,Yes
+Train,Warm-!-99.jpg,Warm,Warm,99.97,Yes
+Validation,Bright-!-46.jpg,Bright,True_Autumn,38.85,No
+Validation,Bright-!-47.jpg,Bright,True_Autumn,78.42,No
+Validation,Bright-!-48.jpg,Bright,True_Summer,96.19,No
+Validation,Bright-!-49.jpg,Bright,True_Summer,86.52,No
+Validation,Bright-!-50.jpg,Bright,True_Spring,65.34,No
+Validation,Cool-!-129.jpg,Cool,True_Spring,58.6,No
+Validation,Cool-!-130.jpg,Cool,True_Winter,72.03,No
+Validation,Cool-!-131.jpg,Cool,True_Summer,73.34,No
+Validation,Cool-!-132.jpg,Cool,True_Spring,43.58,No
+Validation,Cool-!-133.jpg,Cool,True_Autumn,67.63,No
+Validation,Cool-!-134.jpg,Cool,Deep,87.29,No
+Validation,Deep-!-118.jpg,Deep,Deep,70.4,Yes
+Validation,Deep-!-119.jpg,Deep,True_Autumn,70.75,No
+Validation,Deep-!-120.jpg,Deep,Deep,99.33,Yes
+Validation,Deep-!-121.jpg,Deep,True_Summer,77.82,No
+Validation,Deep-!-122.jpg,Deep,Light,51.37,No
+Validation,Deep-!-123.jpg,Deep,Warm,43.16,No
+Validation,Light-!-24.jpg,Light,True_Summer,71.52,No
+Validation,Light-!-25.jpg,Light,True_Summer,99.85,No
+Validation,Light-!-26.jpg,Light,True_Summer,85.85,No
+Validation,Light-!-27.jpg,Light,True_Spring,78.45,No
+Validation,Light-!-28.jpg,Light,True_Spring,94.3,No
+Validation,Muted-!-123.jpg,Muted,True_Summer,92.76,No
+Validation,Muted-!-124.jpg,Muted,True_Autumn,64.9,No
+Validation,Muted-!-125.jpg,Muted,True_Summer,71.67,No
+Validation,Muted-!-126.jpg,Muted,True_Summer,90.79,No
+Validation,Muted-!-127.jpg,Muted,True_Winter,46.74,No
+Validation,Muted-!-128.jpg,Muted,Cool,40.38,No
+Validation,True Autumn-!-425.jpg,True_Autumn,True_Autumn,81.51,Yes
+Validation,True Autumn-!-426.jpg,True_Autumn,True_Autumn,56.75,Yes
+Validation,True Autumn-!-427.jpg,True_Autumn,Light,78.55,No
+Validation,True Autumn-!-428.jpg,True_Autumn,True_Autumn,57.2,Yes
+Validation,True Autumn-!-429.jpg,True_Autumn,True_Winter,97.75,No
+Validation,True Autumn-!-430.jpg,True_Autumn,True_Autumn,53.77,Yes
+Validation,True Autumn-!-431.jpg,True_Autumn,Muted,99.4,No
+Validation,True Autumn-!-432.jpg,True_Autumn,Muted,45.33,No
+Validation,True Autumn-!-433.jpg,True_Autumn,True_Autumn,45.57,Yes
+Validation,True Autumn-!-434.jpg,True_Autumn,Warm,51.1,No
+Validation,True Autumn-!-435.jpg,True_Autumn,True_Autumn,58.11,Yes
+Validation,True Autumn-!-436.jpg,True_Autumn,Muted,40.44,No
+Validation,True Autumn-!-437.jpg,True_Autumn,True_Summer,37.3,No
+Validation,True Autumn-!-438.jpg,True_Autumn,Muted,46.07,No
+Validation,True Spring-!-489.jpg,True_Spring,True_Summer,70.19,No
+Validation,True Spring-!-490.jpg,True_Spring,True_Spring,70.04,Yes
+Validation,True Spring-!-491.jpg,True_Spring,Muted,50.9,No
+Validation,True Spring-!-492.jpg,True_Spring,True_Spring,80.99,Yes
+Validation,True Spring-!-493.jpg,True_Spring,True_Summer,70.72,No
+Validation,True Spring-!-494.jpg,True_Spring,Deep,49.91,No
+Validation,True Spring-!-495.jpg,True_Spring,True_Spring,98.44,Yes
+Validation,True Spring-!-496.jpg,True_Spring,True_Spring,62.36,Yes
+Validation,True Spring-!-497.jpg,True_Spring,True_Spring,57.45,Yes
+Validation,True Spring-!-498.jpg,True_Spring,True_Summer,87.08,No
+Validation,True Spring-!-499.jpg,True_Spring,True_Summer,81.63,No
+Validation,True Spring-!-500.jpg,True_Spring,True_Summer,87.52,No
+Validation,True Summer-!-499.jpg,True_Summer,True_Spring,79.93,No
+Validation,True Summer-!-500.jpg,True_Summer,True_Summer,77.4,Yes
+Validation,True Summer-!-501.jpg,True_Summer,True_Spring,81.63,No
+Validation,True Summer-!-502.jpg,True_Summer,True_Summer,25.36,Yes
+Validation,True Summer-!-503.jpg,True_Summer,True_Spring,78.35,No
+Validation,True Summer-!-504.jpg,True_Summer,True_Spring,93.18,No
+Validation,True Summer-!-505.jpg,True_Summer,True_Summer,99.85,Yes
+Validation,True Summer-!-506.jpg,True_Summer,True_Summer,64.14,Yes
+Validation,True Summer-!-507.jpg,True_Summer,True_Winter,51.69,No
+Validation,True Summer-!-508.jpg,True_Summer,True_Spring,99.34,No
+Validation,True Summer-!-509.jpg,True_Summer,True_Summer,99.97,Yes
+Validation,True Summer-!-510.jpg,True_Summer,True_Summer,54.03,Yes
+Validation,True Summer-!-511.jpg,True_Summer,True_Spring,42.81,No
+Validation,True Summer-!-512.jpg,True_Summer,True_Spring,94.63,No
+Validation,True Summer-!-513.jpg,True_Summer,True_Summer,77.37,Yes
+Validation,True Summer-!-514.jpg,True_Summer,True_Spring,59.75,No
+Validation,True Summer-!-515.jpg,True_Summer,True_Summer,59.98,Yes
+Validation,True Summer-!-516.jpg,True_Summer,True_Summer,99.98,Yes
+Validation,True Summer-!-517.jpg,True_Summer,True_Summer,91.94,Yes
+Validation,True Summer-!-518.jpg,True_Summer,True_Summer,99.83,Yes
+Validation,True Winter-!-274.jpg,True_Winter,True_Winter,81.24,Yes
+Validation,True Winter-!-275.jpg,True_Winter,True_Winter,70.5,Yes
+Validation,True Winter-!-276.jpg,True_Winter,True_Summer,83.83,No
+Validation,True Winter-!-277.jpg,True_Winter,True_Autumn,45.8,No
+Validation,True Winter-!-278.jpg,True_Winter,True_Winter,99.61,Yes
+Validation,True Winter-!-279.jpg,True_Winter,True_Winter,96.62,Yes
+Validation,True Winter-!-280.jpg,True_Winter,Deep,94.14,No
+Validation,True Winter-!-281.jpg,True_Winter,True_Winter,67.02,Yes
+Validation,True Winter-!-282.jpg,True_Winter,True_Winter,89.19,Yes
+Validation,True Winter-!-283.jpg,True_Winter,True_Winter,93.14,Yes
+Validation,True Winter-!-284.jpg,True_Winter,True_Winter,74.44,Yes
+Validation,True Winter-!-285.jpg,True_Winter,Deep,99.47,No
+Validation,Warm-!-175.jpg,Warm,True_Spring,92.18,No
+Validation,Warm-!-176.jpg,Warm,True_Winter,95.69,No
+Validation,Warm-!-177.jpg,Warm,Warm,42.8,Yes
+Validation,Warm-!-178.jpg,Warm,Warm,89.87,Yes
+Validation,Warm-!-179.jpg,Warm,True_Spring,46.95,No
+Validation,Warm-!-180.jpg,Warm,True_Spring,56.36,No
+Validation,Warm-!-181.jpg,Warm,True_Spring,60.94,No
+Validation,Warm-!-182.jpg,Warm,True_Summer,32.8,No
+Validation,Warm-!-183.jpg,Warm,Deep,99.11,No
+Validation,Warm-!-184.jpg,Warm,Muted,25.73,No
+Validation,Warm-!-185.jpg,Warm,True_Spring,82.04,No
+OVERALL SUMMARY,Total: 2399,-,-,-,Accuracy: 97.12%

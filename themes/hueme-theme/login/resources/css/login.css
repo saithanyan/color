@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+body {
+    background-color: #ffffff;
+    font-family: 'Manrope', sans-serif !important;
+    background-image:
+        radial-gradient(circle at top right, #e9d5ff 0%, transparent 40%),
+        radial-gradient(circle at bottom left, #fbcfe8 0%, transparent 40%);
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    color: #0f172a;
+}
+
+/* Hide default Keycloak header/footer noise if present */
+#kc-header,
+#kc-page-title {
+    display: none;
+}
+
+/* Card Container */
+.login-pf-page .card-pf {
+    background: white;
+    padding: 3rem;
+    border-radius: 2rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Headers */
+h1#kc-page-title {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #0f172a;
+    text-align: center;
+    margin-bottom: 2rem;
+    letter-spacing: -0.02em;
+}
+
+/* Inputs */
+input.form-control {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.2s;
+    background: #f8fafc;
+}
+
+input.form-control:focus {
+    border-color: #7F13EC;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(127, 19, 236, 0.1);
+    background: white;
+}
+
+/* Labels */
+label.control-label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #475569;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+/* Primary Button */
+input#kc-login {
+    background: linear-gradient(135deg, #7F13EC 0%, #9333ea 100%);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 1.5rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    box-shadow: 0 10px 25px -5px rgba(127, 19, 236, 0.4);
+}
+
+input#kc-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 30px -10px rgba(127, 19, 236, 0.5);
+}
+
+/* Links (Register, Forgot Password) */
+div#kc-registration,
+div#kc-info-wrapper {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+a {
+    color: #7F13EC;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Remove standard keycloak branding if possible via CSS */
+.login-pf-icon {
+    display: none;
+}
+
+/* Custom Logo Placeholder (pseudo-element on form) */
+#kc-form::before {
+    content: 'HueMe';
+    display: block;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #7F13EC 0%, #ec4899 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 2rem;
+}
