@@ -31,7 +31,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
 from sqlalchemy.future import select
 from .database import get_db, engine
-from . import models as db_models
+import models as db_models
 import shutil
 import os
 from pathlib import Path
