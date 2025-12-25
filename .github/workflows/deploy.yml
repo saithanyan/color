@@ -30,47 +30,51 @@ jobs:
   deploy:
     needs: build-check
     runs-on: ubuntu-latest
-    if: success() # Only deploy if build passed
+    permissions:
+      contents: read
     steps:
       - name: Execute Remote SSH Commands
         uses: appleboy/ssh-action@master
+        env:
+          GIT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           host: ${{ secrets.AZURE_VM_HOST }}
           username: ${{ secrets.AZURE_VM_USERNAME }}
           key: ${{ secrets.AZURE_VM_SSH_KEY }}
+          envs: GIT_TOKEN
           script: |
             set -e
             
             # --- Configuration ---
             PROJECT_DIR="Hueme_3.0"
-            REPO_URL="https://github.com/kalimuthu3/Hueme_3.0.git"
+            # Use authenticated URL
+            AUTH_URL="https://x-access-token:${GIT_TOKEN}@github.com/kalimuthu3/Hueme_3.0.git"
             BRANCH="Hueme_3.0"
             # ---------------------
 
-            # 1. Ensure Directory Exists
+            # 1. Ensure Directory Exists and Update
             if [ -d "$PROJECT_DIR" ]; then
               echo "📂 Project found. Updating..."
               cd $PROJECT_DIR
               git reset --hard
+              # Update remote URL to include token (handles cases where token expires or changes)
+              git remote set-url origin $AUTH_URL
               git fetch origin
               git checkout $BRANCH
               git pull origin $BRANCH
             else
               echo "📂 Project not found. Cloning..."
-              git clone -b $BRANCH $REPO_URL $PROJECT_DIR
+              git clone -b $BRANCH $AUTH_URL $PROJECT_DIR
               cd $PROJECT_DIR
             fi
 
-            # 2. Maintenance: Prune old images
-            echo "🧹 Cleaning up old Docker images..."
+            # 2. Maintenance
+            echo "🧹 Cleaning up..."
             sudo docker system prune -f
 
             # 3. Deploy
             echo "🚀 Deploying services..."
-            # Stop currently running containers (if any changes to config)
             sudo docker-compose down --remove-orphans
-            
-            # Build and Start
             sudo docker-compose up -d --build
 
             echo "✅ Deployment Complete!"
