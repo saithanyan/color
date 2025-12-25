@@ -8,3 +8,10 @@ sqlalchemy
 asyncpg
 python-jose[cryptography]
 requests
+torch 
+torchvision
+opencv-python-headless
+Pillow
+numpy
+scikit-learn # Often needed if you use ML
+requests
