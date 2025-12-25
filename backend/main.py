@@ -30,7 +30,7 @@ from fastapi.staticfiles import StaticFiles
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
 from sqlalchemy.future import select
-from .database import get_db, engine
+from database import get_db, engine
 import models as db_models
 import shutil
 import os
