@@ -23,7 +23,7 @@ def health_check():
 from fastapi import Depends
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
-from .database import get_db
+from database import get_db
 
 from fastapi import Depends, UploadFile, File, Form, HTTPException, BackgroundTasks
 from fastapi.staticfiles import StaticFiles
@@ -38,7 +38,7 @@ from pathlib import Path
 import uuid
 
 # Mount uploads directory to serve images statically
-from .auth import get_current_user, get_current_consultant, User
+from auth import get_current_user, get_current_consultant, User
 
 UPLOAD_DIR = "uploads"
 if not os.path.exists(UPLOAD_DIR):
