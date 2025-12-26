@@ -1,0 +1,200 @@
+﻿Folder PATH listing for volume Windows
+Volume serial number is CA9B-F22D
+C:.
+|   .gitignore
+|   docker-compose.yml
+|   kclogs.txt
+|   keycloak_client.json
+|   logs_output.txt
+|   ps.txt
+|   ps_output.txt
+|   ps_utf8.txt
+|   README.md
+|   structure.txt
+|   test_db.py
+|   test_predict.py
+|   test_review.py
+|   test_upload.py
+|   verify_ml_pipeline.py
+|   verify_training_pipeline.py
+|   
++---.github
+|   \---workflows
+|           deploy.yml
+|           
++---backend
+|       auth.py
+|       database.py
+|       Dockerfile
+|       main.py
+|       models.py
+|       requirements.txt
+|       
++---database
+|       schema.sql
+|       
++---frontend
+|   |   .env
+|   |   .gitignore
+|   |   Dockerfile
+|   |   eslint.config.js
+|   |   index.html
+|   |   package-lock.json
+|   |   package.json
+|   |   postcss.config.js
+|   |   README.md
+|   |   tailwind.config.js
+|   |   vite.config.js
+|   |   
+|   +---node_modules
+|   |   |   .package-lock.json
+|   |   |   
+|   |   +---.bin
+|   |   |       acorn
+|   |   |       acorn.cmd
+|   |   |       acorn.ps1
+|   |   |       autoprefixer
+|   |   |       autoprefixer.cmd
+|   |   |       autoprefixer.ps1
+|   |   |       baseline-browser-mapping
+|   |   |       baseline-browser-mapping.cmd
+|   |   |       baseline-browser-mapping.ps1
+|   |   |       browserslist
+|   |   |       browserslist.cmd
+|   |   |       browserslist.ps1
+|   |   |       esbuild
+|   |   |       esbuild.cmd
+|   |   |       esbuild.ps1
+|   |   |       eslint
+|   |   |       eslint.cmd
+|   |   |       eslint.ps1
+|   |   |       jiti
+|   |   |       jiti.cmd
+|   |   |       jiti.ps1
+|   |   |       js-yaml
+|   |   |       js-yaml.cmd
+|   |   |       js-yaml.ps1
+|   |   |       jsesc
+|   |   |       jsesc.cmd
+|   |   |       jsesc.ps1
+|   |   |       json5
+|   |   |       json5.cmd
+|   |   |       json5.ps1
+|   |   |       lz-string
+|   |   |       lz-string.cmd
+|   |   |       lz-string.ps1
+|   |   |       nanoid
+|   |   |       nanoid.cmd
+|   |   |       nanoid.ps1
+|   |   |       node-which
+|   |   |       node-which.cmd
+|   |   |       node-which.ps1
+|   |   |       parser
+|   |   |       parser.cmd
+|   |   |       parser.ps1
+|   |   |       rollup
+|   |   |       rollup.cmd
+|   |   |       rollup.ps1
+|   |   |       semver
+|   |   |       semver.cmd
+|   |   |       semver.ps1
+|   |   |       tldts
+|   |   |       tldts.cmd
+|   |   |       tldts.ps1
+|   |   |       update-browserslist-db
+|   |   |       update-browserslist-db.cmd
+|   |   |       update-browserslist-db.ps1
+|   |   |       vite
+|   |   |       vite.cmd
+|   |   |       vite.ps1
+|   |   |       vitest
+|   |   |       vitest.cmd
+|   |   |       vitest.ps1
+|   |   |       why-is-node-running
+|   |   |       why-is-node-running.cmd
+|   |   |       why-is-node-running.ps1
+|   |   |       
+|   |   +---.vite
+|   |   |   \---deps
+|   |   |           axios.js
+|   |   |           axios.js.map
+|   |   |           chunk-G3PMV62Z.js
+|   |   |           chunk-G3PMV62Z.js.map
+|   |   |           chunk-WUR7D6NS.js
+|   |   |           chunk-WUR7D6NS.js.map
+|   |   |           chunk-YF4B4G2L.js
+|   |   |           chunk-YF4B4G2L.js.map
+|   |   |           keycloak-js.js
+|   |   |           keycloak-js.js.map
+|   |   |           package.json
+|   |   |           react-dom.js
+|   |   |           react-dom.js.map
+|   |   |           react-dom_client.js
+|   |   |           react-dom_client.js.map
+|   |   |           react-router-dom.js
+|   |   |           react-router-dom.js.map
+|   |   |           react.js
+|   |   |           react.js.map
+|   |   |           react_jsx-dev-runtime.js
+|   |   |           react_jsx-dev-runtime.js.map
+|   |   |           react_jsx-runtime.js
+|   |   |           react_jsx-runtime.js.map
+|   |   |           _metadata.json
+|   |   |           
+|   |   +---.vite-temp
+|   |   +---@acemir
+|   |   |   \---cssom
+|   |   |       |   LICENSE.txt
+|   |   |       |   package.json
+|   |   |       |   README.mdown
+|   |   |       |   
+|   |   |       +---build
+|   |   |       |       CSSOM.js
+|   |   |       |       
+|   |   |       \---lib
+|   |   |               clone.js
+|   |   |               CSSConditionRule.js
+|   |   |               CSSContainerRule.js
+|   |   |               CSSCounterStyleRule.js
+|   |   |               CSSDocumentRule.js
+|   |   |               CSSFontFaceRule.js
+|   |   |               CSSGroupingRule.js
+|   |   |               CSSHostRule.js
+|   |   |               CSSImportRule.js
+|   |   |               CSSKeyframeRule.js
+|   |   |               CSSKeyframesRule.js
+|   |   |               CSSLayerBlockRule.js
+|   |   |               CSSLayerStatementRule.js
+|   |   |               CSSMediaRule.js
+|   |   |               CSSNamespaceRule.js
+|   |   |               CSSNestedDeclarations.js
+|   |   |               CSSOM.js
+|   |   |               CSSPageRule.js
+|   |   |               CSSPropertyRule.js
+|   |   |               CSSRule.js
+|   |   |               CSSRuleList.js
+|   |   |               CSSScopeRule.js
+|   |   |               CSSStartingStyleRule.js
+|   |   |               CSSStyleDeclaration.js
+|   |   |               CSSStyleRule.js
+|   |   |               CSSStyleSheet.js
+|   |   |               cssstyleTryCatchBlock.js
+|   |   |               CSSSupportsRule.js
+|   |   |               CSSValue.js
+|   |   |               CSSValueExpression.js
+|   |   |               errorUtils.js
+|   |   |               index.js
+|   |   |               MatcherList.js
+|   |   |               MediaList.js
+|   |   |               parse.js
+|   |   |               StyleSheet.js
+|   |   |               
+|   |   +---@adobe
+|   |   |   \---css-tools
+|   |   |       |   LICENSE
+|   |   |       |   package.json
+|   |   |       |   README.md
+|   |   |       |   
+|   |   |       +---dist
+|   |   |       |   +---cjs
+|   |   |       |   |       adobe-css-tools.cjs

@@ -1,0 +1,5 @@
+﻿CONTAINER ID   IMAGE               COMMAND                  CREATED          STATUS          PORTS                                         NAMES
+e6fc682ba52a   hueme_30-frontend   "docker-entrypoint.sΓÇª"   15 minutes ago   Up 15 minutes   0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp   hueme_frontend
+768ae17d1faa   dpage/pgadmin4      "/entrypoint.sh"         15 minutes ago   Up 15 minutes   0.0.0.0:5051->80/tcp, [::]:5051->80/tcp       hueme_pgadmin
+26a5b9a4bffe   hueme_30-backend    "uvicorn main:app --ΓÇª"   15 minutes ago   Up 15 minutes   0.0.0.0:8001->8000/tcp, [::]:8001->8000/tcp   hueme_backend
+4d97c0bc5a91   postgres:15         "docker-entrypoint.sΓÇª"   15 minutes ago   Up 15 minutes   0.0.0.0:5434->5432/tcp, [::]:5434->5432/tcp   hueme_postgres

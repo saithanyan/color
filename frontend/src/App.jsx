@@ -11,10 +11,16 @@ const App = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    keycloak.init({ onLoad: 'check-sso', checkLoginIframe: false }).then(auth => {
+    // Initialize Keycloak but do not automatically check-sso to avoid redirects on load
+    keycloak.init({
+      onLoad: undefined,
+      checkLoginIframe: false,
+      pkceMethod: 'S256'
+    }).then(auth => {
       setAuthenticated(auth);
       setLoading(false);
-    }).catch(() => {
+    }).catch((err) => {
+      console.error("Keycloak init failed", err);
       setLoading(false);
     });
   }, []);
@@ -23,8 +29,14 @@ const App = () => {
     return <div className="loading-screen">Loading Hueme 3.0...</div>;
   }
 
-  const handleLogin = () => {
-    keycloak.login();
+  const handleLogin = async () => {
+    console.log("Attempting login...");
+    try {
+      await keycloak.login();
+    } catch (error) {
+      console.error("Login failed:", error);
+      alert("Login failed: " + JSON.stringify(error));
+    }
   };
 
   const PrivateRoute = ({ children, role }) => {

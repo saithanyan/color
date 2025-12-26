@@ -19,7 +19,7 @@ services:
 
   # Backend Service
   backend:
-    build: 
+    build:
       context: ./backend
     container_name: hueme_backend
     restart: always
@@ -42,18 +42,18 @@ services:
 
   # Frontend Service
   frontend:
-    build: 
+    build:
       context: ./frontend
     container_name: hueme_frontend
     restart: always
     depends_on:
       - backend
     ports:
-      - "5174:5173" # Changed to 5174
+      - "3000:3000" # Mapped to Vite config port
     environment:
-      # Point to the Azure VM Public IP and new ports
-      - VITE_API_URL=http://20.193.131.18:8001
-      - VITE_KEYCLOAK_URL=http://20.193.131.18:8081
+      # Point to Localhost for local development
+      - VITE_API_URL=http://localhost:8001
+      - VITE_KEYCLOAK_URL=http://localhost:8090
     volumes:
       - ./frontend:/app
       - /app/node_modules
@@ -77,28 +77,26 @@ services:
 
   # Authentication Service
   keycloak:
-    image: quay.io/keycloak/keycloak:24.0
+    image: quay.io/keycloak/keycloak:23.0
     container_name: hueme_keycloak
+    restart: always
     environment:
       KEYCLOAK_ADMIN: admin
       KEYCLOAK_ADMIN_PASSWORD: admin
-      # Important for external access behind a proxy or direct IP
-      KC_HOSTNAME: 20.193.131.18
-      KC_HOSTNAME_PORT: 8081
       KC_HOSTNAME_STRICT: "false"
       KC_HOSTNAME_STRICT_HTTPS: "false"
       KC_HTTP_ENABLED: "true"
     command: start-dev
     ports:
-      - "8081:8080" # Changed to 8081
+      - "8090:8080"
     volumes:
-       - ./keycloak_data:/opt/keycloak/data/h2
-       - ./themes:/opt/keycloak/themes
+      - ./keycloak_data:/opt/keycloak/data/h2
     networks:
       - hueme_network
 
 volumes:
   postgres_data:
+
 
 networks:
   hueme_network:
