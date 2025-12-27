@@ -450,10 +450,6 @@
     object-fit: cover;
 }
 
-.compare-img.bw {
-    filter: grayscale(100%) contrast(0.8);
-}
-
 .compare-label {
     position: absolute;
     bottom: 1.5rem;

@@ -132,11 +132,19 @@ const Landing = ({ onLogin }) => {
 
                 <div className="comparison-wrapper">
                     <div className="compare-card">
-                        <img src="https://images.unsplash.com/photo-1616790876844-97c0c6057364?auto=format&fit=crop&q=80&w=600" className="compare-img bw" alt="Before" />
+                        <img 
+                            src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&q=80&w=400&h=600" 
+                            className="compare-img" 
+                            alt="Before Analysis - Same person wearing colors that don't suit them"
+                        />
                         <div className="compare-label label-bad">Before Analysis</div>
                     </div>
                     <div className="compare-card">
-                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&q=80&w=600" className="compare-img" alt="After" />
+                        <img 
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400&h=600" 
+                            className="compare-img" 
+                            alt="HueMe Optimized - Same person wearing perfectly matched colors" 
+                        />
                         <div className="compare-label label-good">HueMe Optimized</div>
                     </div>
                 </div>
